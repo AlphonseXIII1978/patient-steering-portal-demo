@@ -1,0 +1,26 @@
+{
+  "id": "INS-019",
+  "intent": "coverage_check",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "question": "How long does claim processing usually take?",
+  "answer": "Market average: 8–15 business days after complete file for mutuelle top-up. Optical/dental often 10 days. Complex hospitalization may take longer if pre-auth review is needed.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-019.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-019"
+  ],
+  "keywords": [
+    "processing",
+    "time"
+  ],
+  "lastUpdated": "2026-05-26"
+}

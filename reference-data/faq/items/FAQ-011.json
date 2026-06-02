@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-011",
+  "intent": "copay",
+  "category": "General",
+  "question": "What is tiers payant and how does it work?",
+  "answer": "Tiers payant (third-party payment) means the mutuelle pays the provider directly. Present your mutuelle card at network providers; you only pay the non-covered portion at checkout. For non-network providers, pay upfront and submit a reimbursement claim with CPAM décompte.",
+  "source": "coverage-schedules.json glossary",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-011.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-012"
+  ],
+  "chatScenarioIds": [
+    "FAQ-011"
+  ],
+  "keywords": [
+    "tiers",
+    "payant"
+  ],
+  "lastUpdated": "2026-01-15"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "MKT-002",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What is BRSS and how does it relate to my reimbursement?",
+  "answer": "BRSS (Base de Remboursement de la Sécurité Sociale) is the tariff reference. CPAM reimburses a % of BRSS; your mutuelle covers the ticket modérateur and may pay multiples of BRSS (150%, 300%).",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-002.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-002"
+  ],
+  "keywords": [
+    "brss",
+    "explained"
+  ],
+  "lastUpdated": "2026-05-26"
+}

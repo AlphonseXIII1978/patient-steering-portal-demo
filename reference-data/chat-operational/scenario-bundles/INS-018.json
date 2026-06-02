@@ -1,0 +1,34 @@
+{
+  "scenarioId": "INS-018",
+  "label": "Dental documents",
+  "question": "What documents do I need for a dental reimbursement claim?",
+  "widgetType": "checklist_alert",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-018",
+  "dataPaths": {
+    "faq": "faq/items/INS-018.json",
+    "benefits": [
+      "coverage/benefits/BEN-008.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500018.json"
+    ],
+    "providers": [
+      "providers/network/PRV-FR-00018.json"
+    ],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

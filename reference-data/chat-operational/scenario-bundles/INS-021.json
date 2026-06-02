@@ -1,0 +1,32 @@
+{
+  "scenarioId": "INS-021",
+  "label": "Mid-year Top-Up",
+  "question": "Can I subscribe to Top-Up Flexi benefits mid-year?",
+  "widgetType": "process_steps",
+  "category": "Voluntary",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-021",
+  "dataPaths": {
+    "faq": "faq/items/INS-021.json",
+    "benefits": [
+      "coverage/benefits/BEN-001.json"
+    ],
+    "claims": [],
+    "providers": [
+      "providers/network/PRV-FR-00021.json"
+    ],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [
+      "voluntary/scenarios/VOL-0001.json"
+    ],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

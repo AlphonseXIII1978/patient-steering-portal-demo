@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000097",
+  "employeeId": "EMP-2024-10047",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Dental",
+  "typeId": "DENTAL",
+  "status": "In Review",
+  "submittedDate": "2026-02-14",
+  "processedDate": null,
+  "provider": "Dental Provider Bordeaux — 17 Rue de la Santé, 75097 Bordeaux",
+  "description": "Dental service — reference CLM-2026-000097",
+  "amountClaimed": 858.1,
+  "amountCpamReimbursed": 128.72,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000097.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000097.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-02-14",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-02-15",
+      "event": "In Review",
+      "note": "Claim in review"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000097.json"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-085",
+  "intent": "wellness",
+  "category": "Maternity",
+  "question": "What wellness benefits are included — extended guidance 85?",
+  "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For maternity inquiries (ref FAQ-085), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-085.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "MATE-035"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "wellness",
+    "gym",
+    "maternity"
+  ],
+  "lastUpdated": "2026-01-15"
+}

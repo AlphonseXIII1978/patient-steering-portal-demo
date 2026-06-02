@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00100",
+  "name": "Hospital Network Partner Paris 100",
+  "type": "Hospital",
+  "city": "Paris",
+  "country": "FR",
+  "address": "100 Avenue de la République, 75100 Paris",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 40 00 00 00",
+  "lastVerified": "2026-01-10"
+}

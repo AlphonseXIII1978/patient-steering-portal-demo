@@ -1,0 +1,606 @@
+{
+  "generatedAt": "2026-05-26",
+  "count": 100,
+  "items": [
+    {
+      "id": "FAQ-001",
+      "file": "FAQ-001.json",
+      "title": "Am I covered for a private hospital room?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-002",
+      "file": "FAQ-002.json",
+      "title": "Am I covered for medical treatment when traveling abroad?",
+      "category": "International"
+    },
+    {
+      "id": "FAQ-003",
+      "file": "FAQ-003.json",
+      "title": "How do I add a dependent to my coverage?",
+      "category": "Enrollment"
+    },
+    {
+      "id": "FAQ-004",
+      "file": "FAQ-004.json",
+      "title": "How do I submit a reimbursement claim?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-005",
+      "file": "FAQ-005.json",
+      "title": "How can I check my claim status?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-006",
+      "file": "FAQ-006.json",
+      "title": "How many psychologist sessions am I entitled to?",
+      "category": "Mental Health"
+    },
+    {
+      "id": "FAQ-007",
+      "file": "FAQ-007.json",
+      "title": "When can I claim new glasses?",
+      "category": "Optical"
+    },
+    {
+      "id": "FAQ-008",
+      "file": "FAQ-008.json",
+      "title": "How do I access telemedicine?",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "FAQ-009",
+      "file": "FAQ-009.json",
+      "title": "Is orthodontic treatment covered for my child?",
+      "category": "Dental"
+    },
+    {
+      "id": "FAQ-010",
+      "file": "FAQ-010.json",
+      "title": "What wellness benefits are included?",
+      "category": "Wellness"
+    },
+    {
+      "id": "FAQ-011",
+      "file": "FAQ-011.json",
+      "title": "What is tiers payant and how does it work?",
+      "category": "General"
+    },
+    {
+      "id": "FAQ-012",
+      "file": "FAQ-012.json",
+      "title": "Do I need pre-authorization for hospitalization?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-013",
+      "file": "FAQ-013.json",
+      "title": "What maternity benefits are covered — extended guidance 13?",
+      "category": "Life & Disability"
+    },
+    {
+      "id": "FAQ-014",
+      "file": "FAQ-014.json",
+      "title": "How are pharmacy costs reimbursed — extended guidance 14?",
+      "category": "Voluntary"
+    },
+    {
+      "id": "FAQ-015",
+      "file": "FAQ-015.json",
+      "title": "Is preventive screening covered — extended guidance 15?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-016",
+      "file": "FAQ-016.json",
+      "title": "Am I covered for a private hospital room — extended guidance",
+      "category": "International"
+    },
+    {
+      "id": "FAQ-017",
+      "file": "FAQ-017.json",
+      "title": "Am I covered when traveling abroad — extended guidance 17?",
+      "category": "Enrollment"
+    },
+    {
+      "id": "FAQ-018",
+      "file": "FAQ-018.json",
+      "title": "How do I add a dependent — extended guidance 18?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-019",
+      "file": "FAQ-019.json",
+      "title": "How do I submit a reimbursement claim — extended guidance 19",
+      "category": "Mental Health"
+    },
+    {
+      "id": "FAQ-020",
+      "file": "FAQ-020.json",
+      "title": "How can I check my claim status — extended guidance 20?",
+      "category": "Optical"
+    },
+    {
+      "id": "FAQ-021",
+      "file": "FAQ-021.json",
+      "title": "How many psychologist sessions am I entitled to — extended g",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "FAQ-022",
+      "file": "FAQ-022.json",
+      "title": "When can I claim new glasses — extended guidance 22?",
+      "category": "Dental"
+    },
+    {
+      "id": "FAQ-023",
+      "file": "FAQ-023.json",
+      "title": "How do I access telemedicine — extended guidance 23?",
+      "category": "Wellness"
+    },
+    {
+      "id": "FAQ-024",
+      "file": "FAQ-024.json",
+      "title": "Is orthodontic treatment covered for my child — extended gui",
+      "category": "General"
+    },
+    {
+      "id": "FAQ-025",
+      "file": "FAQ-025.json",
+      "title": "What wellness benefits are included — extended guidance 25?",
+      "category": "Maternity"
+    },
+    {
+      "id": "FAQ-026",
+      "file": "FAQ-026.json",
+      "title": "What is tiers payant — extended guidance 26?",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "FAQ-027",
+      "file": "FAQ-027.json",
+      "title": "Do I need pre-authorization for hospitalization — extended g",
+      "category": "Preventive"
+    },
+    {
+      "id": "FAQ-028",
+      "file": "FAQ-028.json",
+      "title": "What maternity benefits are covered — extended guidance 28?",
+      "category": "Life & Disability"
+    },
+    {
+      "id": "FAQ-029",
+      "file": "FAQ-029.json",
+      "title": "How are pharmacy costs reimbursed — extended guidance 29?",
+      "category": "Voluntary"
+    },
+    {
+      "id": "FAQ-030",
+      "file": "FAQ-030.json",
+      "title": "Is preventive screening covered — extended guidance 30?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-031",
+      "file": "FAQ-031.json",
+      "title": "Am I covered for a private hospital room — extended guidance",
+      "category": "International"
+    },
+    {
+      "id": "FAQ-032",
+      "file": "FAQ-032.json",
+      "title": "Am I covered when traveling abroad — extended guidance 32?",
+      "category": "Enrollment"
+    },
+    {
+      "id": "FAQ-033",
+      "file": "FAQ-033.json",
+      "title": "How do I add a dependent — extended guidance 33?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-034",
+      "file": "FAQ-034.json",
+      "title": "How do I submit a reimbursement claim — extended guidance 34",
+      "category": "Mental Health"
+    },
+    {
+      "id": "FAQ-035",
+      "file": "FAQ-035.json",
+      "title": "How can I check my claim status — extended guidance 35?",
+      "category": "Optical"
+    },
+    {
+      "id": "FAQ-036",
+      "file": "FAQ-036.json",
+      "title": "How many psychologist sessions am I entitled to — extended g",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "FAQ-037",
+      "file": "FAQ-037.json",
+      "title": "When can I claim new glasses — extended guidance 37?",
+      "category": "Dental"
+    },
+    {
+      "id": "FAQ-038",
+      "file": "FAQ-038.json",
+      "title": "How do I access telemedicine — extended guidance 38?",
+      "category": "Wellness"
+    },
+    {
+      "id": "FAQ-039",
+      "file": "FAQ-039.json",
+      "title": "Is orthodontic treatment covered for my child — extended gui",
+      "category": "General"
+    },
+    {
+      "id": "FAQ-040",
+      "file": "FAQ-040.json",
+      "title": "What wellness benefits are included — extended guidance 40?",
+      "category": "Maternity"
+    },
+    {
+      "id": "FAQ-041",
+      "file": "FAQ-041.json",
+      "title": "What is tiers payant — extended guidance 41?",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "FAQ-042",
+      "file": "FAQ-042.json",
+      "title": "Do I need pre-authorization for hospitalization — extended g",
+      "category": "Preventive"
+    },
+    {
+      "id": "FAQ-043",
+      "file": "FAQ-043.json",
+      "title": "What maternity benefits are covered — extended guidance 43?",
+      "category": "Life & Disability"
+    },
+    {
+      "id": "FAQ-044",
+      "file": "FAQ-044.json",
+      "title": "How are pharmacy costs reimbursed — extended guidance 44?",
+      "category": "Voluntary"
+    },
+    {
+      "id": "FAQ-045",
+      "file": "FAQ-045.json",
+      "title": "Is preventive screening covered — extended guidance 45?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-046",
+      "file": "FAQ-046.json",
+      "title": "Am I covered for a private hospital room — extended guidance",
+      "category": "International"
+    },
+    {
+      "id": "FAQ-047",
+      "file": "FAQ-047.json",
+      "title": "Am I covered when traveling abroad — extended guidance 47?",
+      "category": "Enrollment"
+    },
+    {
+      "id": "FAQ-048",
+      "file": "FAQ-048.json",
+      "title": "How do I add a dependent — extended guidance 48?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-049",
+      "file": "FAQ-049.json",
+      "title": "How do I submit a reimbursement claim — extended guidance 49",
+      "category": "Mental Health"
+    },
+    {
+      "id": "FAQ-050",
+      "file": "FAQ-050.json",
+      "title": "How can I check my claim status — extended guidance 50?",
+      "category": "Optical"
+    },
+    {
+      "id": "FAQ-051",
+      "file": "FAQ-051.json",
+      "title": "How many psychologist sessions am I entitled to — extended g",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "FAQ-052",
+      "file": "FAQ-052.json",
+      "title": "When can I claim new glasses — extended guidance 52?",
+      "category": "Dental"
+    },
+    {
+      "id": "FAQ-053",
+      "file": "FAQ-053.json",
+      "title": "How do I access telemedicine — extended guidance 53?",
+      "category": "Wellness"
+    },
+    {
+      "id": "FAQ-054",
+      "file": "FAQ-054.json",
+      "title": "Is orthodontic treatment covered for my child — extended gui",
+      "category": "General"
+    },
+    {
+      "id": "FAQ-055",
+      "file": "FAQ-055.json",
+      "title": "What wellness benefits are included — extended guidance 55?",
+      "category": "Maternity"
+    },
+    {
+      "id": "FAQ-056",
+      "file": "FAQ-056.json",
+      "title": "What is tiers payant — extended guidance 56?",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "FAQ-057",
+      "file": "FAQ-057.json",
+      "title": "Do I need pre-authorization for hospitalization — extended g",
+      "category": "Preventive"
+    },
+    {
+      "id": "FAQ-058",
+      "file": "FAQ-058.json",
+      "title": "What maternity benefits are covered — extended guidance 58?",
+      "category": "Life & Disability"
+    },
+    {
+      "id": "FAQ-059",
+      "file": "FAQ-059.json",
+      "title": "How are pharmacy costs reimbursed — extended guidance 59?",
+      "category": "Voluntary"
+    },
+    {
+      "id": "FAQ-060",
+      "file": "FAQ-060.json",
+      "title": "Is preventive screening covered — extended guidance 60?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-061",
+      "file": "FAQ-061.json",
+      "title": "Am I covered for a private hospital room — extended guidance",
+      "category": "International"
+    },
+    {
+      "id": "FAQ-062",
+      "file": "FAQ-062.json",
+      "title": "Am I covered when traveling abroad — extended guidance 62?",
+      "category": "Enrollment"
+    },
+    {
+      "id": "FAQ-063",
+      "file": "FAQ-063.json",
+      "title": "How do I add a dependent — extended guidance 63?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-064",
+      "file": "FAQ-064.json",
+      "title": "How do I submit a reimbursement claim — extended guidance 64",
+      "category": "Mental Health"
+    },
+    {
+      "id": "FAQ-065",
+      "file": "FAQ-065.json",
+      "title": "How can I check my claim status — extended guidance 65?",
+      "category": "Optical"
+    },
+    {
+      "id": "FAQ-066",
+      "file": "FAQ-066.json",
+      "title": "How many psychologist sessions am I entitled to — extended g",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "FAQ-067",
+      "file": "FAQ-067.json",
+      "title": "When can I claim new glasses — extended guidance 67?",
+      "category": "Dental"
+    },
+    {
+      "id": "FAQ-068",
+      "file": "FAQ-068.json",
+      "title": "How do I access telemedicine — extended guidance 68?",
+      "category": "Wellness"
+    },
+    {
+      "id": "FAQ-069",
+      "file": "FAQ-069.json",
+      "title": "Is orthodontic treatment covered for my child — extended gui",
+      "category": "General"
+    },
+    {
+      "id": "FAQ-070",
+      "file": "FAQ-070.json",
+      "title": "What wellness benefits are included — extended guidance 70?",
+      "category": "Maternity"
+    },
+    {
+      "id": "FAQ-071",
+      "file": "FAQ-071.json",
+      "title": "What is tiers payant — extended guidance 71?",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "FAQ-072",
+      "file": "FAQ-072.json",
+      "title": "Do I need pre-authorization for hospitalization — extended g",
+      "category": "Preventive"
+    },
+    {
+      "id": "FAQ-073",
+      "file": "FAQ-073.json",
+      "title": "What maternity benefits are covered — extended guidance 73?",
+      "category": "Life & Disability"
+    },
+    {
+      "id": "FAQ-074",
+      "file": "FAQ-074.json",
+      "title": "How are pharmacy costs reimbursed — extended guidance 74?",
+      "category": "Voluntary"
+    },
+    {
+      "id": "FAQ-075",
+      "file": "FAQ-075.json",
+      "title": "Is preventive screening covered — extended guidance 75?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-076",
+      "file": "FAQ-076.json",
+      "title": "Am I covered for a private hospital room — extended guidance",
+      "category": "International"
+    },
+    {
+      "id": "FAQ-077",
+      "file": "FAQ-077.json",
+      "title": "Am I covered when traveling abroad — extended guidance 77?",
+      "category": "Enrollment"
+    },
+    {
+      "id": "FAQ-078",
+      "file": "FAQ-078.json",
+      "title": "How do I add a dependent — extended guidance 78?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-079",
+      "file": "FAQ-079.json",
+      "title": "How do I submit a reimbursement claim — extended guidance 79",
+      "category": "Mental Health"
+    },
+    {
+      "id": "FAQ-080",
+      "file": "FAQ-080.json",
+      "title": "How can I check my claim status — extended guidance 80?",
+      "category": "Optical"
+    },
+    {
+      "id": "FAQ-081",
+      "file": "FAQ-081.json",
+      "title": "How many psychologist sessions am I entitled to — extended g",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "FAQ-082",
+      "file": "FAQ-082.json",
+      "title": "When can I claim new glasses — extended guidance 82?",
+      "category": "Dental"
+    },
+    {
+      "id": "FAQ-083",
+      "file": "FAQ-083.json",
+      "title": "How do I access telemedicine — extended guidance 83?",
+      "category": "Wellness"
+    },
+    {
+      "id": "FAQ-084",
+      "file": "FAQ-084.json",
+      "title": "Is orthodontic treatment covered for my child — extended gui",
+      "category": "General"
+    },
+    {
+      "id": "FAQ-085",
+      "file": "FAQ-085.json",
+      "title": "What wellness benefits are included — extended guidance 85?",
+      "category": "Maternity"
+    },
+    {
+      "id": "FAQ-086",
+      "file": "FAQ-086.json",
+      "title": "What is tiers payant — extended guidance 86?",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "FAQ-087",
+      "file": "FAQ-087.json",
+      "title": "Do I need pre-authorization for hospitalization — extended g",
+      "category": "Preventive"
+    },
+    {
+      "id": "FAQ-088",
+      "file": "FAQ-088.json",
+      "title": "What maternity benefits are covered — extended guidance 88?",
+      "category": "Life & Disability"
+    },
+    {
+      "id": "FAQ-089",
+      "file": "FAQ-089.json",
+      "title": "How are pharmacy costs reimbursed — extended guidance 89?",
+      "category": "Voluntary"
+    },
+    {
+      "id": "FAQ-090",
+      "file": "FAQ-090.json",
+      "title": "Is preventive screening covered — extended guidance 90?",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "FAQ-091",
+      "file": "FAQ-091.json",
+      "title": "Am I covered for a private hospital room — extended guidance",
+      "category": "International"
+    },
+    {
+      "id": "FAQ-092",
+      "file": "FAQ-092.json",
+      "title": "Am I covered when traveling abroad — extended guidance 92?",
+      "category": "Enrollment"
+    },
+    {
+      "id": "FAQ-093",
+      "file": "FAQ-093.json",
+      "title": "How do I add a dependent — extended guidance 93?",
+      "category": "Claims"
+    },
+    {
+      "id": "FAQ-094",
+      "file": "FAQ-094.json",
+      "title": "How do I submit a reimbursement claim — extended guidance 94",
+      "category": "Mental Health"
+    },
+    {
+      "id": "FAQ-095",
+      "file": "FAQ-095.json",
+      "title": "How can I check my claim status — extended guidance 95?",
+      "category": "Optical"
+    },
+    {
+      "id": "FAQ-096",
+      "file": "FAQ-096.json",
+      "title": "How many psychologist sessions am I entitled to — extended g",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "FAQ-097",
+      "file": "FAQ-097.json",
+      "title": "When can I claim new glasses — extended guidance 97?",
+      "category": "Dental"
+    },
+    {
+      "id": "FAQ-098",
+      "file": "FAQ-098.json",
+      "title": "How do I access telemedicine — extended guidance 98?",
+      "category": "Wellness"
+    },
+    {
+      "id": "FAQ-099",
+      "file": "FAQ-099.json",
+      "title": "Is orthodontic treatment covered for my child — extended gui",
+      "category": "General"
+    },
+    {
+      "id": "FAQ-100",
+      "file": "FAQ-100.json",
+      "title": "What wellness benefits are included — extended guidance 100?",
+      "category": "Maternity"
+    }
+  ]
+}

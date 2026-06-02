@@ -1,0 +1,17 @@
+{
+  "preAuthId": "PA-0100",
+  "procedureType": "MRI scan",
+  "required": true,
+  "minStayNights": 0,
+  "leadTimeBusinessDays": 5,
+  "contactPhone": "+33 1 800 555 0199",
+  "portalPath": "Portal > Pre-authorization > New request",
+  "penaltyIfMissing": "Reimbursement reduced by 20% for elective stays",
+  "emergencyExempt": true,
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-012"
+}

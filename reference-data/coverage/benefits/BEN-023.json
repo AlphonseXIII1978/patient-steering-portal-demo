@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-023",
+  "productId": "FR-EHP-001",
+  "productName": "Essentiel Santé",
+  "category": "Mental Health",
+  "benefitName": "Mental Health benefit tier 4",
+  "coverage": "€125",
+  "annualLimit": null,
+  "frequency": "8 sessions/year",
+  "waitingPeriodDays": 0,
+  "networkRequired": false,
+  "tiersPayantEligible": true,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for mental health.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

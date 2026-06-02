@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00027",
+  "name": "Psychologist Network Partner Bordeaux 27",
+  "type": "Psychologist",
+  "city": "Bordeaux",
+  "country": "FR",
+  "address": "27 Avenue de la République, 75027 Bordeaux",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 67 27 27 27",
+  "lastVerified": "2026-01-10"
+}

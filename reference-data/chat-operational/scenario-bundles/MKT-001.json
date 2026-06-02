@@ -1,0 +1,32 @@
+{
+  "scenarioId": "MKT-001",
+  "label": "Mutuelle basics",
+  "question": "What is a mutuelle and how does it work in France?",
+  "widgetType": "comparison_split",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "faqId": "MKT-001",
+  "dataPaths": {
+    "faq": "faq/items/MKT-001.json",
+    "benefits": [
+      "coverage/benefits/BEN-001.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [
+      "chat-operational/health-market/france-eb-market-practices-en.json"
+    ],
+    "guardrails": [
+      "chat-operational/guardrails/fwa-blocklist-en.json"
+    ]
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

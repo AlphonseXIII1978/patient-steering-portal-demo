@@ -1,0 +1,29 @@
+{
+  "scenarioId": "NAV-012",
+  "label": "Contact support",
+  "question": "How do I contact member services or escalate to a human?",
+  "widgetType": "checklist_alert",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-012",
+  "dataPaths": {
+    "faq": "faq/items/NAV-012.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json",
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

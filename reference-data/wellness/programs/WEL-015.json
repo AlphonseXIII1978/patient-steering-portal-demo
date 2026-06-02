@@ -1,0 +1,14 @@
+{
+  "programId": "WEL-015",
+  "name": "Ergonomic assessment — offering 4",
+  "category": "Wellness",
+  "productId": "FR-WEL-001",
+  "description": "Voluntary or included wellness program for French employees. Ergonomic assessment supports preventive health under mutuelle framework.",
+  "accessMethod": "Mobile app > Wellness tab",
+  "copay": "€0",
+  "limit": "Unlimited",
+  "eligibility": "Active employees enrolled in eligible plan",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-010"
+}

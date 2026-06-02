@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-002",
+  "intent": "coverage_check",
+  "category": "International",
+  "question": "Am I covered for medical treatment when traveling abroad?",
+  "answer": "Global Health Plus includes international emergency coverage up to €50,000 per trip for trips up to 90 days. Covered services include emergency hospitalization, emergency surgery, and limited emergency dental. Planned treatment abroad and medical tourism are excluded. Submit claims within 60 days of return.",
+  "source": "global-health-plus-policy-wording.md §7",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-002.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-003"
+  ],
+  "chatScenarioIds": [
+    "FAQ-002"
+  ],
+  "keywords": [
+    "travel",
+    "abroad"
+  ],
+  "lastUpdated": "2026-01-15"
+}

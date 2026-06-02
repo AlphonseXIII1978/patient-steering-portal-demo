@@ -1,0 +1,129 @@
+{
+  "employees": [
+    {
+      "employeeId": "EMP-2024-10482",
+      "firstName": "Tom",
+      "lastName": "Cruise",
+      "email": "tom.cruise@acmecorp.fr",
+      "company": "Acme Corp France SAS",
+      "companyId": "COMP-FR-001",
+      "department": "Marketing",
+      "hireDate": "2021-03-15",
+      "workLocation": "Paris, France",
+      "country": "FR",
+      "languagePreference": "en",
+      "socialSecurityNumberMasked": "2 85 03 75 XXX XXX XX",
+      "mutuelleCardNumber": "4123456789012345",
+      "contracts": [
+        {
+          "contractId": "CNT-FR-2026-001",
+          "productId": "FR-EHP-002",
+          "productName": "Global Health Plus",
+          "status": "Active",
+          "effectiveDate": "2026-01-01",
+          "renewalDate": "2026-12-31",
+          "coverageStart": "2026-01-01",
+          "premiumSplit": {
+            "employerPercent": 75,
+            "employeePercent": 25
+          },
+          "dependents": [
+            {
+              "dependentId": "DEP-000",
+              "firstName": "Mia",
+              "lastName": "Cruise",
+              "relationship": "Spouse",
+              "dateOfBirth": "1987-04-12",
+              "status": "Enrolled"
+            },
+            {
+              "dependentId": "DEP-001",
+              "firstName": "Lucas",
+              "lastName": "Cruise",
+              "relationship": "Child",
+              "dateOfBirth": "2015-08-22",
+              "status": "Enrolled"
+            },
+            {
+              "dependentId": "DEP-002",
+              "firstName": "Emma",
+              "lastName": "Cruise",
+              "relationship": "Child",
+              "dateOfBirth": "2018-11-03",
+              "status": "Enrolled"
+            }
+          ]
+        },
+        {
+          "contractId": "CNT-FR-2026-WEL",
+          "productId": "FR-WEL-001",
+          "productName": "Wellness Pack",
+          "status": "Active",
+          "effectiveDate": "2026-01-01",
+          "renewalDate": "2026-12-31"
+        }
+      ],
+      "recentClaims": [
+        {
+          "claimId": "CLM-2026-004521",
+          "type": "Optical",
+          "status": "Approved",
+          "submittedDate": "2026-02-10",
+          "amountClaimed": 385.0,
+          "amountReimbursed": 320.0,
+          "currency": "EUR"
+        }
+      ],
+      "utilizationProfile": {
+        "lastWellnessScreening": "2025-11-20",
+        "telemedicineUsed": true,
+        "mentalHealthSessionsUsed": 2,
+        "mentalHealthSessionsLimit": 12,
+        "gymSubsidyUsedThisMonth": false
+      },
+      "voluntaryBenefits": {
+        "programId": "TOPUP-FLEXI-FR",
+        "enrolledOptions": [
+          {
+            "optionId": "TU-OPT-007",
+            "name": "International Travel Medical+",
+            "status": "Active",
+            "enrolledDate": "2026-01-01",
+            "monthlyPremiumEmployee": 12.0
+          }
+        ]
+      }
+    },
+    {
+      "employeeId": "EMP-2024-08731",
+      "firstName": "Thomas",
+      "lastName": "Dupont",
+      "email": "thomas.dupont@acmecorp.fr",
+      "company": "Acme Corp France SAS",
+      "companyId": "COMP-FR-001",
+      "department": "Engineering",
+      "hireDate": "2019-06-01",
+      "workLocation": "Lyon, France",
+      "country": "FR",
+      "languagePreference": "en",
+      "contracts": [
+        {
+          "contractId": "CNT-FR-2026-002",
+          "productId": "FR-EHP-001",
+          "productName": "Essentiel Santé",
+          "status": "Active",
+          "effectiveDate": "2026-01-01",
+          "renewalDate": "2026-12-31",
+          "dependents": []
+        }
+      ],
+      "recentClaims": [],
+      "utilizationProfile": {
+        "lastWellnessScreening": null,
+        "telemedicineUsed": false,
+        "mentalHealthSessionsUsed": 0
+      }
+    }
+  ],
+  "defaultDemoEmployeeId": "EMP-2024-10482"
+}

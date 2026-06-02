@@ -1,0 +1,25 @@
+{
+  "id": "FAQ-012",
+  "intent": "pre_authorization",
+  "category": "Hospitalization",
+  "question": "Do I need pre-authorization for hospitalization?",
+  "answer": "Elective hospitalizations exceeding 2 nights require pre-authorization at least 5 business days before admission. Emergency admissions do not require pre-authorization. Request via Portal or call +33 1 800 555 0199. Without pre-authorization, elective stay reimbursement may be reduced by 20%.",
+  "source": "global-health-plus-policy-wording.md §3.3",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-012.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-013"
+  ],
+  "chatScenarioIds": [
+    "FAQ-012"
+  ],
+  "keywords": [
+    "pre-authorization"
+  ],
+  "lastUpdated": "2026-01-15"
+}

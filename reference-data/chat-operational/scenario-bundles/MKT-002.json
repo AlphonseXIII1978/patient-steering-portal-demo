@@ -1,0 +1,32 @@
+{
+  "scenarioId": "MKT-002",
+  "label": "BRSS explained",
+  "question": "What is BRSS and how does it relate to my reimbursement?",
+  "widgetType": "comparison_split",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "faqId": "MKT-002",
+  "dataPaths": {
+    "faq": "faq/items/MKT-002.json",
+    "benefits": [
+      "coverage/benefits/BEN-002.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [
+      "chat-operational/health-market/france-eb-market-practices-en.json"
+    ],
+    "guardrails": [
+      "chat-operational/guardrails/fwa-blocklist-en.json"
+    ]
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

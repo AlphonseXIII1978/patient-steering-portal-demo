@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000035",
+  "employeeId": "EMP-2024-10035",
+  "contractId": "CNT-FR-2026-001",
+  "type": "General",
+  "typeId": "GENERAL",
+  "status": "Rejected",
+  "submittedDate": "2026-12-08",
+  "processedDate": "2026-12-10",
+  "provider": "General Provider Nantes — 45 Rue de la Santé, 75035 Nantes",
+  "description": "General service — reference CLM-2026-000035",
+  "amountClaimed": 685.5,
+  "amountCpamReimbursed": 102.83,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000035.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000035.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Rejected",
+      "note": "Claim rejected"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000035.json"
+}

@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00030",
+  "name": "Specialist Network Partner Paris 30",
+  "type": "Specialist",
+  "city": "Paris",
+  "country": "FR",
+  "address": "30 Avenue de la République, 75030 Paris",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": false,
+  "phone": "+33 1 70 30 30 30",
+  "lastVerified": "2026-01-10"
+}

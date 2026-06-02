@@ -1,0 +1,33 @@
+{
+  "claimId": "CLM-2026-005892",
+  "employeeId": "EMP-2024-10482",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Mental Health",
+  "typeId": "MENTAL_HEALTH",
+  "status": "In Review",
+  "submittedDate": "2026-03-01",
+  "provider": "Dr. Claire Bernard — Network Psychologist",
+  "description": "Psychology session 3 of 12",
+  "amountClaimed": 70,
+  "amountMutuelleReimbursed": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "session_invoice_march2026.pdf",
+      "status": "Verified"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-03-01",
+      "event": "Submitted",
+      "note": "Network provider session"
+    },
+    {
+      "date": "2026-03-03",
+      "event": "In Review",
+      "note": "Verifying session count against annual limit"
+    }
+  ],
+  "operationalFile": "claims/records/CLM-2026-005892.json"
+}

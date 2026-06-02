@@ -1,0 +1,30 @@
+{
+  "scenarioId": "FAQ-002",
+  "label": "Travel abroad",
+  "question": "Am I covered for medical treatment when traveling abroad?",
+  "widgetType": "coverage_limits",
+  "category": "International",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-002",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-002.json",
+    "benefits": [
+      "coverage/benefits/BEN-002.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [
+      "international/countries/INT-001.json"
+    ],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

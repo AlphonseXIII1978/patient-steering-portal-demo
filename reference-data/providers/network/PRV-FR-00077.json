@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00077",
+  "name": "Pharmacy Network Partner Bordeaux 77",
+  "type": "Pharmacy",
+  "city": "Bordeaux",
+  "country": "FR",
+  "address": "77 Avenue de la République, 75077 Bordeaux",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 67 77 77 77",
+  "lastVerified": "2026-01-10"
+}

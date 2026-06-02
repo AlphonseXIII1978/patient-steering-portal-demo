@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00068",
+  "name": "Hospital Network Partner Lille 68",
+  "type": "Hospital",
+  "city": "Lille",
+  "country": "FR",
+  "address": "68 Avenue de la République, 75068 Lille",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 58 68 68 68",
+  "lastVerified": "2026-01-10"
+}

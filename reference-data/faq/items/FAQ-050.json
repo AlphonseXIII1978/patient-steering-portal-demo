@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-050",
+  "intent": "claim_status",
+  "category": "Optical",
+  "question": "How can I check my claim status — extended guidance 50?",
+  "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For optical inquiries (ref FAQ-050), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-050.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [
+    "OPTI-000"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "claim",
+    "status",
+    "optical"
+  ],
+  "lastUpdated": "2026-01-15"
+}

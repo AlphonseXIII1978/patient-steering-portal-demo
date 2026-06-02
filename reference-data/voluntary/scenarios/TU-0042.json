@@ -1,0 +1,19 @@
+{
+  "scenarioId": "TU-0042",
+  "optionName": "Critical Illness",
+  "programId": "TOPUP-FLEXI-FR",
+  "monthlyPremiumEmployee": 22.2,
+  "employerSubsidyPercent": 25,
+  "waitingPeriodDays": 30,
+  "underwritingRequired": true,
+  "compatibleBasePlans": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "enrollmentPath": "Portal > Top-Up Flexi",
+  "effectiveDateRule": "1st of month following enrollment",
+  "payrollDeduction": true,
+  "country": "FR",
+  "language": "en",
+  "chatScenarioRef": "SCN-015"
+}

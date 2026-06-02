@@ -1,0 +1,24 @@
+{
+  "id": "MKT-005",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What mental health coverage is typical in employer plans?",
+  "answer": "Enhanced employer plans commonly offer 8–12 psychologist sessions/year at €0 network copay, plus EAP helpline. Mon Psy provides additional Sécurité sociale sessions separately.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-005.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-005"
+  ],
+  "keywords": [
+    "mental",
+    "health",
+    "market"
+  ],
+  "lastUpdated": "2026-05-26"
+}

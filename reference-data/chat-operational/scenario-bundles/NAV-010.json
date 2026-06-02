@@ -1,0 +1,28 @@
+{
+  "scenarioId": "NAV-010",
+  "label": "Dashboard tiles",
+  "question": "How do I reorder my dashboard tiles?",
+  "widgetType": "process_steps",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-010",
+  "dataPaths": {
+    "faq": "faq/items/NAV-010.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

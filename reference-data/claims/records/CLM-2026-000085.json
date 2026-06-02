@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000085",
+  "employeeId": "EMP-2024-10035",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Dental",
+  "typeId": "DENTAL",
+  "status": "In Review",
+  "submittedDate": "2026-02-02",
+  "processedDate": null,
+  "provider": "Dental Provider Nantes — 95 Rue de la Santé, 75085 Nantes",
+  "description": "Dental service — reference CLM-2026-000085",
+  "amountClaimed": 650.5,
+  "amountCpamReimbursed": 97.58,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000085.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000085.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-02-02",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-02-03",
+      "event": "In Review",
+      "note": "Claim in review"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000085.json"
+}

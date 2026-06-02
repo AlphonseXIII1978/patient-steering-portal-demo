@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-007",
+  "intent": "optical",
+  "category": "Optical",
+  "question": "When can I claim new glasses?",
+  "answer": "Frame allowance renews every 24 months. Lens replacement is allowed when your prescription changes by more than 0.25 diopters or every 24 months, whichever comes first. Global Health Plus provides €350 for frames; Essentiel Santé provides €200.",
+  "source": "coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-007.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-008"
+  ],
+  "chatScenarioIds": [
+    "FAQ-007"
+  ],
+  "keywords": [
+    "glasses",
+    "optical"
+  ],
+  "lastUpdated": "2026-01-15"
+}

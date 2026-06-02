@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-001",
+  "intent": "coverage_check",
+  "category": "Hospitalization",
+  "question": "Am I covered for a private hospital room?",
+  "answer": "Under Global Health Plus, private room costs are reimbursed up to €450 per day after Assurance Maladie deduction, subject to medical necessity. Under Essentiel Santé, only semi-private (double) rooms are covered at 100% BRSS; private room upgrades are at your own expense.",
+  "source": "global-health-plus-policy-wording.md §3.1",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-001.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-002"
+  ],
+  "chatScenarioIds": [
+    "FAQ-001"
+  ],
+  "keywords": [
+    "private",
+    "room"
+  ],
+  "lastUpdated": "2026-01-15"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-046",
+  "intent": "coverage_check",
+  "category": "International",
+  "question": "Am I covered for a private hospital room — extended guidance 46?",
+  "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For international inquiries (ref FAQ-046), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-046.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "INTE-046"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "private",
+    "room",
+    "international"
+  ],
+  "lastUpdated": "2026-01-15"
+}

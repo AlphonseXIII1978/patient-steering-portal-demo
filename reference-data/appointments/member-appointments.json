@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0",
+  "memberId": "EMP-2024-10482",
+  "appointments": [
+    {
+      "appointmentId": "APT-2026-00042",
+      "providerId": "PRV-LYO-001",
+      "providerName": "Centre Médical EB Lyon — Part-Dieu",
+      "specialtyId": "general-practice",
+      "channel": "video",
+      "date": "2026-05-28",
+      "time": "11:00",
+      "status": "completed"
+    }
+  ]
+}

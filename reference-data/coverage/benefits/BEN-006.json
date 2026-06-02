@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-006",
+  "productId": "FR-EHP-002",
+  "productName": "Global Health Plus",
+  "category": "Telemedicine",
+  "benefitName": "Telemedicine benefit tier 2",
+  "coverage": "200% BRSS",
+  "annualLimit": null,
+  "frequency": null,
+  "waitingPeriodDays": 0,
+  "networkRequired": false,
+  "tiersPayantEligible": false,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for telemedicine.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

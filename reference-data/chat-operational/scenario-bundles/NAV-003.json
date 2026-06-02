@@ -1,0 +1,28 @@
+{
+  "scenarioId": "NAV-003",
+  "label": "AI Assistant",
+  "question": "How do I use the AI Benefits Assistant?",
+  "widgetType": "service_access",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-003",
+  "dataPaths": {
+    "faq": "faq/items/NAV-003.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

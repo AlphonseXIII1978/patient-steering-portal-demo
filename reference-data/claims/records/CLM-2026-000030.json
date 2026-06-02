@@ -1,0 +1,38 @@
+{
+  "claimId": "CLM-2026-000030",
+  "employeeId": "EMP-2024-10030",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Optical",
+  "typeId": "OPTICAL",
+  "status": "Submitted",
+  "submittedDate": "2026-07-03",
+  "processedDate": null,
+  "provider": "Optical Provider Paris — 40 Rue de la Santé, 75030 Paris",
+  "description": "Optical service — reference CLM-2026-000030",
+  "amountClaimed": 599,
+  "amountCpamReimbursed": 89.85,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000030.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000030.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-07-03",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000030.json"
+}

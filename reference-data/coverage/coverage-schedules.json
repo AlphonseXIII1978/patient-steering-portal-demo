@@ -1,0 +1,194 @@
+{
+  "coverageSchedules": [
+    {
+      "productId": "FR-EHP-001",
+      "productName": "Essentiel Santé",
+      "country": "FR",
+      "effectiveYear": 2026,
+      "categories": [
+        {
+          "category": "Hospitalization",
+          "description": "Inpatient care supplement on top of Sécurité sociale (Assurance Maladie)",
+          "socialSecurityBase": "BRSS — Base de Remboursement de la Sécurité Sociale",
+          "benefits": [
+            {
+              "benefitCode": "HOSP-ROOM",
+              "benefitName": "Hospital Room",
+              "coverage": "100% BRSS for semi-private room",
+              "annualLimit": null,
+              "waitingPeriodDays": 0,
+              "notes": "Private room not covered under Standard tier"
+            },
+            {
+              "benefitCode": "HOSP-SURGERY",
+              "benefitName": "Surgical Procedures",
+              "coverage": "150% BRSS",
+              "annualLimit": null,
+              "waitingPeriodDays": 0
+            }
+          ]
+        },
+        {
+          "category": "Dental",
+          "benefits": [
+            {
+              "benefitCode": "DENT-PREVENT",
+              "benefitName": "Preventive Dental",
+              "coverage": "100% BRSS (check-ups, scaling)",
+              "annualLimit": null
+            },
+            {
+              "benefitCode": "DENT-PROSTH",
+              "benefitName": "Prosthetics & Crowns",
+              "coverage": "150% BRSS",
+              "annualLimit": "€1,200 per member per year"
+            }
+          ]
+        },
+        {
+          "category": "Optical",
+          "benefits": [
+            {
+              "benefitCode": "OPT-FRAMES",
+              "benefitName": "Frames",
+              "coverage": "€200 allowance",
+              "frequency": "Every 2 years"
+            },
+            {
+              "benefitCode": "OPT-LENSES",
+              "benefitName": "Lenses",
+              "coverage": "100% BRSS for standard lenses"
+            }
+          ]
+        },
+        {
+          "category": "Maternity",
+          "benefits": [
+            {
+              "benefitCode": "MAT-PRENATAL",
+              "benefitName": "Prenatal Care",
+              "coverage": "100% BRSS + €150 birth preparation allowance"
+            }
+          ]
+        },
+        {
+          "category": "Telemedicine",
+          "benefits": [
+            {
+              "benefitCode": "TEL-GP",
+              "benefitName": "24/7 GP Teleconsultation",
+              "coverage": "Unlimited consultations",
+              "copay": "€0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productId": "FR-EHP-002",
+      "productName": "Global Health Plus",
+      "country": "FR",
+      "effectiveYear": 2026,
+      "categories": [
+        {
+          "category": "Hospitalization",
+          "benefits": [
+            {
+              "benefitCode": "HOSP-ROOM-PRIVATE",
+              "benefitName": "Private Room",
+              "coverage": "100% actual costs up to €450/day",
+              "annualLimit": null,
+              "waitingPeriodDays": 0
+            },
+            {
+              "benefitCode": "HOSP-SURGERY",
+              "benefitName": "Surgical Procedures",
+              "coverage": "200% BRSS",
+              "annualLimit": null
+            }
+          ]
+        },
+        {
+          "category": "Dental",
+          "benefits": [
+            {
+              "benefitCode": "DENT-ORTHO",
+              "benefitName": "Orthodontics (dependents under 18)",
+              "coverage": "300% BRSS",
+              "annualLimit": "€2,500 per dependent"
+            },
+            {
+              "benefitCode": "DENT-PROSTH",
+              "benefitName": "Prosthetics & Crowns",
+              "coverage": "300% BRSS",
+              "annualLimit": "€2,000 per member per year"
+            }
+          ]
+        },
+        {
+          "category": "Optical",
+          "benefits": [
+            {
+              "benefitCode": "OPT-FRAMES",
+              "benefitName": "Frames",
+              "coverage": "€350 allowance",
+              "frequency": "Every 2 years"
+            },
+            {
+              "benefitCode": "OPT-PROGRESSIVE",
+              "benefitName": "Progressive Lenses",
+              "coverage": "100% covered"
+            }
+          ]
+        },
+        {
+          "category": "Mental Health",
+          "benefits": [
+            {
+              "benefitCode": "MH-PSYCH",
+              "benefitName": "Psychologist Sessions",
+              "coverage": "12 sessions per year",
+              "copay": "€0 with network provider",
+              "networkRequired": true
+            },
+            {
+              "benefitCode": "MH-EAP",
+              "benefitName": "Employee Assistance Program",
+              "coverage": "24/7 confidential helpline",
+              "copay": "€0"
+            }
+          ]
+        },
+        {
+          "category": "International",
+          "benefits": [
+            {
+              "benefitCode": "INT-EMERG",
+              "benefitName": "International Emergency",
+              "coverage": "Up to €50,000 per trip",
+              "geographicScope": "Worldwide excluding sanctioned countries",
+              "maxTripDurationDays": 90
+            }
+          ]
+        },
+        {
+          "category": "Second Opinion",
+          "benefits": [
+            {
+              "benefitCode": "SMO-SERVICE",
+              "benefitName": "Second Medical Opinion",
+              "coverage": "1 request per serious diagnosis per year",
+              "copay": "€0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "BRSS": "Base de Remboursement de la Sécurité Sociale — the reference reimbursement rate set by French social security",
+    "Mutuelle": "Complementary health insurer providing top-up coverage beyond Assurance Maladie",
+    "Tiers payant": "Third-party payment — insurer pays provider directly, member pays only non-covered portion",
+    "Carte Vitale": "French health insurance card used for social security reimbursement"
+  }
+}

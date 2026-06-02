@@ -1,0 +1,30 @@
+{
+  "scenarioId": "MKT-007",
+  "label": "Surcomplémentaire",
+  "question": "What is the difference between complementary and surcomplémentaire?",
+  "widgetType": "comparison_split",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "faqId": "MKT-007",
+  "dataPaths": {
+    "faq": "faq/items/MKT-007.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [
+      "chat-operational/health-market/france-eb-market-practices-en.json"
+    ],
+    "guardrails": [
+      "chat-operational/guardrails/fwa-blocklist-en.json"
+    ]
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

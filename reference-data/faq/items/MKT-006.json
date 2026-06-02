@@ -1,0 +1,24 @@
+{
+  "id": "MKT-006",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "How does tiers payant work in practice in France?",
+  "answer": "At network providers, present your mutuelle card — you pay only the non-covered portion. Elsewhere, pay upfront, obtain CPAM décompte, then submit to mutuelle (5–15 business days processing).",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-006.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-006"
+  ],
+  "keywords": [
+    "tiers",
+    "payant",
+    "practice"
+  ],
+  "lastUpdated": "2026-05-26"
+}

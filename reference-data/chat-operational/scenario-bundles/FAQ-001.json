@@ -1,0 +1,30 @@
+{
+  "scenarioId": "FAQ-001",
+  "label": "Private room",
+  "question": "Am I covered for a private hospital room?",
+  "widgetType": "coverage_highlight",
+  "category": "Hospitalization",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-001",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-001.json",
+    "benefits": [
+      "coverage/benefits/BEN-001.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [
+      "preauthorization/rules/PA-001.json"
+    ],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

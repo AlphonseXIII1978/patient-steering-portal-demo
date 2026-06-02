@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00061",
+  "name": "Pharmacy Network Partner Lyon 61",
+  "type": "Pharmacy",
+  "city": "Lyon",
+  "country": "FR",
+  "address": "61 Avenue de la République, 75061 Lyon",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 51 61 61 61",
+  "lastVerified": "2026-01-10"
+}

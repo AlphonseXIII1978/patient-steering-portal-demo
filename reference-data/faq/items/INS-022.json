@@ -1,0 +1,26 @@
+{
+  "id": "INS-022",
+  "intent": "coverage_check",
+  "category": "Voluntary",
+  "primaryPillar": "Insurance & Claims",
+  "question": "What voluntary benefits am I already enrolled in?",
+  "answer": "View active voluntary enrollments on the Top-Up Flexi page under **Your active top-ups**, or ask AI to summarize enrolled options and monthly employee cost.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-022.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-022"
+  ],
+  "keywords": [
+    "active",
+    "top-ups"
+  ],
+  "lastUpdated": "2026-05-26"
+}

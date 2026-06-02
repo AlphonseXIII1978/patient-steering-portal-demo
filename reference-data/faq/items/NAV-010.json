@@ -1,0 +1,26 @@
+{
+  "id": "NAV-010",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I reorder my dashboard tiles?",
+  "answer": "On Home under **Your dashboard**, drag the grey **Drag to move** bar on any tile onto another tile to swap positions. Layout saves in your browser. Click **Reset layout** to undo.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-010.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-010"
+  ],
+  "keywords": [
+    "dashboard",
+    "tiles"
+  ],
+  "lastUpdated": "2026-05-26"
+}

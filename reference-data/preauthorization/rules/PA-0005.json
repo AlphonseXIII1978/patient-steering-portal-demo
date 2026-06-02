@@ -1,0 +1,17 @@
+{
+  "preAuthId": "PA-0005",
+  "procedureType": "Rehabilitation stay",
+  "required": false,
+  "minStayNights": 0,
+  "leadTimeBusinessDays": 10,
+  "contactPhone": "+33 1 800 555 0199",
+  "portalPath": "Portal > Pre-authorization > New request",
+  "penaltyIfMissing": null,
+  "emergencyExempt": true,
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-012"
+}

@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00058",
+  "name": "Optician Network Partner Lille 58",
+  "type": "Optician",
+  "city": "Lille",
+  "country": "FR",
+  "address": "58 Avenue de la République, 75058 Lille",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 48 58 58 58",
+  "lastVerified": "2026-01-10"
+}

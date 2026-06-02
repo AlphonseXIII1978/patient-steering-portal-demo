@@ -1,0 +1,32 @@
+{
+  "scenarioId": "MKT-003",
+  "label": "ANI minimums",
+  "question": "What are ANI minimum employer coverage requirements?",
+  "widgetType": "coverage_highlight",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "faqId": "MKT-003",
+  "dataPaths": {
+    "faq": "faq/items/MKT-003.json",
+    "benefits": [
+      "coverage/benefits/BEN-003.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [
+      "chat-operational/health-market/france-eb-market-practices-en.json"
+    ],
+    "guardrails": [
+      "chat-operational/guardrails/fwa-blocklist-en.json"
+    ]
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

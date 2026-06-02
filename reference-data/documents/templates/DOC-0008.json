@@ -1,0 +1,21 @@
+{
+  "documentId": "DOC-0008",
+  "documentType": "CPAM décompte",
+  "claimTypes": [
+    "Optical",
+    "Dental"
+  ],
+  "required": true,
+  "source": "ameli.fr > Mes remboursements",
+  "format": "PDF",
+  "retentionYears": 10,
+  "validationRules": [
+    "Legible",
+    "Date within 12 months",
+    "Member name matches certificate"
+  ],
+  "portalUploadPath": "Portal > Claims > Upload documents",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-004"
+}

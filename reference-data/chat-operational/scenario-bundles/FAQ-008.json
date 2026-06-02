@@ -1,0 +1,30 @@
+{
+  "scenarioId": "FAQ-008",
+  "label": "Telemedicine",
+  "question": "How do I access telemedicine?",
+  "widgetType": "service_access",
+  "category": "Telemedicine",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-008",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-008.json",
+    "benefits": [
+      "coverage/benefits/BEN-008.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [
+      "wellness/programs/WEL-001.json"
+    ],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-015",
+  "productId": "FR-EHP-001",
+  "productName": "Essentiel Santé",
+  "category": "Pharmacy",
+  "benefitName": "Pharmacy benefit tier 1",
+  "coverage": "250% BRSS",
+  "annualLimit": null,
+  "frequency": null,
+  "waitingPeriodDays": 30,
+  "networkRequired": false,
+  "tiersPayantEligible": false,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for pharmacy.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

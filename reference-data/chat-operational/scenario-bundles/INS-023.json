@@ -1,0 +1,34 @@
+{
+  "scenarioId": "INS-023",
+  "label": "Denied claim",
+  "question": "What can I do if my claim is denied?",
+  "widgetType": "checklist_alert",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-023",
+  "dataPaths": {
+    "faq": "faq/items/INS-023.json",
+    "benefits": [
+      "coverage/benefits/BEN-003.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500023.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [
+      "voluntary/scenarios/VOL-0001.json"
+    ],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

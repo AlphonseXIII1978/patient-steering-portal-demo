@@ -1,0 +1,33 @@
+{
+  "scenarioId": "NAV-005",
+  "label": "Claims page",
+  "question": "How do I submit and track a claim in the portal?",
+  "widgetType": "workflow_timeline",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-005",
+  "dataPaths": {
+    "faq": "faq/items/NAV-005.json",
+    "benefits": [],
+    "claims": [
+      "claims/claims-status-mock.json",
+      "claims/records/CLM-2026-500005.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

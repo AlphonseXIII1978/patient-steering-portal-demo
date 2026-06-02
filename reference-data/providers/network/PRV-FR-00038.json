@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00038",
+  "name": "Specialist Network Partner Lille 38",
+  "type": "Specialist",
+  "city": "Lille",
+  "country": "FR",
+  "address": "38 Avenue de la République, 75038 Lille",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 78 38 38 38",
+  "lastVerified": "2026-01-10"
+}

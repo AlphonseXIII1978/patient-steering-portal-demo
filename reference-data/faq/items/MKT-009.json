@@ -1,0 +1,23 @@
+{
+  "id": "MKT-009",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "How does the CPAM décompte fit into reimbursement?",
+  "answer": "After care, download CPAM décompte from ameli.fr. Submit décompte + provider invoice to mutuelle unless tiers payant settled automatically. CPAM typically processes in 5–10 days.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-009.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-009"
+  ],
+  "keywords": [
+    "cpam",
+    "workflow"
+  ],
+  "lastUpdated": "2026-05-26"
+}

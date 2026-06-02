@@ -1,0 +1,24 @@
+{
+  "ruleId": "INT-049",
+  "destinationCountry": "US",
+  "destinationName": "United States",
+  "emergencyMedicalLimit": "€50,000",
+  "maxTripDays": 90,
+  "claimDeadlineDays": 60,
+  "coveredServices": [
+    "Emergency hospitalization",
+    "Emergency surgery",
+    "Medical evacuation"
+  ],
+  "exclusions": [
+    "Planned treatment",
+    "Medical tourism",
+    "Routine dental except pain relief"
+  ],
+  "assistanceHotline": "+33 1 800 555 0177",
+  "euEhicNote": null,
+  "productId": "FR-EHP-002",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-002"
+}

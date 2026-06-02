@@ -1,0 +1,30 @@
+{
+  "scenarioId": "MKT-005",
+  "label": "Mental health market",
+  "question": "What mental health coverage is typical in employer plans?",
+  "widgetType": "usage_meter",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "faqId": "MKT-005",
+  "dataPaths": {
+    "faq": "faq/items/MKT-005.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [
+      "chat-operational/health-market/france-eb-market-practices-en.json"
+    ],
+    "guardrails": [
+      "chat-operational/guardrails/fwa-blocklist-en.json"
+    ]
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

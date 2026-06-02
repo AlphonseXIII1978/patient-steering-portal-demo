@@ -1,0 +1,26 @@
+{
+  "id": "NAV-016",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "What is Wellness Mileage on the Home page?",
+  "answer": "**Wellness Mileage** is a loyalty program on the Home hero card showing your miles balance and tier (Platinum, Gold, Silver, or Explorer). Click the card to open the program modal with earn factors: telemedicine, mental health sessions, wellness screening, gym subsidy, approved claims, voluntary top-up. Miles reflect your utilization profile.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-016.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-016"
+  ],
+  "keywords": [
+    "wellness",
+    "mileage"
+  ],
+  "lastUpdated": "2026-05-26"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "MKT-012",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What wellness benefits are trending in French EB programs?",
+  "answer": "Trending: €30–50/mo gym subsidies, mindfulness apps, ergonomic assessments, nutrition coaching, and preventive screening campaigns integrated with portal booking.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-012.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-012"
+  ],
+  "keywords": [
+    "wellness",
+    "trends"
+  ],
+  "lastUpdated": "2026-05-26"
+}

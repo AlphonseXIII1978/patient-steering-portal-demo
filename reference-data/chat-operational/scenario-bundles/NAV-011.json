@@ -1,0 +1,33 @@
+{
+  "scenarioId": "NAV-011",
+  "label": "Upload documents",
+  "question": "Where do I upload missing claim documents?",
+  "widgetType": "workflow_timeline",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-011",
+  "dataPaths": {
+    "faq": "faq/items/NAV-011.json",
+    "benefits": [],
+    "claims": [
+      "claims/claims-status-mock.json",
+      "claims/records/CLM-2026-500011.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "INS-018",
+  "intent": "coverage_check",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "question": "What documents do I need for a dental reimbursement claim?",
+  "answer": "Dental claims typically require: original invoice (facture), CPAM décompte, treatment plan for prosthetics/orthodontics, and X-rays if applicable. Submit via Claims → New claim → Dental.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-018.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-018"
+  ],
+  "keywords": [
+    "dental",
+    "documents"
+  ],
+  "lastUpdated": "2026-05-26"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "NAV-003",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I use the AI Benefits Assistant?",
+  "answer": "Click **Ask AI** in the header or bottom navigation. The chat opens above the button with predefined topics, visual widgets, and citations. Type a question or expand **Browse common questions**. For crises, call 3114 or emergency 15/112.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-003.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-003"
+  ],
+  "keywords": [
+    "ai",
+    "assistant"
+  ],
+  "lastUpdated": "2026-05-26"
+}

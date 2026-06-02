@@ -1,0 +1,28 @@
+{
+  "scenarioId": "SCN-014",
+  "label": "Recommendations",
+  "question": "What services do you recommend for me?",
+  "widgetType": "recommendation_cards",
+  "category": "Services",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": null,
+  "dataPaths": {
+    "faq": "faq/items/SCN-014.json",
+    "benefits": [
+      "coverage/benefits/BEN-004.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

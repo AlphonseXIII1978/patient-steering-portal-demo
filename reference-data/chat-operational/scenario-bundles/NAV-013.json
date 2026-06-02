@@ -1,0 +1,29 @@
+{
+  "scenarioId": "NAV-013",
+  "label": "Contact page",
+  "question": "How do I contact my advisor or book a consultation?",
+  "widgetType": "contact_card",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-013",
+  "dataPaths": {
+    "faq": "faq/items/NAV-013.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json",
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

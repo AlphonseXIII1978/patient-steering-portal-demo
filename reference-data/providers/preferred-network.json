@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Preferred and network providers for appointment steering (Lyon / Paris demo)",
+  "providers": [
+    {
+      "providerId": "PRV-LYO-001",
+      "name": "Centre Médical EB Lyon — Part-Dieu",
+      "brand": "EB Preferred",
+      "promoted": true,
+      "tier": "preferred",
+      "specialties": ["general-practice", "internal-medicine", "cardiology"],
+      "channels": ["f2f", "video"],
+      "address": "17 Rue de la Part-Dieu, 69003 Lyon",
+      "lat": 45.7608,
+      "lng": 4.8492,
+      "reimbursementPct": 100,
+      "distanceKm": 1.2,
+      "rating": 4.8,
+      "onlineBooking": true,
+      "phone": "+33 4 78 00 10 01",
+      "slots": [
+        { "slotId": "S1", "date": "2026-06-02", "time": "09:15", "channel": "f2f", "specialtyId": "general-practice" },
+        { "slotId": "S2", "date": "2026-06-02", "time": "11:30", "channel": "video", "specialtyId": "general-practice" },
+        { "slotId": "S3", "date": "2026-06-03", "time": "14:00", "channel": "f2f", "specialtyId": "general-practice" }
+      ]
+    },
+    {
+      "providerId": "PRV-LYO-002",
+      "name": "Clinique Santé Confluence",
+      "brand": "Network",
+      "promoted": true,
+      "tier": "preferred",
+      "specialties": ["dermatology", "ent", "general-practice"],
+      "channels": ["f2f"],
+      "address": "8 Quai Antoine Riboud, 69002 Lyon",
+      "lat": 45.7412,
+      "lng": 4.8185,
+      "reimbursementPct": 85,
+      "distanceKm": 2.4,
+      "rating": 4.6,
+      "onlineBooking": true,
+      "phone": "+33 4 78 00 20 02",
+      "slots": [
+        { "slotId": "S4", "date": "2026-06-02", "time": "10:00", "channel": "f2f", "specialtyId": "dermatology" },
+        { "slotId": "S5", "date": "2026-06-04", "time": "16:30", "channel": "f2f", "specialtyId": "ent" }
+      ]
+    },
+    {
+      "providerId": "PRV-LYO-003",
+      "name": "Téléconsultation EB — Same day",
+      "brand": "EB Digital",
+      "promoted": true,
+      "tier": "digital",
+      "specialties": ["general-practice", "pediatrics", "mental-health"],
+      "channels": ["video", "phone"],
+      "address": "Online — no travel",
+      "lat": 45.764,
+      "lng": 4.835,
+      "reimbursementPct": 100,
+      "distanceKm": 0,
+      "rating": 4.7,
+      "onlineBooking": true,
+      "phone": "+33 1 800 555 0199",
+      "slots": [
+        { "slotId": "S6", "date": "2026-06-01", "time": "18:45", "channel": "video", "specialtyId": "general-practice" },
+        { "slotId": "S7", "date": "2026-06-02", "time": "08:30", "channel": "video", "specialtyId": "general-practice" },
+        { "slotId": "S8", "date": "2026-06-02", "time": "19:15", "channel": "phone", "specialtyId": "mental-health" }
+      ]
+    },
+    {
+      "providerId": "PRV-LYO-004",
+      "name": "Cabinet Dr. Martin — Gerland",
+      "brand": "Network",
+      "promoted": false,
+      "tier": "network",
+      "specialties": ["general-practice", "pediatrics"],
+      "channels": ["f2f", "phone"],
+      "address": "42 Avenue Jean Jaurès, 69007 Lyon",
+      "lat": 45.7285,
+      "lng": 4.8421,
+      "reimbursementPct": 70,
+      "distanceKm": 3.8,
+      "rating": 4.4,
+      "onlineBooking": false,
+      "phone": "+33 4 78 00 30 04",
+      "slots": []
+    },
+    {
+      "providerId": "PRV-PAR-001",
+      "name": "Centre Médical EB Paris — Opéra",
+      "brand": "EB Preferred",
+      "promoted": true,
+      "tier": "preferred",
+      "specialties": ["general-practice", "gynecology", "cardiology"],
+      "channels": ["f2f", "video"],
+      "address": "12 Rue de la Paix, 75002 Paris",
+      "lat": 48.8698,
+      "lng": 2.3312,
+      "reimbursementPct": 90,
+      "distanceKm": 28.5,
+      "rating": 4.9,
+      "onlineBooking": true,
+      "phone": "+33 1 80 00 10 05",
+      "slots": [
+        { "slotId": "S9", "date": "2026-06-03", "time": "09:00", "channel": "f2f", "specialtyId": "gynecology" }
+      ]
+    },
+    {
+      "providerId": "PRV-LYO-005",
+      "name": "Urgences & Orientation 24h EB",
+      "brand": "EB Urgent",
+      "promoted": true,
+      "tier": "urgent",
+      "specialties": ["urgent-care"],
+      "channels": ["phone", "video"],
+      "address": "Hotline — France",
+      "lat": 45.764,
+      "lng": 4.835,
+      "reimbursementPct": 100,
+      "distanceKm": 0,
+      "rating": 4.5,
+      "onlineBooking": true,
+      "phone": "+33 1 800 555 0191",
+      "slots": [
+        { "slotId": "S10", "date": "2026-06-01", "time": "ASAP", "channel": "phone", "specialtyId": "urgent-care" }
+      ]
+    }
+  ],
+  "specialties": [
+    { "id": "general-practice", "labels": { "en": "General practice (GP)", "fr": "Médecine générale", "ja": "一般診療" } },
+    { "id": "internal-medicine", "labels": { "en": "Internal medicine", "fr": "Médecine interne", "ja": "内科" } },
+    { "id": "cardiology", "labels": { "en": "Cardiology", "fr": "Cardiologie", "ja": "循環器内科" } },
+    { "id": "dermatology", "labels": { "en": "Dermatology", "fr": "Dermatologie", "ja": "皮膚科" } },
+    { "id": "ent", "labels": { "en": "ENT", "fr": "ORL", "ja": "耳鼻咽喉科" } },
+    { "id": "pediatrics", "labels": { "en": "Pediatrics", "fr": "Pédiatrie", "ja": "小児科" } },
+    { "id": "mental-health", "labels": { "en": "Mental health", "fr": "Santé mentale", "ja": "メンタルヘルス" } },
+    { "id": "gynecology", "labels": { "en": "Gynecology", "fr": "Gynécologie", "ja": "婦人科" } },
+    { "id": "urgent-care", "labels": { "en": "Urgent care navigation", "fr": "Orientation urgences", "ja": "緊急ケア案内" } }
+  ]
+}

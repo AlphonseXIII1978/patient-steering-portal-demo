@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00012",
+  "name": "Hospital Network Partner Marseille 12",
+  "type": "Hospital",
+  "city": "Marseille",
+  "country": "FR",
+  "address": "12 Avenue de la République, 75012 Marseille",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": false,
+  "phone": "+33 1 52 12 12 12",
+  "lastVerified": "2026-01-10"
+}

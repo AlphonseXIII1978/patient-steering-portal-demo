@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000028",
+  "employeeId": "EMP-2024-10028",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Pharmacy",
+  "typeId": "PHARMACY",
+  "status": "Paid",
+  "submittedDate": "2026-05-01",
+  "processedDate": "2026-05-03",
+  "provider": "Pharmacy Provider Lille — 38 Rue de la Santé, 75028 Lille",
+  "description": "Pharmacy service — reference CLM-2026-000028",
+  "amountClaimed": 564.4,
+  "amountCpamReimbursed": 84.66,
+  "amountMutuelleReimbursed": 407.78,
+  "memberOutOfPocket": 71.96,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000028.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000028.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-05-01",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-05-02",
+      "event": "Paid",
+      "note": "Claim paid"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000028.json"
+}

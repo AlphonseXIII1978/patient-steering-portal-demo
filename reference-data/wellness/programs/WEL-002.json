@@ -1,0 +1,14 @@
+{
+  "programId": "WEL-002",
+  "name": "Mindfulness app — offering 3",
+  "category": "Wellness",
+  "productId": "FR-EHP-002",
+  "description": "Voluntary or included wellness program for French employees. Mindfulness app supports preventive health under mutuelle framework.",
+  "accessMethod": "Portal > Services > Wellness",
+  "copay": "€0",
+  "limit": "Unlimited",
+  "eligibility": "Active employees enrolled in eligible plan",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-010"
+}

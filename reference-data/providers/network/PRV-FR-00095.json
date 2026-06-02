@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00095",
+  "name": "Telemedicine Network Partner Nantes 95",
+  "type": "Telemedicine",
+  "city": "Nantes",
+  "country": "FR",
+  "address": "95 Avenue de la République, 75095 Nantes",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 85 95 95 95",
+  "lastVerified": "2026-01-10"
+}

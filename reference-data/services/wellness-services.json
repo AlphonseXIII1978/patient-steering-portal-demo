@@ -1,0 +1,145 @@
+{
+  "services": [
+    {
+      "serviceId": "SVC-TEL-001",
+      "name": "24/7 GP Telemedicine",
+      "category": "Telemedicine",
+      "description": "Speak with a general practitioner by video or phone anytime. Prescriptions issued electronically when clinically appropriate.",
+      "eligibleProducts": ["FR-EHP-001", "FR-EHP-002"],
+      "accessMethod": "Portal > Services > Telemedicine",
+      "copay": "€0",
+      "recommendedFor": ["Minor illness", "Prescription renewal", "Medical advice when GP unavailable"],
+      "notFor": ["Emergency — call 15 or 112", "Specialist referral without GP assessment"]
+    },
+    {
+      "serviceId": "SVC-MH-001",
+      "name": "Network Psychologist",
+      "category": "Mental Health",
+      "description": "Book sessions with contracted psychologists. 12 sessions/year included under Global Health Plus.",
+      "eligibleProducts": ["FR-EHP-002"],
+      "accessMethod": "Portal > Find Care > Mental Health",
+      "copay": "€0 (network)",
+      "recommendedFor": ["Stress management", "Anxiety", "Work-life balance", "Family issues"],
+      "remainingSessionsHint": true
+    },
+    {
+      "serviceId": "SVC-EAP-001",
+      "name": "Employee Assistance Program (EAP)",
+      "category": "Mental Health",
+      "description": "Confidential 24/7 helpline for personal and work-related concerns. Available in English and French.",
+      "eligibleProducts": ["FR-EHP-002"],
+      "accessMethod": "Phone: +33 1 800 555 0777 (confidential)",
+      "copay": "€0",
+      "recommendedFor": ["Crisis support", "Legal/financial guidance referral", "Manager consultation"]
+    },
+    {
+      "serviceId": "SVC-WELL-001",
+      "name": "Annual Wellness Screening",
+      "category": "Preventive",
+      "description": "Blood panel, BMI, blood pressure check at network lab. One per calendar year.",
+      "eligibleProducts": ["FR-EHP-001", "FR-EHP-002"],
+      "accessMethod": "Portal > Services > Wellness Screening > Book appointment",
+      "copay": "€0",
+      "recommendedFor": ["Employees who haven't screened in 12+ months", "Preventive health focus"]
+    },
+    {
+      "serviceId": "SVC-WELL-002",
+      "name": "Gym Subsidy",
+      "category": "Wellness",
+      "description": "Reimbursement up to €40/month for approved fitness facilities.",
+      "eligibleProducts": ["FR-WEL-001"],
+      "accessMethod": "Portal > Wellness Pack > Submit gym receipt",
+      "copay": "Member pays upfront, claims monthly",
+      "recommendedFor": ["Active lifestyle", "Wellness Pack enrollees not yet using subsidy"]
+    },
+    {
+      "serviceId": "SVC-WELL-003",
+      "name": "Nutrition Coaching",
+      "category": "Wellness",
+      "description": "Four 30-minute sessions per year with certified nutritionist.",
+      "eligibleProducts": ["FR-WEL-001"],
+      "accessMethod": "Portal > Wellness Pack > Book nutrition session",
+      "sessionsPerYear": 4,
+      "recommendedFor": ["Weight management", "Diabetes prevention", "General nutrition guidance"]
+    },
+    {
+      "serviceId": "SVC-WELL-004",
+      "name": "Mindfulness App Premium",
+      "category": "Wellness",
+      "description": "Premium subscription to CalmWork mindfulness and sleep app.",
+      "eligibleProducts": ["FR-WEL-001"],
+      "accessMethod": "Portal > Wellness Pack > Activate app code",
+      "recommendedFor": ["Stress reduction", "Sleep improvement"]
+    },
+    {
+      "serviceId": "SVC-INT-001",
+      "name": "International Emergency Assistance",
+      "category": "International",
+      "description": "Emergency medical coverage and coordination while traveling outside France.",
+      "eligibleProducts": ["FR-EHP-002"],
+      "accessMethod": "Before travel: Portal > Travel > Register trip. Emergency: +33 1 800 555 0911",
+      "coverageLimit": "€50,000 per trip",
+      "recommendedFor": ["Business travel", "Holiday abroad", "International assignees"]
+    },
+    {
+      "serviceId": "SVC-SMO-001",
+      "name": "Second Medical Opinion",
+      "category": "Care Navigation",
+      "description": "Independent specialist review for serious diagnoses (oncology, cardiac surgery, etc.).",
+      "eligibleProducts": ["FR-EHP-002"],
+      "accessMethod": "Portal > Services > Second Opinion > Submit request",
+      "limit": "1 per serious diagnosis per year",
+      "recommendedFor": ["Major diagnosis confirmation", "Treatment plan review"]
+    },
+    {
+      "serviceId": "SVC-OPT-001",
+      "name": "Network Optician (Tiers Payant)",
+      "category": "Optical",
+      "description": "Direct billing at partner opticians — pay only non-covered portion.",
+      "eligibleProducts": ["FR-EHP-001", "FR-EHP-002"],
+      "accessMethod": "Portal > Find Care > Opticians",
+      "recommendedFor": ["Upcoming glasses renewal", "Lens replacement"]
+    },
+    {
+      "serviceId": "SVC-DENT-001",
+      "name": "Dental Devis Pre-approval",
+      "category": "Dental",
+      "description": "Submit treatment quote before major dental work to confirm coverage.",
+      "eligibleProducts": ["FR-EHP-001", "FR-EHP-002"],
+      "accessMethod": "Portal > Claims > Pre-approval > Dental devis",
+      "recommendedFor": ["Crowns", "Prosthetics over €500", "Orthodontics"]
+    }
+  ],
+  "recommendationRules": [
+    {
+      "ruleId": "REC-001",
+      "condition": "lastWellnessScreening older than 12 months or null",
+      "recommendServiceIds": ["SVC-WELL-001"],
+      "message": "You're due for your annual wellness screening — it's fully covered."
+    },
+    {
+      "ruleId": "REC-002",
+      "condition": "mentalHealthSessionsUsed < 3 and product is FR-EHP-002",
+      "recommendServiceIds": ["SVC-MH-001", "SVC-EAP-001"],
+      "message": "Mental health support is included in your plan — sessions available at no copay."
+    },
+    {
+      "ruleId": "REC-003",
+      "condition": "has Wellness Pack and gymSubsidyUsedThisMonth is false",
+      "recommendServiceIds": ["SVC-WELL-002"],
+      "message": "Don't forget your €40/month gym subsidy with Wellness Pack."
+    },
+    {
+      "ruleId": "REC-004",
+      "condition": "telemedicineUsed is false",
+      "recommendServiceIds": ["SVC-TEL-001"],
+      "message": "24/7 GP telemedicine is included — convenient for minor health questions."
+    },
+    {
+      "ruleId": "REC-005",
+      "condition": "pending dental claim exists",
+      "recommendServiceIds": ["SVC-DENT-001"],
+      "message": "You have a claim pending documents — upload your CPAM décompte to complete processing."
+    }
+  ]
+}

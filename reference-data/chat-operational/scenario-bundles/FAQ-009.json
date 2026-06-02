@@ -1,0 +1,30 @@
+{
+  "scenarioId": "FAQ-009",
+  "label": "Child orthodontics",
+  "question": "Is orthodontic treatment covered for my child?",
+  "widgetType": "dependent_benefit",
+  "category": "Dental",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-009",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-009.json",
+    "benefits": [
+      "coverage/benefits/BEN-009.json"
+    ],
+    "claims": [],
+    "providers": [
+      "providers/network/PRV-FR-00009.json"
+    ],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

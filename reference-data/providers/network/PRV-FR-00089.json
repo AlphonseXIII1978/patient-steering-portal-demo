@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00089",
+  "name": "Dentist Network Partner Rennes 89",
+  "type": "Dentist",
+  "city": "Rennes",
+  "country": "FR",
+  "address": "89 Avenue de la République, 75089 Rennes",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 79 89 89 89",
+  "lastVerified": "2026-01-10"
+}

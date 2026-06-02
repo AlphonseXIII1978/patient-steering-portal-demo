@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00064",
+  "name": "GP Network Partner Nice 64",
+  "type": "GP",
+  "city": "Nice",
+  "country": "FR",
+  "address": "64 Avenue de la République, 75064 Nice",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 54 64 64 64",
+  "lastVerified": "2026-01-10"
+}

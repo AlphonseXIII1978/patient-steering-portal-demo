@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Patient steering chat scenarios (12) — independent from Project 6 NAV/INS scenarios",
+  "pillars": [
+    { "id": "care-journey", "label": "Care Journey", "count": 6 },
+    { "id": "booking", "label": "Appointments", "count": 4 },
+    { "id": "coverage-lite", "label": "Coverage (light)", "count": 2 }
+  ],
+  "scenarios": [
+    {
+      "id": "CARE-001",
+      "pillar": "care-journey",
+      "category": "Care Journey",
+      "label": "How symptom checker works",
+      "question": "How does the symptom checker work?",
+      "widgetType": "journey_steps",
+      "citations": ["care/symptom-triage-rules.json"],
+      "answer": "The **symptom checker** asks who is affected, your main symptom, duration, and severity. It runs a **mock triage** (not a diagnosis) and suggests a **specialty and channel** (video, in-person, or phone).\n\nNext you review the **care recommendation**, then **book** at a preferred EB centre — similar to steering apps like Sanitas."
+    },
+    {
+      "id": "CARE-002",
+      "pillar": "care-journey",
+      "category": "Care Journey",
+      "label": "Is this a diagnosis?",
+      "question": "Is the symptom checker giving me a diagnosis?",
+      "widgetType": "care_tip",
+      "citations": ["care/symptom-triage-rules.json"],
+      "answer": "**No.** The checker only suggests a care pathway and specialty for booking. It cannot confirm a medical condition.\n\nCall **15** or **112** in an emergency. For clinical advice, speak to a licensed professional at your appointment."
+    },
+    {
+      "id": "CARE-003",
+      "pillar": "care-journey",
+      "category": "Care Journey",
+      "label": "Video vs in-person",
+      "question": "When should I choose video or in-person?",
+      "widgetType": "care_tip",
+      "citations": ["providers/preferred-network.json"],
+      "answer": "**Video** suits routine GP, follow-ups, and mental health when examination is limited.\n\n**In-person** is better for skin lesions, ENT, hands-on exams, or when triage flags in-person care.\n\nYour triage result pre-selects channels; you can change them when booking."
+    },
+    {
+      "id": "CARE-004",
+      "pillar": "care-journey",
+      "category": "Care Journey",
+      "label": "Preferred providers",
+      "question": "What are preferred EB providers?",
+      "widgetType": "provider_cards",
+      "citations": ["providers/preferred-network.json"],
+      "answer": "**Preferred centres** are contracted with EB Solutions for online booking, transparent pricing, and quality steering — shown with an **EB Preferred** badge.\n\nNetwork providers may require a phone call to book. We sort promoted centres first in search results."
+    },
+    {
+      "id": "CARE-005",
+      "pillar": "care-journey",
+      "category": "Care Journey",
+      "label": "Pediatric symptoms",
+      "question": "Can I check symptoms for my child?",
+      "widgetType": "journey_steps",
+      "citations": ["patients/member-profiles.json"],
+      "answer": "Yes. In step 1 choose **My child** (dependents on your contract). Triage may route to **pediatrics** or **GP** depending on age and symptoms.\n\nLucas Cruise (demo dependent) is on Tom's Global Health Plus contract."
+    },
+    {
+      "id": "CARE-006",
+      "pillar": "care-journey",
+      "category": "Care Journey",
+      "label": "Emergency guidance",
+      "question": "I have severe chest pain — what should I do?",
+      "widgetType": "care_tip",
+      "citations": ["care/symptom-triage-rules.json"],
+      "answer": "**Call 15 (SAMU) or 112 immediately** if you have severe or sudden chest pain, breathing difficulty, or other life-threatening symptoms.\n\nDo not rely on this portal for emergencies. After stabilisation, EB can help with claims and follow-up appointments."
+    },
+    {
+      "id": "BOOK-001",
+      "pillar": "booking",
+      "category": "Appointments",
+      "label": "Book online vs phone",
+      "question": "How do I book an appointment online?",
+      "widgetType": "journey_steps",
+      "citations": ["providers/preferred-network.json"],
+      "answer": "1. **Intent** — choose online booking (connected centres) or network phone search.\n2. **Search** — specialty, channel (f2f/video/phone), timing.\n3. **Providers** — promoted centres listed first.\n4. **Confirm** — pick a slot and add to your calendar."
+    },
+    {
+      "id": "BOOK-002",
+      "pillar": "booking",
+      "category": "Appointments",
+      "label": "Modify or cancel",
+      "question": "How do I cancel or change an appointment?",
+      "widgetType": "appointment_slots",
+      "citations": ["appointments/member-appointments.json"],
+      "answer": "Open **Appointments**, select your visit, then **Modify** or **Cancel**. Changes sync to the demo calendar only (prototype).\n\nFor phone-booked network visits, call the centre directly using the number on your confirmation."
+    },
+    {
+      "id": "BOOK-003",
+      "pillar": "booking",
+      "category": "Appointments",
+      "label": "Soonest available",
+      "question": "I need the soonest appointment possible",
+      "widgetType": "provider_cards",
+      "citations": ["providers/preferred-network.json"],
+      "answer": "In booking search, set timing to **As soon as possible**. **EB Digital teleconsultation** often has same-day video slots.\n\nUrgent orientation is available 24/7 via phone for steering (not a substitute for SAMU)."
+    },
+    {
+      "id": "BOOK-004",
+      "pillar": "booking",
+      "category": "Appointments",
+      "label": "Find doctor near Paris",
+      "question": "Find a doctor near me in Paris",
+      "widgetType": "provider_cards",
+      "citations": ["providers/preferred-network.json", "patients/member-profiles.json"],
+      "answer": "Search uses your profile location (**Paris 75002** demo). Centres within **30 km** are listed with distance.\n\n**Centre Médical EB Paris — Opéra** is the closest preferred site with online booking (Lyon network sites also appear within 30 km)."
+    },
+    {
+      "id": "COV-001",
+      "pillar": "coverage-lite",
+      "category": "Coverage (light)",
+      "label": "Specialist coverage",
+      "question": "Is my specialist visit covered?",
+      "widgetType": "care_tip",
+      "citations": ["products/product-catalog.json"],
+      "answer": "On **Global Health Plus**, specialist visits are covered **after GP referral** at 80% BRSS in-network (demo rule).\n\nThis portal steers you to care first; open **Account** for full schedule and claims later."
+    },
+    {
+      "id": "COV-002",
+      "pillar": "coverage-lite",
+      "category": "Coverage (light)",
+      "label": "Claims after visit",
+      "question": "How do I claim after my appointment?",
+      "widgetType": "care_tip",
+      "citations": ["claims/claims-guide.json"],
+      "answer": "After your visit, upload the **feuille de soins** and invoice via the claims area (coming in a later release). Tier payant applies at preferred centres.\n\nFor now, use **Account** for policy documents and support phone."
+    }
+  ]
+}

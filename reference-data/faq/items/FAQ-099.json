@@ -1,0 +1,23 @@
+{
+  "id": "FAQ-099",
+  "intent": "dental",
+  "category": "General",
+  "question": "Is orthodontic treatment covered for my child — extended guidance 99?",
+  "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For general inquiries (ref FAQ-099), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-099.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-001"
+  ],
+  "relatedBenefitCodes": [
+    "GENE-049"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "orthodontics",
+    "general"
+  ],
+  "lastUpdated": "2026-01-15"
+}

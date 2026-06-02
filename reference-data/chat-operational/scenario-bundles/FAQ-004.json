@@ -1,0 +1,32 @@
+{
+  "scenarioId": "FAQ-004",
+  "label": "Submit a claim",
+  "question": "How do I submit a reimbursement claim?",
+  "widgetType": "workflow_timeline",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-004",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-004.json",
+    "benefits": [
+      "coverage/benefits/BEN-004.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500004.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

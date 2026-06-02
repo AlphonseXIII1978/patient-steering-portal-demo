@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000059",
+  "employeeId": "EMP-2024-10009",
+  "contractId": "CNT-FR-2026-001",
+  "type": "General",
+  "typeId": "GENERAL",
+  "status": "Rejected",
+  "submittedDate": "2026-12-04",
+  "processedDate": "2026-12-06",
+  "provider": "General Provider Rennes — 69 Rue de la Santé, 75059 Rennes",
+  "description": "General service — reference CLM-2026-000059",
+  "amountClaimed": 200.7,
+  "amountCpamReimbursed": 30.1,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000059.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000059.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-12-05",
+      "event": "Rejected",
+      "note": "Claim rejected"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000059.json"
+}

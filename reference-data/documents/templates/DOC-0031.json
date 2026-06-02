@@ -1,0 +1,24 @@
+{
+  "documentId": "DOC-0031",
+  "documentType": "Network attestation",
+  "claimTypes": [
+    "Optical",
+    "Dental",
+    "Mental Health",
+    "Hospitalization",
+    "Pharmacy"
+  ],
+  "required": true,
+  "source": "Healthcare provider",
+  "format": "Photo scan accepted",
+  "retentionYears": 10,
+  "validationRules": [
+    "Legible",
+    "Date within 12 months",
+    "Member name matches certificate"
+  ],
+  "portalUploadPath": "Portal > Claims > Upload documents",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-004"
+}

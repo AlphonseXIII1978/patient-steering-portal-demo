@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00028",
+  "name": "Hospital Network Partner Lille 28",
+  "type": "Hospital",
+  "city": "Lille",
+  "country": "FR",
+  "address": "28 Avenue de la République, 75028 Lille",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 68 28 28 28",
+  "lastVerified": "2026-01-10"
+}

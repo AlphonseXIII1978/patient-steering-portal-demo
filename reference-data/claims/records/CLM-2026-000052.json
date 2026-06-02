@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000052",
+  "employeeId": "EMP-2024-10002",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Pharmacy",
+  "typeId": "PHARMACY",
+  "status": "Paid",
+  "submittedDate": "2026-05-25",
+  "processedDate": "2026-05-27",
+  "provider": "Pharmacy Provider Marseille — 62 Rue de la Santé, 75052 Marseille",
+  "description": "Pharmacy service — reference CLM-2026-000052",
+  "amountClaimed": 979.6,
+  "amountCpamReimbursed": 146.94,
+  "amountMutuelleReimbursed": 707.76,
+  "memberOutOfPocket": 124.9,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000052.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000052.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-05-25",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-05-26",
+      "event": "Paid",
+      "note": "Claim paid"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000052.json"
+}

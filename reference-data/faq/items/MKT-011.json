@@ -1,0 +1,23 @@
+{
+  "id": "MKT-011",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "How common is telemedicine in French employee benefits?",
+  "answer": "Over 60% of large French employers bundle telemedicine; typical €0 copay 24/7 GP access via app. Utilization averages 8–12% of eligible employees annually.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-011.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-011"
+  ],
+  "keywords": [
+    "telemedicine",
+    "trends"
+  ],
+  "lastUpdated": "2026-05-26"
+}

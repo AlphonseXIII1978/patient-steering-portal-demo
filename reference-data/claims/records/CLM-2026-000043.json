@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000043",
+  "employeeId": "EMP-2024-10043",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Dental",
+  "typeId": "DENTAL",
+  "status": "In Review",
+  "submittedDate": "2026-08-16",
+  "processedDate": null,
+  "provider": "Dental Provider Toulouse — 53 Rue de la Santé, 75043 Toulouse",
+  "description": "Dental service — reference CLM-2026-000043",
+  "amountClaimed": 823.9,
+  "amountCpamReimbursed": 123.59,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000043.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000043.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-08-16",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-08-17",
+      "event": "In Review",
+      "note": "Claim in review"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000043.json"
+}

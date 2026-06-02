@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-090",
+  "productId": "FR-EHP-002",
+  "productName": "Global Health Plus",
+  "category": "Hospitalization",
+  "benefitName": "Hospitalization benefit tier 1",
+  "coverage": "200% BRSS",
+  "annualLimit": null,
+  "frequency": null,
+  "waitingPeriodDays": 30,
+  "networkRequired": false,
+  "tiersPayantEligible": false,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for hospitalization.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

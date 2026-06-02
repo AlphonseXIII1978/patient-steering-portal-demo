@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00071",
+  "name": "Telemedicine Network Partner Lyon 71",
+  "type": "Telemedicine",
+  "city": "Lyon",
+  "country": "FR",
+  "address": "71 Avenue de la République, 75071 Lyon",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 61 71 71 71",
+  "lastVerified": "2026-01-10"
+}

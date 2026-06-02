@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000034",
+  "employeeId": "EMP-2024-10034",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Pharmacy",
+  "typeId": "PHARMACY",
+  "status": "Paid",
+  "submittedDate": "2026-11-07",
+  "processedDate": "2026-11-09",
+  "provider": "Pharmacy Provider Nice — 44 Rue de la Santé, 75034 Nice",
+  "description": "Pharmacy service — reference CLM-2026-000034",
+  "amountClaimed": 668.2,
+  "amountCpamReimbursed": 100.23,
+  "amountMutuelleReimbursed": 482.77,
+  "memberOutOfPocket": 85.2,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000034.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000034.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-11-07",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-11-08",
+      "event": "Paid",
+      "note": "Claim paid"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000034.json"
+}

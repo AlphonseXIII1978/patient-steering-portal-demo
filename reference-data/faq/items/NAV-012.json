@@ -1,0 +1,26 @@
+{
+  "id": "NAV-012",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I contact member services or escalate to a human?",
+  "answer": "For complex issues, call Member Services at **+33 1 800 555 0100** (footer). Emergency medical: **15** or **112**. Mental health crisis: **3114**. The AI can explain processes but cannot guarantee payment or handle fraud investigations.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-012.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-012"
+  ],
+  "keywords": [
+    "contact",
+    "support"
+  ],
+  "lastUpdated": "2026-05-26"
+}

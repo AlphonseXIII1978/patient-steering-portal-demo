@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000076",
+  "employeeId": "EMP-2024-10026",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Pharmacy",
+  "typeId": "PHARMACY",
+  "status": "Paid",
+  "submittedDate": "2026-05-21",
+  "processedDate": "2026-05-23",
+  "provider": "Pharmacy Provider Strasbourg — 86 Rue de la Santé, 75076 Strasbourg",
+  "description": "Pharmacy service — reference CLM-2026-000076",
+  "amountClaimed": 494.8,
+  "amountCpamReimbursed": 74.22,
+  "amountMutuelleReimbursed": 357.49,
+  "memberOutOfPocket": 63.09,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000076.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000076.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-05-21",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-05-22",
+      "event": "Paid",
+      "note": "Claim paid"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000076.json"
+}

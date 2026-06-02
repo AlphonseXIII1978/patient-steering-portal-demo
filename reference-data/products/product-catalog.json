@@ -1,0 +1,71 @@
+{
+  "market": "France",
+  "marketNote": "French Employee Benefits (mutuelle / complementary health) — reference data in English for prototype use",
+  "lastUpdated": "2026-01-15",
+  "products": [
+    {
+      "productId": "FR-EHP-001",
+      "productName": "Essentiel Santé",
+      "productType": "Complementary Health (Mutuelle)",
+      "tier": "Standard",
+      "description": "Employer-sponsored complementary health coverage aligned with French collective agreement minimums (ANI). Covers hospitalization, dental, optical, and preventive care on top of Sécurité sociale reimbursements.",
+      "eligibleAudience": ["Employee", "Dependent"],
+      "countries": ["FR"],
+      "languages": ["en", "fr"],
+      "baseSocialSecurityIntegration": true,
+      "features": [
+        "Hospitalization top-up (100% BRSS)",
+        "Dental — 150% BRSS on prosthetics",
+        "Optical — €200 frame allowance every 2 years",
+        "Maternity — enhanced prenatal coverage",
+        "Telemedicine — 24/7 GP access",
+        "Preventive check-ups — annual wellness screening"
+      ],
+      "annualPremiumEmployee": 420.0,
+      "annualPremiumEmployer": 1260.0,
+      "currency": "EUR"
+    },
+    {
+      "productId": "FR-EHP-002",
+      "productName": "Global Health Plus",
+      "productType": "Complementary Health (Mutuelle) — Enhanced",
+      "tier": "Premium",
+      "description": "Enhanced complementary health for executives and international assignees. Includes private room hospitalization, international emergency coverage, and expanded mental health benefits.",
+      "eligibleAudience": ["Employee", "Dependent"],
+      "countries": ["FR"],
+      "languages": ["en", "fr"],
+      "baseSocialSecurityIntegration": true,
+      "features": [
+        "Private room hospitalization (100% actual costs up to €450/day)",
+        "Dental — 300% BRSS including orthodontics for dependents under 18",
+        "Optical — €350 frame allowance + progressive lenses",
+        "Mental health — 12 sessions/year with network psychologist",
+        "International emergency — up to €50,000 per trip",
+        "Second medical opinion service",
+        "Concierge care navigation"
+      ],
+      "annualPremiumEmployee": 890.0,
+      "annualPremiumEmployer": 2670.0,
+      "currency": "EUR"
+    },
+    {
+      "productId": "FR-WEL-001",
+      "productName": "Wellness Pack",
+      "productType": "Voluntary Wellness Add-on",
+      "tier": "Add-on",
+      "description": "Optional wellness bundle including gym subsidy, nutrition coaching, and stress management programs. Complements mutuelle coverage.",
+      "eligibleAudience": ["Employee"],
+      "countries": ["FR"],
+      "languages": ["en", "fr"],
+      "features": [
+        "Gym subsidy — up to €40/month",
+        "Nutrition coaching — 4 sessions/year",
+        "Mindfulness app premium subscription",
+        "Ergonomic workstation assessment"
+      ],
+      "annualPremiumEmployee": 180.0,
+      "annualPremiumEmployer": 180.0,
+      "currency": "EUR"
+    }
+  ]
+}

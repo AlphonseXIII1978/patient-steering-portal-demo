@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00090",
+  "name": "Optician Network Partner Paris 90",
+  "type": "Optician",
+  "city": "Paris",
+  "country": "FR",
+  "address": "90 Avenue de la République, 75090 Paris",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": false,
+  "phone": "+33 1 80 90 90 90",
+  "lastVerified": "2026-01-10"
+}

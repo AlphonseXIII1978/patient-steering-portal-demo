@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-074",
+  "intent": "pharmacy",
+  "category": "Voluntary",
+  "question": "How are pharmacy costs reimbursed — extended guidance 74?",
+  "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For voluntary inquiries (ref FAQ-074), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-074.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [
+    "VOLU-024"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "pharmacy",
+    "copay",
+    "voluntary"
+  ],
+  "lastUpdated": "2026-01-15"
+}

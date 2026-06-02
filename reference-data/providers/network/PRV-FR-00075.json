@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00075",
+  "name": "Psychologist Network Partner Nantes 75",
+  "type": "Psychologist",
+  "city": "Nantes",
+  "country": "FR",
+  "address": "75 Avenue de la République, 75075 Nantes",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 65 75 75 75",
+  "lastVerified": "2026-01-10"
+}

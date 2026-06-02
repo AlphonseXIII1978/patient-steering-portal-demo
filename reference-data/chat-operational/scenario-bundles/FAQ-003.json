@@ -1,0 +1,32 @@
+{
+  "scenarioId": "FAQ-003",
+  "label": "Add dependent",
+  "question": "How do I add a dependent to my coverage?",
+  "widgetType": "process_steps",
+  "category": "Enrollment",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-003",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-003.json",
+    "benefits": [
+      "coverage/benefits/BEN-003.json"
+    ],
+    "claims": [],
+    "providers": [
+      "providers/network/PRV-FR-00003.json"
+    ],
+    "enrollment": [
+      "enrollment/scenarios/ENR-0001.json"
+    ],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

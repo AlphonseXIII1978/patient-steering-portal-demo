@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00034",
+  "name": "Optician Network Partner Nice 34",
+  "type": "Optician",
+  "city": "Nice",
+  "country": "FR",
+  "address": "34 Avenue de la République, 75034 Nice",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 74 34 34 34",
+  "lastVerified": "2026-01-10"
+}

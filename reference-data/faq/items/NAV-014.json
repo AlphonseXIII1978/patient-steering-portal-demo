@@ -1,0 +1,26 @@
+{
+  "id": "NAV-014",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I update my profile or manage family members?",
+  "answer": "Open **Profile** from the menu or Home **My profile** / **Family members** tiles. Edit personal info (name, DOB) and contact details (email, phone, address). View family members with coverage status; use **Add family member** for dependent enrollment (prototype — local state only).",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-014.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-014"
+  ],
+  "keywords": [
+    "profile",
+    "page"
+  ],
+  "lastUpdated": "2026-05-26"
+}

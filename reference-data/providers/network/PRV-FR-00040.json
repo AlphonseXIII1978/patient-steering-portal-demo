@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00040",
+  "name": "GP Network Partner Paris 40",
+  "type": "GP",
+  "city": "Paris",
+  "country": "FR",
+  "address": "40 Avenue de la République, 75040 Paris",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 80 40 40 40",
+  "lastVerified": "2026-01-10"
+}

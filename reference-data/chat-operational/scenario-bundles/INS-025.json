@@ -1,0 +1,30 @@
+{
+  "scenarioId": "INS-025",
+  "label": "Dental & optical limits",
+  "question": "What are my dental and optical annual limits?",
+  "widgetType": "allowance_tracker",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-025",
+  "dataPaths": {
+    "faq": "faq/items/INS-025.json",
+    "benefits": [
+      "coverage/benefits/BEN-005.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [
+      "voluntary/scenarios/VOL-0001.json"
+    ],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

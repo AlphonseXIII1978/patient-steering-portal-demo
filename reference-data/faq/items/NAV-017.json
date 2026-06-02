@@ -1,0 +1,26 @@
+{
+  "id": "NAV-017",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "What are the Action required notifications on Home?",
+  "answer": "**Action required** on Home groups all items needing your attention — currently claims with **Pending Documents** status. It shows a count badge, coral-styled alert cards per claim, missing document lists, **Upload now** buttons, and **View all claims**. Separate from **Today's focus**, which shows recommendations only.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-017.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-017"
+  ],
+  "keywords": [
+    "action",
+    "required"
+  ],
+  "lastUpdated": "2026-05-26"
+}

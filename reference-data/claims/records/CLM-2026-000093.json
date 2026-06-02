@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000093",
+  "employeeId": "EMP-2024-10043",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Hospitalization",
+  "typeId": "HOSPITALIZATION",
+  "status": "Approved",
+  "submittedDate": "2026-10-10",
+  "processedDate": "2026-10-12",
+  "provider": "Hospitalization Provider Toulouse — 13 Rue de la Santé, 75093 Toulouse",
+  "description": "Hospitalization service — reference CLM-2026-000093",
+  "amountClaimed": 788.9,
+  "amountCpamReimbursed": 118.34,
+  "amountMutuelleReimbursed": 569.98,
+  "memberOutOfPocket": 100.58,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000093.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000093.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-10-10",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-10-11",
+      "event": "Approved",
+      "note": "Claim approved"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000093.json"
+}

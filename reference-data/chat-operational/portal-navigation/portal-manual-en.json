@@ -1,0 +1,192 @@
+{
+  "version": "4.0",
+  "market": "France",
+  "language": "en",
+  "product": "EB Solutions Employee Portal",
+  "lastUpdated": "2026-05-26",
+  "purpose": "Conversational portal navigation manual for App Navigation chat scenarios (v4.0 — Contact, Profile, Plan detail, Wellness Mileage, Action required)",
+  "routes": [
+    { "path": "/", "label": "Home", "description": "Dashboard — KPIs, Wellness Mileage, Action required, Today's focus, draggable tiles" },
+    { "path": "/coverage", "label": "My Coverage", "description": "Certificate, dependents, glossary, benefit schedule; links to plan detail pages" },
+    { "path": "/plans/global-health-plus", "label": "Global Health Plus", "description": "Primary plan detail — features, schedule, utilization, recent claims" },
+    { "path": "/plans/wellness-pack", "label": "Wellness Pack", "description": "Add-on plan detail — wellness features and services" },
+    { "path": "/top-up", "label": "Top-Up Flexi", "description": "Voluntary benefits catalog and enrollment" },
+    { "path": "/claims", "label": "Claims", "description": "List, detail, filters, new claim wizard; deep links ?new=true and ?id=CLM-xxx" },
+    { "path": "/services", "label": "Services", "description": "Wellness and care programs with category filters" },
+    { "path": "/contact", "label": "Contact", "description": "Advisor card, branch office + map, request form, consultation booking" },
+    { "path": "/profile", "label": "Profile", "description": "Editable personal/contact details and family members" }
+  ],
+  "sections": [
+    {
+      "sectionId": "NAV-OVERVIEW",
+      "title": "Portal overview",
+      "route": "/",
+      "summary": "The EB Solutions Employee Portal is the single entry point for complementary health (mutuelle) coverage, claims, services, voluntary Top-Up Flexi, advisor contact, profile management, and the AI Benefits Assistant.",
+      "primaryActions": ["View coverage", "Submit or track claims", "Access wellness services", "Contact advisor", "Manage profile", "Ask AI", "Enroll voluntary top-ups"],
+      "navigation": {
+        "header": "Top bar: brand, main menu (Home, My Coverage, Top-Up Flexi, Claims, Services, Contact, Profile), language EN|FR, Ask AI, user name",
+        "bottomNav": "Mobile dock: Home, Coverage, Top-Up, Claims, Services, Contact, Profile, Ask AI (highlighted, rightmost)",
+        "footer": "Member services phone +33 1 800 555 0100; emergency 15 / 112"
+      }
+    },
+    {
+      "sectionId": "NAV-HOME",
+      "title": "Home dashboard",
+      "route": "/",
+      "summary": "Personalized dashboard with hero, KPI strip, unified Action required notifications, Today's focus insight, and draggable tiles (layout key eb-portal-dashboard-tile-order-v5).",
+      "features": [
+        "Hero: greeting, plan chips linking to /plans/global-health-plus and /plans/wellness-pack, Wellness Mileage loyalty card (miles + tier), Ask Benefits Assistant and Submit a claim CTAs",
+        "KPI strip: YTD reimbursed, active claims, therapy sessions remaining, family covered, renewal countdown, services count",
+        "Action required panel: groups all Pending Documents claims in coral alert style with count badge, document checklist, Upload now → /claims?id=CLM-xxx, View all claims link",
+        "Today's focus: service recommendations and wellness tips (separate from Action required — no duplicate claim alerts)",
+        "Draggable tiles: recommendations, mutuelle card, benefits utilization, activity, coverage snapshot, Top-Up, quick actions, advisor, book consultation, profile, family, important dates, member services",
+        "Drag tile top bar to reorder; layout persists in browser localStorage; Reset layout restores defaults",
+        "EN/FR toggle: primary CTAs use fixed width (no line-wrap layout shift between languages)"
+      ],
+      "chatGuidance": "Guide users to Wellness Mileage modal, Action required for pending documents, tile reorder, and hero CTAs."
+    },
+    {
+      "sectionId": "NAV-WELLNESS-MILEAGE",
+      "title": "Wellness Mileage",
+      "route": "/",
+      "summary": "Loyalty-style program on the Home hero showing miles earned, tier (Platinum/Gold/Silver/Explorer), and earn factors in a modal.",
+      "features": [
+        "Data from employee utilization profile via getWellnessMileage()",
+        "Earn factors: telemedicine, mental health sessions, wellness screening, gym subsidy, approved claims, voluntary top-up",
+        "Click loyalty card on hero to open WellnessMileageModal"
+      ],
+      "chatGuidance": "Explain miles, tiers, and how to earn more through preventive care and portal activity."
+    },
+    {
+      "sectionId": "NAV-ACTION-REQUIRED",
+      "title": "Action required notifications",
+      "route": "/",
+      "summary": "Unified home notification panel for user-action items, currently driven by claims with Pending Documents status via getHomeNotifications().",
+      "features": [
+        "Section title Action required with item count badge",
+        "Each item uses home-alert styling (coral left border, gradient background)",
+        "Shows claim ID, hold message, pending document bullet list",
+        "Upload now deep-links to /claims?id=CLM-xxx",
+        "Demo: dental claim CLM-2026-001234 needs CPAM décompte and pre-treatment devis"
+      ],
+      "chatGuidance": "Direct users to upload missing documents; explain difference from Today's focus recommendations."
+    },
+    {
+      "sectionId": "NAV-COVERAGE",
+      "title": "My Coverage",
+      "route": "/coverage",
+      "summary": "Certificate of coverage: active plans (Global Health Plus + Wellness Pack), dependents table, French EB glossary, benefit schedule accordion, Manage this plan links to plan detail pages.",
+      "features": ["Primary plan meta: contract ID, dates, premium split, mutuelle card", "Plan detail links: /plans/global-health-plus, /plans/wellness-pack", "Add dependent CTA opens AI with enrollment prompt", "Benefit schedule tables with BRSS limits", "Coverage CTAs: hospitalization and travel checks via Ask AI"],
+      "chatGuidance": "Explain where to find contract ID, dependents, and benefit codes; link to plan detail pages."
+    },
+    {
+      "sectionId": "NAV-PLAN-DETAIL",
+      "title": "Plan detail pages",
+      "route": "/plans/:planSlug",
+      "summary": "Dedicated pages for Global Health Plus (primary) and Wellness Pack (add-on) with features, benefit schedule, utilization meters, linked services, and recent claims.",
+      "features": [
+        "Routes: /plans/global-health-plus, /plans/wellness-pack",
+        "Linked from Home plan chips, Coverage cards, Services wellness link",
+        "Ask about coverage CTA opens AI with plan-specific prompt"
+      ],
+      "chatGuidance": "Direct users from generic coverage questions to the relevant plan detail page."
+    },
+    {
+      "sectionId": "NAV-CLAIMS",
+      "title": "Claims",
+      "route": "/claims",
+      "summary": "Claims list with status filters, detail panel, new claim wizard (3 steps), reimbursement workflow guide.",
+      "features": [
+        "Stats: total claims, action needed (Pending Documents count), approved/paid",
+        "Filter chips: All, In Review, Pending Documents, Approved, Paid",
+        "New claim wizard: select type → document checklist → review & submit (prototype)",
+        "Deep links: /claims?new=true opens wizard; /claims?id=CLM-xxx selects claim",
+        "Home Action required notifications link directly to pending claims"
+      ],
+      "chatGuidance": "Walk through submit flow, document requirements, and status meanings; link to pending claim from Home notifications."
+    },
+    {
+      "sectionId": "NAV-SERVICES",
+      "title": "Services",
+      "route": "/services",
+      "summary": "Eligible wellness and care programs with category tabs, recommendation banner, access modal per service, link to Wellness Pack plan detail.",
+      "features": ["Categories: Telemedicine, Mental Health, Preventive, Wellness, etc.", "Access service modal with how-to-access paths", "Get recommendations CTA opens AI", "Wellness Pack button links to /plans/wellness-pack"],
+      "chatGuidance": "Direct users to recommended services from utilization profile; explain copay and session limits."
+    },
+    {
+      "sectionId": "NAV-TOPUP",
+      "title": "Top-Up Flexi",
+      "route": "/top-up",
+      "summary": "Voluntary benefits catalog: browse options by category, select multiple, review monthly employee share, confirm enrollment (prototype).",
+      "features": [
+        "Active top-ups list with status badges",
+        "Recommended chips from primary plan",
+        "Selection sidebar with payroll billing note",
+        "Effective date: 1st of month following validation"
+      ],
+      "chatGuidance": "Explain voluntary vs employer-sponsored cover, selection flow, and payroll deduction acknowledgment."
+    },
+    {
+      "sectionId": "NAV-CONTACT",
+      "title": "Contact",
+      "route": "/contact",
+      "summary": "Dedicated advisor contact page with EB Solutions advisor card, Opéra branch office, Google Maps embed, member request form, and Doctolib-style consultation booking.",
+      "features": [
+        "Advisor: name, role, email, phone, mobile, languages, member services number",
+        "Branch: address, hours, Open in Maps link",
+        "Request form: topic, message, preferred contact method (prototype — no backend)",
+        "Consultation booking: life planning or insurance advisory slots with date/time picker",
+        "Ask the assistant CTA in page header",
+        "Home dashboard tiles: Your advisor, Book a consultation link here"
+      ],
+      "chatGuidance": "For human escalation beyond AI; guide to booking vs request form vs phone."
+    },
+    {
+      "sectionId": "NAV-PROFILE",
+      "title": "Profile",
+      "route": "/profile",
+      "summary": "Employee profile with editable personal and contact details, family members list, and add dependent enrollment form (local state, prototype).",
+      "features": [
+        "Summary card: avatar initials, name, employee ID, company",
+        "Edit personal info: name, date of birth, social security (masked)",
+        "Edit contact: email, phone, address",
+        "Family members table with relationship and coverage status",
+        "Add family member form with enrollment submission (prototype)",
+        "Home dashboard tiles: My profile, Family members link here"
+      ],
+      "chatGuidance": "Explain profile edits vs dependent enrollment; suggest Coverage or AI for benefit eligibility questions."
+    },
+    {
+      "sectionId": "NAV-AI",
+      "title": "AI Benefits Assistant",
+      "route": "chat panel",
+      "summary": "Floating chat anchored above Ask AI button; 54 guided scenarios; visual widgets; citations; disclaimer.",
+      "features": [
+        "Open from header Ask AI, bottom nav Ask AI, or page CTAs (Ask Benefits Assistant, Ask about coverage, etc.)",
+        "Browse common questions by category — 54 scenarios across 3 pillars",
+        "Suggested follow-up chips after answers",
+        "Escalation banner for crisis keywords → 3114 / 15 / 112"
+      ],
+      "chatGuidance": "Explain when to use AI vs Contact page / member services; set expectations on non-guarantee disclaimer."
+    },
+    {
+      "sectionId": "NAV-LOCALE",
+      "title": "Language EN / FR",
+      "route": "header",
+      "summary": "Header language switcher toggles portal UI between English and French; preference stored in localStorage key eb-portal-locale. Primary buttons use nowrap and fixed min-width so layout does not shift between languages.",
+      "chatGuidance": "Direct users to EN|FR buttons top-right; portal labels and buttons translate; chat answer bodies may remain mostly English."
+    },
+    {
+      "sectionId": "NAV-SUPPORT",
+      "title": "Member services & escalation",
+      "route": "footer / contact / header",
+      "summary": "Human support for complex claims, appeals, billing disputes, and crisis. Contact page for advisor; AI cannot guarantee payment or provide medical/legal advice.",
+      "contacts": {
+        "memberServices": "+33 1 800 555 0100",
+        "emergencyFR": "15 (SAMU) / 112 (EU)",
+        "mentalHealthCrisis": "3114"
+      },
+      "chatGuidance": "Escalate when user requests legal advice, fraud investigation, payment guarantee, or expresses crisis. Suggest /contact for advisor booking."
+    }
+  ]
+}

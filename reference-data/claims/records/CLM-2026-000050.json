@@ -1,0 +1,46 @@
+{
+  "claimId": "CLM-2026-000050",
+  "employeeId": "EMP-2024-10000",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Mental Health",
+  "typeId": "MENTAL_HEALTH",
+  "status": "Pending Documents",
+  "submittedDate": "2026-03-23",
+  "processedDate": null,
+  "provider": "Mental Health Provider Paris — 60 Rue de la Santé, 75050 Paris",
+  "description": "Mental Health service — reference CLM-2026-000050",
+  "amountClaimed": 945,
+  "amountCpamReimbursed": 141.75,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000050.pdf",
+      "status": "Missing"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000050.pdf",
+      "status": "Missing"
+    }
+  ],
+  "pendingDocuments": [
+    "CPAM décompte from ameli.fr",
+    "Provider invoice (facture)"
+  ],
+  "timeline": [
+    {
+      "date": "2026-03-23",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-03-24",
+      "event": "Pending Documents",
+      "note": "Claim pending documents"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000050.json"
+}

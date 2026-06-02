@@ -1,0 +1,26 @@
+{
+  "id": "INS-020",
+  "intent": "coverage_check",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "question": "My claim says Pending Documents — what should I do?",
+  "answer": "Open Claims → select the pending claim → review the missing documents list → upload PDFs or photos. Use Ask AI for document-specific help. Incomplete files pause processing.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-020.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-020"
+  ],
+  "keywords": [
+    "pending",
+    "documents"
+  ],
+  "lastUpdated": "2026-05-26"
+}

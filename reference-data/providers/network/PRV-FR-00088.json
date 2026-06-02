@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00088",
+  "name": "GP Network Partner Lille 88",
+  "type": "GP",
+  "city": "Lille",
+  "country": "FR",
+  "address": "88 Avenue de la République, 75088 Lille",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 78 88 88 88",
+  "lastVerified": "2026-01-10"
+}

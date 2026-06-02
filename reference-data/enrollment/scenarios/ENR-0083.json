@@ -1,0 +1,22 @@
+{
+  "enrollmentId": "ENR-0083",
+  "eventType": "PACS",
+  "qualifyingEvent": true,
+  "deadlineDays": 30,
+  "portalPath": "Portal > My Coverage > Add Dependent",
+  "requiredDocuments": [
+    "Marriage or PACS certificate",
+    "Proof of cohabitation if requested"
+  ],
+  "premiumImpact": "Employer subsidy may apply for dependents",
+  "effectiveDateRule": "1st of month following approval",
+  "eligibleRelationships": [
+    "Spouse",
+    "PACS partner",
+    "Child",
+    "Dependent child under 25"
+  ],
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-003"
+}

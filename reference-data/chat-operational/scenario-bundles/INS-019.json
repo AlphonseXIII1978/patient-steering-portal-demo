@@ -1,0 +1,32 @@
+{
+  "scenarioId": "INS-019",
+  "label": "Processing time",
+  "question": "How long does claim processing usually take?",
+  "widgetType": "workflow_timeline",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-019",
+  "dataPaths": {
+    "faq": "faq/items/INS-019.json",
+    "benefits": [
+      "coverage/benefits/BEN-009.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500019.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

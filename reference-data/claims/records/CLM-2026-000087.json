@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000087",
+  "employeeId": "EMP-2024-10037",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Hospitalization",
+  "typeId": "HOSPITALIZATION",
+  "status": "Approved",
+  "submittedDate": "2026-04-04",
+  "processedDate": "2026-04-06",
+  "provider": "Hospitalization Provider Bordeaux — 97 Rue de la Santé, 75087 Bordeaux",
+  "description": "Hospitalization service — reference CLM-2026-000087",
+  "amountClaimed": 685.1,
+  "amountCpamReimbursed": 102.77,
+  "amountMutuelleReimbursed": 494.98,
+  "memberOutOfPocket": 87.35,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000087.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000087.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-04-04",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-04-05",
+      "event": "Approved",
+      "note": "Claim approved"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000087.json"
+}

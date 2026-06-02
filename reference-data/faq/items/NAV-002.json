@@ -1,0 +1,26 @@
+{
+  "id": "NAV-002",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "What can I do on the Home dashboard?",
+  "answer": "Home shows your KPIs (reimbursements, claims, sessions, renewal), a benefits health score, daily insight, and draggable tiles for recommendations, utilization, activity, coverage snapshot, and quick actions. Drag the top bar on any tile to reorder; click **Reset layout** to restore defaults.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-002.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-002"
+  ],
+  "keywords": [
+    "home",
+    "dashboard"
+  ],
+  "lastUpdated": "2026-05-26"
+}

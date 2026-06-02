@@ -1,0 +1,24 @@
+{
+  "ruleId": "INT-008",
+  "destinationCountry": "PT",
+  "destinationName": "Portugal",
+  "emergencyMedicalLimit": "€50,000",
+  "maxTripDays": 90,
+  "claimDeadlineDays": 60,
+  "coveredServices": [
+    "Emergency hospitalization",
+    "Emergency surgery",
+    "Medical evacuation"
+  ],
+  "exclusions": [
+    "Planned treatment",
+    "Medical tourism",
+    "Routine dental except pain relief"
+  ],
+  "assistanceHotline": "+33 1 800 555 0177",
+  "euEhicNote": "EHIC/GHIC may apply for EU/EEA — mutuelle tops up non-covered portion",
+  "productId": "FR-EHP-002",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-002"
+}

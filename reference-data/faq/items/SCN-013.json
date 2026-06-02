@@ -1,0 +1,26 @@
+{
+  "id": "SCN-013",
+  "intent": "coverage_check",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "question": "Show me my current plan and benefits",
+  "answer": "Synthesize from employee contract + linked operational files.",
+  "source": "scenario bundle",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/SCN-013.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "SCN-013"
+  ],
+  "keywords": [
+    "my",
+    "plan"
+  ],
+  "lastUpdated": "2026-05-26"
+}

@@ -1,0 +1,135 @@
+{
+  "claimsGuide": {
+    "title": "Employee Benefits Claims Guide — France",
+    "version": "2026.1",
+    "lastUpdated": "2026-01-15",
+    "overview": "This guide explains how to submit and track complementary health (mutuelle) claims in France. Reimbursement typically follows a two-step process: Assurance Maladie (CPAM) first, then mutuelle top-up.",
+    "claimTypes": [
+      {
+        "typeId": "OPTICAL",
+        "typeName": "Optical",
+        "description": "Glasses, frames, and lenses prescribed by ophthalmologist or optician",
+        "averageProcessingDays": 10,
+        "requiredDocuments": [
+          "Original invoice (facture) from optician",
+          "Prescription (ordonnance) — valid within 3 years for frames, 1 year for lenses",
+          "CPAM décompte (social security statement of reimbursement) if CPAM portion already processed",
+          "Mutuelle card number"
+        ],
+        "submissionMethods": ["Member Portal upload", "Mobile app", "Registered mail"],
+        "tips": [
+          "Ensure your prescription includes sphere, cylinder, and axis for each eye",
+          "Frame allowance resets every 24 months — check your last claim date",
+          "Network opticians may offer tiers payant (direct billing)"
+        ]
+      },
+      {
+        "typeId": "DENTAL",
+        "typeName": "Dental",
+        "description": "Dental care including preventive, prosthetics, crowns, and orthodontics (if covered)",
+        "averageProcessingDays": 12,
+        "requiredDocuments": [
+          "Original invoice with treatment codes (CCAM codes)",
+          "CPAM décompte",
+          "Treatment plan (devis) for prosthetics exceeding €500 — pre-submission recommended",
+          "Prescription or dentist report for orthodontics"
+        ],
+        "preAuthorizationRequired": {
+          "orthodontics": true,
+          "prostheticsOver": 500,
+          "note": "Submit devis via Portal for pre-approval to confirm coverage before treatment"
+        }
+      },
+      {
+        "typeId": "HOSPITALIZATION",
+        "typeName": "Hospitalization",
+        "description": "Inpatient stays, surgery, and related hospital charges",
+        "averageProcessingDays": 15,
+        "requiredDocuments": [
+          "Hospital invoice (facture hospitalière)",
+          "Discharge summary (compte rendu de sortie)",
+          "CPAM décompte",
+          "Pre-authorization reference number (for elective stays over 2 nights)"
+        ],
+        "preAuthorizationRequired": {
+          "electiveStayOverNights": 2,
+          "contactChannels": ["Member Portal", "Helpline: +33 1 800 555 0199"]
+        }
+      },
+      {
+        "typeId": "SPECIALIST",
+        "typeName": "Specialist Consultation",
+        "description": "Outpatient specialist visits (cardiology, dermatology, etc.)",
+        "averageProcessingDays": 8,
+        "requiredDocuments": [
+          "Specialist invoice",
+          "Referral (lettre de liaison) if required by CPAM for full reimbursement",
+          "CPAM décompte"
+        ]
+      },
+      {
+        "typeId": "MENTAL_HEALTH",
+        "typeName": "Mental Health / Psychology",
+        "description": "Psychologist sessions under network mental health benefit",
+        "averageProcessingDays": 7,
+        "requiredDocuments": [
+          "Session invoice from network psychologist",
+          "Network provider ID confirmation",
+          "No CPAM décompte required for MonPsy/mon soutien psy parallel pathways where applicable"
+        ],
+        "notes": "Book via network directory. Non-network sessions have reduced reimbursement limits."
+      },
+      {
+        "typeId": "INTERNATIONAL",
+        "typeName": "International Emergency",
+        "description": "Emergency medical treatment while traveling outside France",
+        "averageProcessingDays": 20,
+        "requiredDocuments": [
+          "Itemized medical invoices (translated to French or English)",
+          "Medical report describing emergency",
+          "Proof of travel dates (boarding passes, hotel receipts)",
+          "Payment proof if paid upfront",
+          "Completed international claim form (INT-CLM-001)"
+        ],
+        "deadlineDays": 60,
+        "notes": "Contact emergency assistance line before evacuation if possible: +33 1 800 555 0911"
+      }
+    ],
+    "statusDefinitions": {
+      "Submitted": "Claim received and queued for review",
+      "In Review": "Claims team verifying documents and coverage",
+      "Pending Documents": "Additional documents requested — check Portal messages",
+      "Approved": "Reimbursement approved — payment within 5 business days",
+      "Partially Approved": "Some items covered; see explanation letter",
+      "Denied": "Claim not covered — appeal available within 60 days",
+      "Paid": "Reimbursement transferred to registered bank account"
+    },
+    "workflowSteps": [
+      {
+        "step": 1,
+        "title": "Receive care",
+        "description": "Visit network provider when possible for tiers payant, or pay upfront and claim reimbursement"
+      },
+      {
+        "step": 2,
+        "title": "Obtain CPAM décompte",
+        "description": "Wait for Assurance Maladie to process (usually automatic with Carte Vitale). Download décompte from ameli.fr"
+      },
+      {
+        "step": 3,
+        "title": "Gather documents",
+        "description": "Collect facture, décompte, prescriptions, and any pre-authorization reference"
+      },
+      {
+        "step": 4,
+        "title": "Submit via Portal",
+        "description": "Upload documents under Claims > New Claim. Select claim type for guided checklist"
+      },
+      {
+        "step": 5,
+        "title": "Track status",
+        "description": "Monitor claim status and respond promptly to document requests"
+      }
+    ]
+  }
+}

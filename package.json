@@ -1,0 +1,12 @@
+{
+  "name": "project-8-patient-steering",
+  "private": true,
+  "description": "Workspace root — app lives in patient-steering-portal/",
+  "scripts": {
+    "start": "npm run start --prefix patient-steering-portal",
+    "dev": "npm run dev --prefix patient-steering-portal",
+    "build": "npm run build --prefix patient-steering-portal",
+    "lint": "npm run lint --prefix patient-steering-portal",
+    "preview": "npm run preview --prefix patient-steering-portal"
+  }
+}

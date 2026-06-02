@@ -1,0 +1,31 @@
+{
+  "scenarioId": "NAV-015",
+  "label": "Plan detail",
+  "question": "Where can I see details of my Global Health Plus or Wellness Pack plan?",
+  "widgetType": "plan_summary",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-015",
+  "dataPaths": {
+    "faq": "faq/items/NAV-015.json",
+    "benefits": [
+      "coverage/coverage-schedules.json",
+      "products/product-catalog.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

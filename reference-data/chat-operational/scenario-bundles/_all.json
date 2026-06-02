@@ -1,0 +1,1651 @@
+{
+  "count": 54,
+  "bundles": [
+    {
+      "scenarioId": "FAQ-001",
+      "label": "Private room",
+      "question": "Am I covered for a private hospital room?",
+      "widgetType": "coverage_highlight",
+      "category": "Hospitalization",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-001",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-001.json",
+        "benefits": [
+          "coverage/benefits/BEN-001.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [
+          "preauthorization/rules/PA-001.json"
+        ],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-002",
+      "label": "Travel abroad",
+      "question": "Am I covered for medical treatment when traveling abroad?",
+      "widgetType": "coverage_limits",
+      "category": "International",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-002",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-002.json",
+        "benefits": [
+          "coverage/benefits/BEN-002.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [
+          "international/countries/INT-001.json"
+        ],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-003",
+      "label": "Add dependent",
+      "question": "How do I add a dependent to my coverage?",
+      "widgetType": "process_steps",
+      "category": "Enrollment",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-003",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-003.json",
+        "benefits": [
+          "coverage/benefits/BEN-003.json"
+        ],
+        "claims": [],
+        "providers": [
+          "providers/network/PRV-FR-00003.json"
+        ],
+        "enrollment": [
+          "enrollment/scenarios/ENR-0001.json"
+        ],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-004",
+      "label": "Submit a claim",
+      "question": "How do I submit a reimbursement claim?",
+      "widgetType": "workflow_timeline",
+      "category": "Claims",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-004",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-004.json",
+        "benefits": [
+          "coverage/benefits/BEN-004.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500004.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-005",
+      "label": "Claim status",
+      "question": "How can I check my claim status?",
+      "widgetType": "claims_board",
+      "category": "Claims",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-005",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-005.json",
+        "benefits": [
+          "coverage/benefits/BEN-005.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500005.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-006",
+      "label": "Psych sessions",
+      "question": "How many psychologist sessions am I entitled to?",
+      "widgetType": "usage_meter",
+      "category": "Mental Health",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-006",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-006.json",
+        "benefits": [
+          "coverage/benefits/BEN-006.json"
+        ],
+        "claims": [],
+        "providers": [
+          "providers/network/PRV-FR-00006.json"
+        ],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [
+          "wellness/programs/WEL-001.json"
+        ],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-007",
+      "label": "New glasses",
+      "question": "When can I claim new glasses?",
+      "widgetType": "allowance_tracker",
+      "category": "Optical",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-007",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-007.json",
+        "benefits": [
+          "coverage/benefits/BEN-007.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-008",
+      "label": "Telemedicine",
+      "question": "How do I access telemedicine?",
+      "widgetType": "service_access",
+      "category": "Telemedicine",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-008",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-008.json",
+        "benefits": [
+          "coverage/benefits/BEN-008.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [
+          "wellness/programs/WEL-001.json"
+        ],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-009",
+      "label": "Child orthodontics",
+      "question": "Is orthodontic treatment covered for my child?",
+      "widgetType": "dependent_benefit",
+      "category": "Dental",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-009",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-009.json",
+        "benefits": [
+          "coverage/benefits/BEN-009.json"
+        ],
+        "claims": [],
+        "providers": [
+          "providers/network/PRV-FR-00009.json"
+        ],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-010",
+      "label": "Wellness perks",
+      "question": "What wellness benefits are included?",
+      "widgetType": "benefit_tiles",
+      "category": "Wellness",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-010",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-010.json",
+        "benefits": [
+          "coverage/benefits/BEN-010.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [
+          "wellness/programs/WEL-001.json"
+        ],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-011",
+      "label": "Tiers payant",
+      "question": "What is tiers payant and how does it work?",
+      "widgetType": "comparison_split",
+      "category": "General",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-011",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-011.json",
+        "benefits": [
+          "coverage/benefits/BEN-001.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "FAQ-012",
+      "label": "Pre-authorization",
+      "question": "Do I need pre-authorization for hospitalization?",
+      "widgetType": "checklist_alert",
+      "category": "Hospitalization",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "FAQ-012",
+      "dataPaths": {
+        "faq": "faq/items/FAQ-012.json",
+        "benefits": [
+          "coverage/benefits/BEN-002.json"
+        ],
+        "claims": [],
+        "providers": [
+          "providers/network/PRV-FR-00012.json"
+        ],
+        "enrollment": [],
+        "preauth": [
+          "preauthorization/rules/PA-001.json"
+        ],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "SCN-013",
+      "label": "My plan",
+      "question": "Show me my current plan and benefits",
+      "widgetType": "plan_summary",
+      "category": "Coverage",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": null,
+      "dataPaths": {
+        "faq": "faq/items/SCN-013.json",
+        "benefits": [
+          "coverage/benefits/BEN-003.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "SCN-014",
+      "label": "Recommendations",
+      "question": "What services do you recommend for me?",
+      "widgetType": "recommendation_cards",
+      "category": "Services",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": null,
+      "dataPaths": {
+        "faq": "faq/items/SCN-014.json",
+        "benefits": [
+          "coverage/benefits/BEN-004.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "SCN-015",
+      "label": "Top-Up Flexi",
+      "question": "What voluntary top-up benefits can I add?",
+      "widgetType": "topup_teaser",
+      "category": "Voluntary",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": null,
+      "dataPaths": {
+        "faq": "faq/items/SCN-015.json",
+        "benefits": [
+          "coverage/benefits/BEN-005.json"
+        ],
+        "claims": [],
+        "providers": [
+          "providers/network/PRV-FR-00015.json"
+        ],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-001",
+      "label": "Portal overview",
+      "question": "How do I use the EB Solutions employee portal?",
+      "widgetType": "process_steps",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-001",
+      "dataPaths": {
+        "faq": "faq/items/NAV-001.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-002",
+      "label": "Home dashboard",
+      "question": "What can I do on the Home dashboard?",
+      "widgetType": "plan_summary",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-002",
+      "dataPaths": {
+        "faq": "faq/items/NAV-002.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-003",
+      "label": "AI Assistant",
+      "question": "How do I use the AI Benefits Assistant?",
+      "widgetType": "service_access",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-003",
+      "dataPaths": {
+        "faq": "faq/items/NAV-003.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-004",
+      "label": "My Coverage page",
+      "question": "Where do I find my coverage details and benefit schedule?",
+      "widgetType": "process_steps",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-004",
+      "dataPaths": {
+        "faq": "faq/items/NAV-004.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-005",
+      "label": "Claims page",
+      "question": "How do I submit and track a claim in the portal?",
+      "widgetType": "workflow_timeline",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-005",
+      "dataPaths": {
+        "faq": "faq/items/NAV-005.json",
+        "benefits": [],
+        "claims": [
+          "claims/claims-status-mock.json",
+          "claims/records/CLM-2026-500005.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-006",
+      "label": "Services page",
+      "question": "How do I find and access wellness services?",
+      "widgetType": "service_access",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-006",
+      "dataPaths": {
+        "faq": "faq/items/NAV-006.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-007",
+      "label": "Top-Up Flexi page",
+      "question": "How do I enroll in voluntary Top-Up Flexi benefits?",
+      "widgetType": "process_steps",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-007",
+      "dataPaths": {
+        "faq": "faq/items/NAV-007.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-008",
+      "label": "Bottom navigation",
+      "question": "How does the mobile bottom navigation work?",
+      "widgetType": "process_steps",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-008",
+      "dataPaths": {
+        "faq": "faq/items/NAV-008.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-009",
+      "label": "Language switch",
+      "question": "How do I change the portal language to French?",
+      "widgetType": "process_steps",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-009",
+      "dataPaths": {
+        "faq": "faq/items/NAV-009.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-010",
+      "label": "Dashboard tiles",
+      "question": "How do I reorder my dashboard tiles?",
+      "widgetType": "process_steps",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-010",
+      "dataPaths": {
+        "faq": "faq/items/NAV-010.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-011",
+      "label": "Upload documents",
+      "question": "Where do I upload missing claim documents?",
+      "widgetType": "workflow_timeline",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-011",
+      "dataPaths": {
+        "faq": "faq/items/NAV-011.json",
+        "benefits": [],
+        "claims": [
+          "claims/claims-status-mock.json",
+          "claims/records/CLM-2026-500011.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-012",
+      "label": "Contact support",
+      "question": "How do I contact member services or escalate to a human?",
+      "widgetType": "checklist_alert",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-012",
+      "dataPaths": {
+        "faq": "faq/items/NAV-012.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json",
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-013",
+      "label": "Contact page",
+      "question": "How do I contact my advisor or book a consultation?",
+      "widgetType": "contact_card",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-013",
+      "dataPaths": {
+        "faq": "faq/items/NAV-013.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json",
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-014",
+      "label": "Profile page",
+      "question": "How do I update my profile or manage family members?",
+      "widgetType": "profile_summary",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-014",
+      "dataPaths": {
+        "faq": "faq/items/NAV-014.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [
+          "enrollment/scenarios/ENR-0001.json"
+        ],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-015",
+      "label": "Plan detail",
+      "question": "Where can I see details of my Global Health Plus or Wellness Pack plan?",
+      "widgetType": "plan_summary",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-015",
+      "dataPaths": {
+        "faq": "faq/items/NAV-015.json",
+        "benefits": [
+          "coverage/coverage-schedules.json",
+          "products/product-catalog.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-016",
+      "label": "Wellness Mileage",
+      "question": "What is Wellness Mileage on the Home page?",
+      "widgetType": "wellness_mileage",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-016",
+      "dataPaths": {
+        "faq": "faq/items/NAV-016.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [
+          "wellness/programs/WEL-001.json"
+        ],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "NAV-017",
+      "label": "Action required",
+      "question": "What are the Action required notifications on Home?",
+      "widgetType": "action_notifications",
+      "category": "Portal",
+      "primaryPillar": "App Navigation",
+      "faqId": "NAV-017",
+      "dataPaths": {
+        "faq": "faq/items/NAV-017.json",
+        "benefits": [],
+        "claims": [
+          "claims/claims-status-mock.json",
+          "claims/records/CLM-2026-500017.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [
+          "chat-operational/portal-navigation/portal-manual-en.json"
+        ],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-016",
+      "label": "Mutuelle card",
+      "question": "How do I use my mutuelle card for tiers payant?",
+      "widgetType": "comparison_split",
+      "category": "Coverage",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-016",
+      "dataPaths": {
+        "faq": "faq/items/INS-016.json",
+        "benefits": [
+          "coverage/benefits/BEN-006.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500016.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-017",
+      "label": "Premium split",
+      "question": "How is my premium split between employer and me?",
+      "widgetType": "plan_summary",
+      "category": "Coverage",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-017",
+      "dataPaths": {
+        "faq": "faq/items/INS-017.json",
+        "benefits": [
+          "coverage/benefits/BEN-007.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500017.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-018",
+      "label": "Dental documents",
+      "question": "What documents do I need for a dental reimbursement claim?",
+      "widgetType": "checklist_alert",
+      "category": "Claims",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-018",
+      "dataPaths": {
+        "faq": "faq/items/INS-018.json",
+        "benefits": [
+          "coverage/benefits/BEN-008.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500018.json"
+        ],
+        "providers": [
+          "providers/network/PRV-FR-00018.json"
+        ],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-019",
+      "label": "Processing time",
+      "question": "How long does claim processing usually take?",
+      "widgetType": "workflow_timeline",
+      "category": "Claims",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-019",
+      "dataPaths": {
+        "faq": "faq/items/INS-019.json",
+        "benefits": [
+          "coverage/benefits/BEN-009.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500019.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-020",
+      "label": "Pending documents",
+      "question": "My claim says Pending Documents — what should I do?",
+      "widgetType": "claims_board",
+      "category": "Claims",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-020",
+      "dataPaths": {
+        "faq": "faq/items/INS-020.json",
+        "benefits": [
+          "coverage/benefits/BEN-010.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500020.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-021",
+      "label": "Mid-year Top-Up",
+      "question": "Can I subscribe to Top-Up Flexi benefits mid-year?",
+      "widgetType": "process_steps",
+      "category": "Voluntary",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-021",
+      "dataPaths": {
+        "faq": "faq/items/INS-021.json",
+        "benefits": [
+          "coverage/benefits/BEN-001.json"
+        ],
+        "claims": [],
+        "providers": [
+          "providers/network/PRV-FR-00021.json"
+        ],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-022",
+      "label": "Active top-ups",
+      "question": "What voluntary benefits am I already enrolled in?",
+      "widgetType": "topup_teaser",
+      "category": "Voluntary",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-022",
+      "dataPaths": {
+        "faq": "faq/items/INS-022.json",
+        "benefits": [
+          "coverage/benefits/BEN-002.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-023",
+      "label": "Denied claim",
+      "question": "What can I do if my claim is denied?",
+      "widgetType": "checklist_alert",
+      "category": "Claims",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-023",
+      "dataPaths": {
+        "faq": "faq/items/INS-023.json",
+        "benefits": [
+          "coverage/benefits/BEN-003.json"
+        ],
+        "claims": [
+          "claims/records/CLM-2026-500023.json"
+        ],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [
+          "documents/templates/DOC-001.json"
+        ],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-024",
+      "label": "Maternity cover",
+      "question": "Am I covered for maternity and prenatal care?",
+      "widgetType": "coverage_highlight",
+      "category": "Coverage",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-024",
+      "dataPaths": {
+        "faq": "faq/items/INS-024.json",
+        "benefits": [
+          "coverage/benefits/BEN-004.json"
+        ],
+        "claims": [],
+        "providers": [
+          "providers/network/PRV-FR-00024.json"
+        ],
+        "enrollment": [],
+        "preauth": [],
+        "international": [
+          "international/countries/INT-001.json"
+        ],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "INS-025",
+      "label": "Dental & optical limits",
+      "question": "What are my dental and optical annual limits?",
+      "widgetType": "allowance_tracker",
+      "category": "Coverage",
+      "primaryPillar": "Insurance & Claims",
+      "faqId": "INS-025",
+      "dataPaths": {
+        "faq": "faq/items/INS-025.json",
+        "benefits": [
+          "coverage/benefits/BEN-005.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [
+          "voluntary/scenarios/VOL-0001.json"
+        ],
+        "documents": [],
+        "navigation": [],
+        "market": [],
+        "guardrails": []
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-001",
+      "label": "Mutuelle basics",
+      "question": "What is a mutuelle and how does it work in France?",
+      "widgetType": "comparison_split",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-001",
+      "dataPaths": {
+        "faq": "faq/items/MKT-001.json",
+        "benefits": [
+          "coverage/benefits/BEN-001.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-002",
+      "label": "BRSS explained",
+      "question": "What is BRSS and how does it relate to my reimbursement?",
+      "widgetType": "comparison_split",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-002",
+      "dataPaths": {
+        "faq": "faq/items/MKT-002.json",
+        "benefits": [
+          "coverage/benefits/BEN-002.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-003",
+      "label": "ANI minimums",
+      "question": "What are ANI minimum employer coverage requirements?",
+      "widgetType": "coverage_highlight",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-003",
+      "dataPaths": {
+        "faq": "faq/items/MKT-003.json",
+        "benefits": [
+          "coverage/benefits/BEN-003.json"
+        ],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-004",
+      "label": "Optical benchmarks",
+      "question": "What are typical optical allowances in the French market?",
+      "widgetType": "allowance_tracker",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-004",
+      "dataPaths": {
+        "faq": "faq/items/MKT-004.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-005",
+      "label": "Mental health market",
+      "question": "What mental health coverage is typical in employer plans?",
+      "widgetType": "usage_meter",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-005",
+      "dataPaths": {
+        "faq": "faq/items/MKT-005.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-006",
+      "label": "Tiers payant practice",
+      "question": "How does tiers payant work in practice in France?",
+      "widgetType": "comparison_split",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-006",
+      "dataPaths": {
+        "faq": "faq/items/MKT-006.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-007",
+      "label": "Surcomplémentaire",
+      "question": "What is the difference between complementary and surcomplémentaire?",
+      "widgetType": "comparison_split",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-007",
+      "dataPaths": {
+        "faq": "faq/items/MKT-007.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-008",
+      "label": "Prevention standards",
+      "question": "What preventive care is commonly covered in French EB?",
+      "widgetType": "benefit_tiles",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-008",
+      "dataPaths": {
+        "faq": "faq/items/MKT-008.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-009",
+      "label": "CPAM workflow",
+      "question": "How does the CPAM décompte fit into reimbursement?",
+      "widgetType": "workflow_timeline",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-009",
+      "dataPaths": {
+        "faq": "faq/items/MKT-009.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-010",
+      "label": "Cadre benchmarks",
+      "question": "What do executive health plans typically include in France?",
+      "widgetType": "coverage_limits",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-010",
+      "dataPaths": {
+        "faq": "faq/items/MKT-010.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-011",
+      "label": "Telemedicine trends",
+      "question": "How common is telemedicine in French employee benefits?",
+      "widgetType": "service_access",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-011",
+      "dataPaths": {
+        "faq": "faq/items/MKT-011.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    },
+    {
+      "scenarioId": "MKT-012",
+      "label": "Wellness trends",
+      "question": "What wellness benefits are trending in French EB programs?",
+      "widgetType": "benefit_tiles",
+      "category": "Market",
+      "primaryPillar": "Health Market",
+      "faqId": "MKT-012",
+      "dataPaths": {
+        "faq": "faq/items/MKT-012.json",
+        "benefits": [],
+        "claims": [],
+        "providers": [],
+        "enrollment": [],
+        "preauth": [],
+        "international": [],
+        "wellness": [],
+        "voluntary": [],
+        "documents": [],
+        "navigation": [],
+        "market": [
+          "chat-operational/health-market/france-eb-market-practices-en.json"
+        ],
+        "guardrails": [
+          "chat-operational/guardrails/fwa-blocklist-en.json"
+        ]
+      },
+      "employeeContext": "EMP-2024-10482",
+      "productContext": "FR-EHP-002"
+    }
+  ]
+}

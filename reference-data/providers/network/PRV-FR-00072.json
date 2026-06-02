@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00072",
+  "name": "GP Network Partner Marseille 72",
+  "type": "GP",
+  "city": "Marseille",
+  "country": "FR",
+  "address": "72 Avenue de la République, 75072 Marseille",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": false,
+  "phone": "+33 1 62 72 72 72",
+  "lastVerified": "2026-01-10"
+}

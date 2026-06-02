@@ -1,0 +1,251 @@
+{
+  "version": "4.0",
+  "generatedAt": "2026-05-27T18:05:30.760699+00:00",
+  "market": "France",
+  "language": "en",
+  "purpose": "Operational RAG for App Navigation, Insurance & Claims, and Health Market chat scenarios",
+  "chatScenarioMapping": {
+    "FAQ-001": [
+      "coverage/benefits/BEN-*.json",
+      "policies/clauses/"
+    ],
+    "FAQ-002": [
+      "international/countries/"
+    ],
+    "FAQ-003": [
+      "enrollment/scenarios/"
+    ],
+    "FAQ-004": [
+      "documents/templates/",
+      "claims/records/"
+    ],
+    "FAQ-005": [
+      "claims/records/"
+    ],
+    "FAQ-006": [
+      "coverage/benefits/",
+      "providers/network/"
+    ],
+    "FAQ-007": [
+      "coverage/benefits/",
+      "claims/records/"
+    ],
+    "FAQ-008": [
+      "providers/network/",
+      "wellness/programs/"
+    ],
+    "FAQ-009": [
+      "coverage/benefits/",
+      "enrollment/scenarios/"
+    ],
+    "FAQ-010": [
+      "wellness/programs/"
+    ],
+    "FAQ-011": [
+      "providers/network/"
+    ],
+    "FAQ-012": [
+      "preauthorization/rules/"
+    ],
+    "SCN-013": [
+      "employees/",
+      "coverage/benefits/"
+    ],
+    "SCN-014": [
+      "wellness/programs/",
+      "services/catalog/"
+    ],
+    "SCN-015": [
+      "voluntary/scenarios/"
+    ],
+    "NAV-001": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-002": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-003": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-004": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-005": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-006": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-007": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-008": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-009": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-010": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-011": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-012": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-013": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-014": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-015": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-016": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "NAV-017": [
+      "chat-operational/portal-navigation/",
+      "faq/items/"
+    ],
+    "INS-016": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-017": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-018": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-019": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-020": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-021": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-022": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-023": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-024": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "INS-025": [
+      "coverage/benefits/",
+      "claims/records/",
+      "employees/"
+    ],
+    "MKT-001": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-002": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-003": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-004": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-005": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-006": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-007": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-008": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-009": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-010": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-011": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ],
+    "MKT-012": [
+      "chat-operational/health-market/",
+      "chat-operational/guardrails/"
+    ]
+  },
+  "domains": {
+    "faq/items": 100,
+    "claims/records": 100,
+    "coverage/benefits": 100,
+    "providers/network": 100,
+    "enrollment/scenarios": 100,
+    "preauthorization/rules": 100,
+    "international/countries": 100,
+    "wellness/programs": 100,
+    "voluntary/scenarios": 100,
+    "documents/templates": 100,
+    "chat-operational/scenario-bundles": 54,
+    "chat-operational/portal-navigation": 1,
+    "chat-operational/health-market": 1,
+    "chat-operational/guardrails": 1
+  },
+  "chatOperationalBundles": 54,
+  "totalFiles": 1015,
+  "primaryPillars": {
+    "App Navigation": 17,
+    "Insurance & Claims": 25,
+    "Health Market": 12
+  }
+}

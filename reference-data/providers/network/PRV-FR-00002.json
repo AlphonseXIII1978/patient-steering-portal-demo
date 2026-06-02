@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00002",
+  "name": "Optician Network Partner Marseille 2",
+  "type": "Optician",
+  "city": "Marseille",
+  "country": "FR",
+  "address": "2 Avenue de la République, 75002 Marseille",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 42 02 02 02",
+  "lastVerified": "2026-01-10"
+}

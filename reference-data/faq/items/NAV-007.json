@@ -1,0 +1,27 @@
+{
+  "id": "NAV-007",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I enroll in voluntary Top-Up Flexi benefits?",
+  "answer": "Go to **Top-Up Flexi** → browse categories → **Add to selection** → **Review & apply** in the sidebar. Confirm payroll deduction acknowledgment. Effective date is the 1st of the month after validation.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-007.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-007"
+  ],
+  "keywords": [
+    "top-up",
+    "flexi",
+    "page"
+  ],
+  "lastUpdated": "2026-05-26"
+}

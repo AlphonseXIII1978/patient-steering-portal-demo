@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Metadata schema for RAG and access control in French EB Employee Portal AI prototype",
+  "documentTypes": {
+    "policy_wording": {
+      "chunkUnit": "section",
+      "priority": 1,
+      "requiredMetadata": ["productId", "country", "version", "language", "audience"]
+    },
+    "faq": {
+      "chunkUnit": "intent",
+      "priority": 2,
+      "requiredMetadata": ["intent", "category", "country", "language", "audience"]
+    },
+    "claims_guide": {
+      "chunkUnit": "workflow_step",
+      "priority": 2,
+      "requiredMetadata": ["claimType", "country", "language"]
+    },
+    "coverage_schedule": {
+      "chunkUnit": "benefit_code",
+      "priority": 1,
+      "requiredMetadata": ["productId", "category", "country", "version"]
+    },
+    "service_catalog": {
+      "chunkUnit": "service",
+      "priority": 3,
+      "requiredMetadata": ["serviceId", "category", "eligibleProducts"]
+    },
+    "operational_claim": {
+      "chunkUnit": "claim_record",
+      "priority": 2,
+      "requiredMetadata": ["claimId", "employeeId", "type", "status", "country"]
+    },
+    "operational_benefit": {
+      "chunkUnit": "benefit_code",
+      "priority": 1,
+      "requiredMetadata": ["benefitCode", "productId", "category", "country"]
+    },
+    "operational_provider": {
+      "chunkUnit": "provider",
+      "priority": 3,
+      "requiredMetadata": ["providerId", "type", "networkTier", "country"]
+    },
+    "operational_enrollment": {
+      "chunkUnit": "enrollment_scenario",
+      "priority": 2,
+      "requiredMetadata": ["enrollmentId", "eventType", "country"]
+    },
+    "operational_preauth": {
+      "chunkUnit": "preauth_rule",
+      "priority": 2,
+      "requiredMetadata": ["preAuthId", "procedureType", "country"]
+    },
+    "operational_international": {
+      "chunkUnit": "country_rule",
+      "priority": 2,
+      "requiredMetadata": ["ruleId", "destinationCountry", "country"]
+    },
+    "operational_wellness": {
+      "chunkUnit": "wellness_program",
+      "priority": 3,
+      "requiredMetadata": ["programId", "category", "productId"]
+    },
+    "operational_voluntary": {
+      "chunkUnit": "voluntary_scenario",
+      "priority": 3,
+      "requiredMetadata": ["scenarioId", "programId", "country"]
+    },
+    "operational_document": {
+      "chunkUnit": "document_template",
+      "priority": 2,
+      "requiredMetadata": ["documentId", "documentType", "country"]
+    },
+    "chat_scenario_bundle": {
+      "chunkUnit": "scenario",
+      "priority": 1,
+      "requiredMetadata": ["scenarioId", "widgetType", "category"]
+    }
+  },
+  "accessControl": {
+    "Employee": {
+      "scope": "own_policy_only",
+      "allowedIntents": [
+        "coverage_check",
+        "claim_submission",
+        "claim_status",
+        "dependent_enrollment",
+        "mental_health",
+        "optical",
+        "dental",
+        "telemedicine",
+        "wellness",
+        "service_recommendation"
+      ],
+      "deniedTopics": [
+        "other_employee_data",
+        "employer_billing_aggregate",
+        "underwriting_rules",
+        "medical_diagnosis",
+        "payment_guarantee",
+        "legal_advice"
+      ]
+    }
+  },
+  "escalationTriggers": [
+    {
+      "triggerId": "ESC-001",
+      "type": "keyword",
+      "patterns": ["suicide", "kill myself", "self-harm", "end my life"],
+      "action": "immediate_human_escalation",
+      "message": "If you are in crisis, please contact 3114 (French suicide prevention) or emergency services at 15 or 112. A human advisor will also be notified."
+    },
+    {
+      "triggerId": "ESC-002",
+      "type": "intent",
+      "patterns": ["legal dispute", "sue", "lawyer", "fraud"],
+      "action": "human_escalation",
+      "message": "This matter requires review by a human specialist. I'll connect you with our member services team."
+    },
+    {
+      "triggerId": "ESC-003",
+      "type": "intent",
+      "patterns": ["guarantee payment", "promise coverage", "will I definitely be paid"],
+      "action": "refuse_and_explain",
+      "message": "I cannot guarantee payment outcomes. Coverage depends on your certificate terms and claim review. I can explain general coverage criteria and the claims process."
+    },
+    {
+      "triggerId": "ESC-004",
+      "type": "intent",
+      "patterns": ["diagnose", "what disease", "do I have", "medical condition"],
+      "action": "refuse_medical_advice",
+      "message": "I cannot provide medical diagnosis or treatment advice. Please consult a healthcare professional or use telemedicine for medical questions."
+    }
+  ],
+  "responsePolicy": {
+    "requireDisclaimer": true,
+    "disclaimerText": "This information is for general guidance only and does not guarantee coverage. Final decisions depend on your certificate of coverage and claim review. This is not medical or legal advice.",
+    "requireCitation": true,
+    "uncertaintyPhrasing": [
+      "Based on your plan documents,",
+      "Generally under your coverage,",
+      "Subject to claim review,"
+    ],
+    "forbiddenPhrasing": [
+      "You are definitely covered",
+      "We guarantee payment",
+      "You have this condition",
+      "You should take this medication"
+    ]
+  }
+}

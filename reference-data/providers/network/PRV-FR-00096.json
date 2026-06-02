@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00096",
+  "name": "GP Network Partner Strasbourg 96",
+  "type": "GP",
+  "city": "Strasbourg",
+  "country": "FR",
+  "address": "96 Avenue de la République, 75096 Strasbourg",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": false,
+  "phone": "+33 1 86 96 96 96",
+  "lastVerified": "2026-01-10"
+}

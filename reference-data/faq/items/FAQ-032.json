@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-032",
+  "intent": "international",
+  "category": "Enrollment",
+  "question": "Am I covered when traveling abroad — extended guidance 32?",
+  "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For enrollment inquiries (ref FAQ-032), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-032.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [
+    "ENRO-032"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "travel",
+    "abroad",
+    "enrollment"
+  ],
+  "lastUpdated": "2026-01-15"
+}

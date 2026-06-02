@@ -1,0 +1,498 @@
+{
+  "version": "4.0",
+  "market": "France",
+  "context": "French Employee Benefits — 3-pillar chat: App Navigation | Insurance & Claims | Health Market (portal v4.0)",
+  "primaryPillars": [
+    "App Navigation",
+    "Insurance & Claims",
+    "Health Market"
+  ],
+  "scenarios": [
+    {
+      "id": "FAQ-001",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Hospitalization",
+      "label": "Private room",
+      "question": "Am I covered for a private hospital room?",
+      "faqId": "FAQ-001",
+      "widgetType": "coverage_highlight"
+    },
+    {
+      "id": "FAQ-002",
+      "primaryPillar": "Insurance & Claims",
+      "category": "International",
+      "label": "Travel abroad",
+      "question": "Am I covered for medical treatment when traveling abroad?",
+      "faqId": "FAQ-002",
+      "widgetType": "coverage_limits"
+    },
+    {
+      "id": "FAQ-003",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Enrollment",
+      "label": "Add dependent",
+      "question": "How do I add a dependent to my coverage?",
+      "faqId": "FAQ-003",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "FAQ-004",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Claims",
+      "label": "Submit a claim",
+      "question": "How do I submit a reimbursement claim?",
+      "faqId": "FAQ-004",
+      "widgetType": "workflow_timeline"
+    },
+    {
+      "id": "FAQ-005",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Claims",
+      "label": "Claim status",
+      "question": "How can I check my claim status?",
+      "faqId": "FAQ-005",
+      "widgetType": "claims_board"
+    },
+    {
+      "id": "FAQ-006",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Mental Health",
+      "label": "Psych sessions",
+      "question": "How many psychologist sessions am I entitled to?",
+      "faqId": "FAQ-006",
+      "widgetType": "usage_meter"
+    },
+    {
+      "id": "FAQ-007",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Optical",
+      "label": "New glasses",
+      "question": "When can I claim new glasses?",
+      "faqId": "FAQ-007",
+      "widgetType": "allowance_tracker"
+    },
+    {
+      "id": "FAQ-008",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Telemedicine",
+      "label": "Telemedicine",
+      "question": "How do I access telemedicine?",
+      "faqId": "FAQ-008",
+      "widgetType": "service_access"
+    },
+    {
+      "id": "FAQ-009",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Dental",
+      "label": "Child orthodontics",
+      "question": "Is orthodontic treatment covered for my child?",
+      "faqId": "FAQ-009",
+      "widgetType": "dependent_benefit"
+    },
+    {
+      "id": "FAQ-010",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Wellness",
+      "label": "Wellness perks",
+      "question": "What wellness benefits are included?",
+      "faqId": "FAQ-010",
+      "widgetType": "benefit_tiles"
+    },
+    {
+      "id": "FAQ-011",
+      "primaryPillar": "Insurance & Claims",
+      "category": "General",
+      "label": "Tiers payant",
+      "question": "What is tiers payant and how does it work?",
+      "faqId": "FAQ-011",
+      "widgetType": "comparison_split"
+    },
+    {
+      "id": "FAQ-012",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Hospitalization",
+      "label": "Pre-authorization",
+      "question": "Do I need pre-authorization for hospitalization?",
+      "faqId": "FAQ-012",
+      "widgetType": "checklist_alert"
+    },
+    {
+      "id": "SCN-013",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Coverage",
+      "label": "My plan",
+      "question": "Show me my current plan and benefits",
+      "faqId": null,
+      "widgetType": "plan_summary"
+    },
+    {
+      "id": "SCN-014",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Services",
+      "label": "Recommendations",
+      "question": "What services do you recommend for me?",
+      "faqId": null,
+      "widgetType": "recommendation_cards"
+    },
+    {
+      "id": "SCN-015",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Voluntary",
+      "label": "Top-Up Flexi",
+      "question": "What voluntary top-up benefits can I add?",
+      "faqId": null,
+      "widgetType": "topup_teaser"
+    },
+    {
+      "id": "NAV-001",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Portal overview",
+      "question": "How do I use the EB Solutions employee portal?",
+      "faqId": "NAV-001",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "NAV-002",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Home dashboard",
+      "question": "What can I do on the Home dashboard?",
+      "faqId": "NAV-002",
+      "widgetType": "plan_summary"
+    },
+    {
+      "id": "NAV-003",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "AI Assistant",
+      "question": "How do I use the AI Benefits Assistant?",
+      "faqId": "NAV-003",
+      "widgetType": "service_access"
+    },
+    {
+      "id": "NAV-004",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "My Coverage page",
+      "question": "Where do I find my coverage details and benefit schedule?",
+      "faqId": "NAV-004",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "NAV-005",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Claims page",
+      "question": "How do I submit and track a claim in the portal?",
+      "faqId": "NAV-005",
+      "widgetType": "workflow_timeline"
+    },
+    {
+      "id": "NAV-006",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Services page",
+      "question": "How do I find and access wellness services?",
+      "faqId": "NAV-006",
+      "widgetType": "service_access"
+    },
+    {
+      "id": "NAV-007",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Top-Up Flexi page",
+      "question": "How do I enroll in voluntary Top-Up Flexi benefits?",
+      "faqId": "NAV-007",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "NAV-008",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Bottom navigation",
+      "question": "How does the mobile bottom navigation work?",
+      "faqId": "NAV-008",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "NAV-009",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Language switch",
+      "question": "How do I change the portal language to French?",
+      "faqId": "NAV-009",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "NAV-010",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Dashboard tiles",
+      "question": "How do I reorder my dashboard tiles?",
+      "faqId": "NAV-010",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "NAV-011",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Upload documents",
+      "question": "Where do I upload missing claim documents?",
+      "faqId": "NAV-011",
+      "widgetType": "workflow_timeline"
+    },
+    {
+      "id": "NAV-012",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Contact support",
+      "question": "How do I contact member services or escalate to a human?",
+      "faqId": "NAV-012",
+      "widgetType": "checklist_alert"
+    },
+    {
+      "id": "NAV-013",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Contact page",
+      "question": "How do I contact my advisor or book a consultation?",
+      "faqId": "NAV-013",
+      "widgetType": "contact_card"
+    },
+    {
+      "id": "NAV-014",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Profile page",
+      "question": "How do I update my profile or manage family members?",
+      "faqId": "NAV-014",
+      "widgetType": "profile_summary"
+    },
+    {
+      "id": "NAV-015",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Plan detail",
+      "question": "Where can I see details of my Global Health Plus or Wellness Pack plan?",
+      "faqId": "NAV-015",
+      "widgetType": "plan_summary"
+    },
+    {
+      "id": "NAV-016",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Wellness Mileage",
+      "question": "What is Wellness Mileage on the Home page?",
+      "faqId": "NAV-016",
+      "widgetType": "wellness_mileage"
+    },
+    {
+      "id": "NAV-017",
+      "primaryPillar": "App Navigation",
+      "category": "Portal",
+      "label": "Action required",
+      "question": "What are the Action required notifications on Home?",
+      "faqId": "NAV-017",
+      "widgetType": "action_notifications"
+    },
+    {
+      "id": "INS-016",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Coverage",
+      "label": "Mutuelle card",
+      "question": "How do I use my mutuelle card for tiers payant?",
+      "faqId": "INS-016",
+      "widgetType": "comparison_split"
+    },
+    {
+      "id": "INS-017",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Coverage",
+      "label": "Premium split",
+      "question": "How is my premium split between employer and me?",
+      "faqId": "INS-017",
+      "widgetType": "plan_summary"
+    },
+    {
+      "id": "INS-018",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Claims",
+      "label": "Dental documents",
+      "question": "What documents do I need for a dental reimbursement claim?",
+      "faqId": "INS-018",
+      "widgetType": "checklist_alert"
+    },
+    {
+      "id": "INS-019",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Claims",
+      "label": "Processing time",
+      "question": "How long does claim processing usually take?",
+      "faqId": "INS-019",
+      "widgetType": "workflow_timeline"
+    },
+    {
+      "id": "INS-020",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Claims",
+      "label": "Pending documents",
+      "question": "My claim says Pending Documents — what should I do?",
+      "faqId": "INS-020",
+      "widgetType": "claims_board"
+    },
+    {
+      "id": "INS-021",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Voluntary",
+      "label": "Mid-year Top-Up",
+      "question": "Can I subscribe to Top-Up Flexi benefits mid-year?",
+      "faqId": "INS-021",
+      "widgetType": "process_steps"
+    },
+    {
+      "id": "INS-022",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Voluntary",
+      "label": "Active top-ups",
+      "question": "What voluntary benefits am I already enrolled in?",
+      "faqId": "INS-022",
+      "widgetType": "topup_teaser"
+    },
+    {
+      "id": "INS-023",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Claims",
+      "label": "Denied claim",
+      "question": "What can I do if my claim is denied?",
+      "faqId": "INS-023",
+      "widgetType": "checklist_alert"
+    },
+    {
+      "id": "INS-024",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Coverage",
+      "label": "Maternity cover",
+      "question": "Am I covered for maternity and prenatal care?",
+      "faqId": "INS-024",
+      "widgetType": "coverage_highlight"
+    },
+    {
+      "id": "INS-025",
+      "primaryPillar": "Insurance & Claims",
+      "category": "Coverage",
+      "label": "Dental & optical limits",
+      "question": "What are my dental and optical annual limits?",
+      "faqId": "INS-025",
+      "widgetType": "allowance_tracker"
+    },
+    {
+      "id": "MKT-001",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Mutuelle basics",
+      "question": "What is a mutuelle and how does it work in France?",
+      "faqId": "MKT-001",
+      "widgetType": "comparison_split"
+    },
+    {
+      "id": "MKT-002",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "BRSS explained",
+      "question": "What is BRSS and how does it relate to my reimbursement?",
+      "faqId": "MKT-002",
+      "widgetType": "comparison_split"
+    },
+    {
+      "id": "MKT-003",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "ANI minimums",
+      "question": "What are ANI minimum employer coverage requirements?",
+      "faqId": "MKT-003",
+      "widgetType": "coverage_highlight"
+    },
+    {
+      "id": "MKT-004",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Optical benchmarks",
+      "question": "What are typical optical allowances in the French market?",
+      "faqId": "MKT-004",
+      "widgetType": "allowance_tracker"
+    },
+    {
+      "id": "MKT-005",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Mental health market",
+      "question": "What mental health coverage is typical in employer plans?",
+      "faqId": "MKT-005",
+      "widgetType": "usage_meter"
+    },
+    {
+      "id": "MKT-006",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Tiers payant practice",
+      "question": "How does tiers payant work in practice in France?",
+      "faqId": "MKT-006",
+      "widgetType": "comparison_split"
+    },
+    {
+      "id": "MKT-007",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Surcomplémentaire",
+      "question": "What is the difference between complementary and surcomplémentaire?",
+      "faqId": "MKT-007",
+      "widgetType": "comparison_split"
+    },
+    {
+      "id": "MKT-008",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Prevention standards",
+      "question": "What preventive care is commonly covered in French EB?",
+      "faqId": "MKT-008",
+      "widgetType": "benefit_tiles"
+    },
+    {
+      "id": "MKT-009",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "CPAM workflow",
+      "question": "How does the CPAM décompte fit into reimbursement?",
+      "faqId": "MKT-009",
+      "widgetType": "workflow_timeline"
+    },
+    {
+      "id": "MKT-010",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Cadre benchmarks",
+      "question": "What do executive health plans typically include in France?",
+      "faqId": "MKT-010",
+      "widgetType": "coverage_limits"
+    },
+    {
+      "id": "MKT-011",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Telemedicine trends",
+      "question": "How common is telemedicine in French employee benefits?",
+      "faqId": "MKT-011",
+      "widgetType": "service_access"
+    },
+    {
+      "id": "MKT-012",
+      "primaryPillar": "Health Market",
+      "category": "Market",
+      "label": "Wellness trends",
+      "question": "What wellness benefits are trending in French EB programs?",
+      "faqId": "MKT-012",
+      "widgetType": "benefit_tiles"
+    }
+  ]
+}

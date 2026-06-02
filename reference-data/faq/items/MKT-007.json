@@ -1,0 +1,22 @@
+{
+  "id": "MKT-007",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What is the difference between complementary and surcomplémentaire?",
+  "answer": "Complémentaire santé = mandatory employer mutuelle meeting ANI. Surcomplémentaire = optional voluntary modules (Top-Up Flexi) with separate enrollment and payroll billing.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-007.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-007"
+  ],
+  "keywords": [
+    "surcomplémentaire"
+  ],
+  "lastUpdated": "2026-05-26"
+}

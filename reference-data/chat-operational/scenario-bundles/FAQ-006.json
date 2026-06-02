@@ -1,0 +1,32 @@
+{
+  "scenarioId": "FAQ-006",
+  "label": "Psych sessions",
+  "question": "How many psychologist sessions am I entitled to?",
+  "widgetType": "usage_meter",
+  "category": "Mental Health",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-006",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-006.json",
+    "benefits": [
+      "coverage/benefits/BEN-006.json"
+    ],
+    "claims": [],
+    "providers": [
+      "providers/network/PRV-FR-00006.json"
+    ],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [
+      "wellness/programs/WEL-001.json"
+    ],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

@@ -1,0 +1,32 @@
+{
+  "scenarioId": "SCN-015",
+  "label": "Top-Up Flexi",
+  "question": "What voluntary top-up benefits can I add?",
+  "widgetType": "topup_teaser",
+  "category": "Voluntary",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": null,
+  "dataPaths": {
+    "faq": "faq/items/SCN-015.json",
+    "benefits": [
+      "coverage/benefits/BEN-005.json"
+    ],
+    "claims": [],
+    "providers": [
+      "providers/network/PRV-FR-00015.json"
+    ],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [
+      "voluntary/scenarios/VOL-0001.json"
+    ],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

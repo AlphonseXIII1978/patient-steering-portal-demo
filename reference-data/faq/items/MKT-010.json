@@ -1,0 +1,23 @@
+{
+  "id": "MKT-010",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What do executive health plans typically include in France?",
+  "answer": "Cadre plans often include: private room €350–500/day, international emergency €50k+, 300% BRSS dental, concierge care navigation, and second medical opinion.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-010.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-010"
+  ],
+  "keywords": [
+    "cadre",
+    "benchmarks"
+  ],
+  "lastUpdated": "2026-05-26"
+}

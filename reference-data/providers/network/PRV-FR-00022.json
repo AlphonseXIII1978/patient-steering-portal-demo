@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00022",
+  "name": "Specialist Network Partner Marseille 22",
+  "type": "Specialist",
+  "city": "Marseille",
+  "country": "FR",
+  "address": "22 Avenue de la République, 75022 Marseille",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 62 22 22 22",
+  "lastVerified": "2026-01-10"
+}

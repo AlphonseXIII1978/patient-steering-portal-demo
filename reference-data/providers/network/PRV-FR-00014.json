@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00014",
+  "name": "Specialist Network Partner Nice 14",
+  "type": "Specialist",
+  "city": "Nice",
+  "country": "FR",
+  "address": "14 Avenue de la République, 75014 Nice",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 54 14 14 14",
+  "lastVerified": "2026-01-10"
+}

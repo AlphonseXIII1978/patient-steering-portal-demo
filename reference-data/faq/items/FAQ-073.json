@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-073",
+  "intent": "maternity",
+  "category": "Life & Disability",
+  "question": "What maternity benefits are covered — extended guidance 73?",
+  "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For life & disability inquiries (ref FAQ-073), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-073.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "LIFE-023"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "maternity",
+    "leave",
+    "life",
+    "&",
+    "disability"
+  ],
+  "lastUpdated": "2026-01-15"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-004",
+  "intent": "claim_submission",
+  "category": "Claims",
+  "question": "How do I submit a reimbursement claim?",
+  "answer": "After receiving care, obtain your CPAM décompte from ameli.fr, gather your provider invoice (facture) and any prescriptions, then go to Portal > Claims > New Claim. Select the claim type for a document checklist. Most claims are processed within 10–12 business days.",
+  "source": "claims-guide.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-004.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-005"
+  ],
+  "chatScenarioIds": [
+    "FAQ-004"
+  ],
+  "keywords": [
+    "submit",
+    "claim"
+  ],
+  "lastUpdated": "2026-01-15"
+}

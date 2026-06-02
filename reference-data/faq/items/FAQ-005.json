@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-005",
+  "intent": "claim_status",
+  "category": "Claims",
+  "question": "How can I check my claim status?",
+  "answer": "Go to Portal > Claims > My Claims to view real-time status. Statuses include Submitted, In Review, Pending Documents, Approved, and Paid. If documents are requested, upload them promptly to avoid delays.",
+  "source": "claims-guide.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-005.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-006"
+  ],
+  "chatScenarioIds": [
+    "FAQ-005"
+  ],
+  "keywords": [
+    "claim",
+    "status"
+  ],
+  "lastUpdated": "2026-01-15"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "NAV-009",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I change the portal language to French?",
+  "answer": "Click **EN | FR** in the top-right header. French translates all portal labels and buttons; your choice is saved automatically.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-009.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-009"
+  ],
+  "keywords": [
+    "language",
+    "switch"
+  ],
+  "lastUpdated": "2026-05-26"
+}
