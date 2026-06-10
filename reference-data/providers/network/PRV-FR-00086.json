@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00086",
+  "name": "Specialist Network Partner Strasbourg 86",
+  "type": "Specialist",
+  "city": "Strasbourg",
+  "country": "FR",
+  "address": "86 Avenue de la République, 75086 Strasbourg",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 76 86 86 86",
+  "lastVerified": "2026-01-10"
+}

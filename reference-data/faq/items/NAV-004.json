@@ -1,0 +1,27 @@
+{
+  "id": "NAV-004",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "Where do I find my coverage details and benefit schedule?",
+  "answer": "Go to **My Coverage** in the main menu. You'll see your primary plan (Global Health Plus), Wellness Pack add-on, enrolled dependents, glossary, and expandable benefit schedule by category (Hospitalization, Dental, Optical, etc.).",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-004.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-004"
+  ],
+  "keywords": [
+    "my",
+    "coverage",
+    "page"
+  ],
+  "lastUpdated": "2026-05-26"
+}

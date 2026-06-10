@@ -1,0 +1,14 @@
+{
+  "programId": "WEL-017",
+  "name": "Health coaching — offering 6",
+  "category": "Wellness",
+  "productId": "FR-EHP-002",
+  "description": "Voluntary or included wellness program for French employees. Health coaching supports preventive health under mutuelle framework.",
+  "accessMethod": "Mobile app > Wellness tab",
+  "copay": "€0",
+  "limit": "Unlimited",
+  "eligibility": "Active employees enrolled in eligible plan",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-010"
+}

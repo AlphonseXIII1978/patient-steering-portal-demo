@@ -1,0 +1,14 @@
+{
+  "programId": "WEL-020",
+  "name": "Gym subsidy — offering 9",
+  "category": "Wellness",
+  "productId": "FR-EHP-002",
+  "description": "Voluntary or included wellness program for French employees. Gym subsidy supports preventive health under mutuelle framework.",
+  "accessMethod": "Portal > Services > Wellness",
+  "copay": "€0",
+  "limit": "€40/month",
+  "eligibility": "Active employees enrolled in eligible plan",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-010"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "INS-023",
+  "intent": "coverage_check",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "question": "What can I do if my claim is denied?",
+  "answer": "If denied, review the denial reason on the claim detail. You may submit additional documentation or request a review via Member Services within the appeals window stated on your certificate (typically 30–60 days).",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-023.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-023"
+  ],
+  "keywords": [
+    "denied",
+    "claim"
+  ],
+  "lastUpdated": "2026-05-26"
+}

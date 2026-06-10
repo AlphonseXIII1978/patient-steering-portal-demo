@@ -1,0 +1,30 @@
+{
+  "scenarioId": "NAV-016",
+  "label": "Wellness Mileage",
+  "question": "What is Wellness Mileage on the Home page?",
+  "widgetType": "wellness_mileage",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-016",
+  "dataPaths": {
+    "faq": "faq/items/NAV-016.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [
+      "wellness/programs/WEL-001.json"
+    ],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

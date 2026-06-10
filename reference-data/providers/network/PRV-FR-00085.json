@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00085",
+  "name": "Pharmacy Network Partner Nantes 85",
+  "type": "Pharmacy",
+  "city": "Nantes",
+  "country": "FR",
+  "address": "85 Avenue de la République, 75085 Nantes",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 75 85 85 85",
+  "lastVerified": "2026-01-10"
+}

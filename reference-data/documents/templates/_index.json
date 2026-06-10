@@ -1,0 +1,506 @@
+{
+  "generatedAt": "2026-05-26",
+  "count": 100,
+  "items": [
+    {
+      "id": "DOC-0001",
+      "file": "DOC-0001.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0002",
+      "file": "DOC-0002.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0003",
+      "file": "DOC-0003.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0004",
+      "file": "DOC-0004.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0005",
+      "file": "DOC-0005.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0006",
+      "file": "DOC-0006.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0007",
+      "file": "DOC-0007.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0008",
+      "file": "DOC-0008.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0009",
+      "file": "DOC-0009.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0010",
+      "file": "DOC-0010.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0011",
+      "file": "DOC-0011.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0012",
+      "file": "DOC-0012.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0013",
+      "file": "DOC-0013.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0014",
+      "file": "DOC-0014.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0015",
+      "file": "DOC-0015.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0016",
+      "file": "DOC-0016.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0017",
+      "file": "DOC-0017.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0018",
+      "file": "DOC-0018.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0019",
+      "file": "DOC-0019.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0020",
+      "file": "DOC-0020.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0021",
+      "file": "DOC-0021.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0022",
+      "file": "DOC-0022.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0023",
+      "file": "DOC-0023.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0024",
+      "file": "DOC-0024.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0025",
+      "file": "DOC-0025.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0026",
+      "file": "DOC-0026.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0027",
+      "file": "DOC-0027.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0028",
+      "file": "DOC-0028.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0029",
+      "file": "DOC-0029.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0030",
+      "file": "DOC-0030.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0031",
+      "file": "DOC-0031.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0032",
+      "file": "DOC-0032.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0033",
+      "file": "DOC-0033.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0034",
+      "file": "DOC-0034.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0035",
+      "file": "DOC-0035.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0036",
+      "file": "DOC-0036.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0037",
+      "file": "DOC-0037.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0038",
+      "file": "DOC-0038.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0039",
+      "file": "DOC-0039.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0040",
+      "file": "DOC-0040.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0041",
+      "file": "DOC-0041.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0042",
+      "file": "DOC-0042.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0043",
+      "file": "DOC-0043.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0044",
+      "file": "DOC-0044.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0045",
+      "file": "DOC-0045.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0046",
+      "file": "DOC-0046.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0047",
+      "file": "DOC-0047.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0048",
+      "file": "DOC-0048.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0049",
+      "file": "DOC-0049.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0050",
+      "file": "DOC-0050.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0051",
+      "file": "DOC-0051.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0052",
+      "file": "DOC-0052.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0053",
+      "file": "DOC-0053.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0054",
+      "file": "DOC-0054.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0055",
+      "file": "DOC-0055.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0056",
+      "file": "DOC-0056.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0057",
+      "file": "DOC-0057.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0058",
+      "file": "DOC-0058.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0059",
+      "file": "DOC-0059.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0060",
+      "file": "DOC-0060.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0061",
+      "file": "DOC-0061.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0062",
+      "file": "DOC-0062.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0063",
+      "file": "DOC-0063.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0064",
+      "file": "DOC-0064.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0065",
+      "file": "DOC-0065.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0066",
+      "file": "DOC-0066.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0067",
+      "file": "DOC-0067.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0068",
+      "file": "DOC-0068.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0069",
+      "file": "DOC-0069.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0070",
+      "file": "DOC-0070.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0071",
+      "file": "DOC-0071.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0072",
+      "file": "DOC-0072.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0073",
+      "file": "DOC-0073.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0074",
+      "file": "DOC-0074.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0075",
+      "file": "DOC-0075.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0076",
+      "file": "DOC-0076.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0077",
+      "file": "DOC-0077.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0078",
+      "file": "DOC-0078.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0079",
+      "file": "DOC-0079.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0080",
+      "file": "DOC-0080.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0081",
+      "file": "DOC-0081.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0082",
+      "file": "DOC-0082.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0083",
+      "file": "DOC-0083.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0084",
+      "file": "DOC-0084.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0085",
+      "file": "DOC-0085.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0086",
+      "file": "DOC-0086.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0087",
+      "file": "DOC-0087.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0088",
+      "file": "DOC-0088.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0089",
+      "file": "DOC-0089.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0090",
+      "file": "DOC-0090.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0091",
+      "file": "DOC-0091.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0092",
+      "file": "DOC-0092.json",
+      "title": "Birth certificate"
+    },
+    {
+      "id": "DOC-0093",
+      "file": "DOC-0093.json",
+      "title": "Pre-auth form"
+    },
+    {
+      "id": "DOC-0094",
+      "file": "DOC-0094.json",
+      "title": "Travel claim form"
+    },
+    {
+      "id": "DOC-0095",
+      "file": "DOC-0095.json",
+      "title": "Network attestation"
+    },
+    {
+      "id": "DOC-0096",
+      "file": "DOC-0096.json",
+      "title": "CPAM décompte"
+    },
+    {
+      "id": "DOC-0097",
+      "file": "DOC-0097.json",
+      "title": "Provider invoice (facture)"
+    },
+    {
+      "id": "DOC-0098",
+      "file": "DOC-0098.json",
+      "title": "Prescription (ordonnance)"
+    },
+    {
+      "id": "DOC-0099",
+      "file": "DOC-0099.json",
+      "title": "Treatment devis"
+    },
+    {
+      "id": "DOC-0100",
+      "file": "DOC-0100.json",
+      "title": "Birth certificate"
+    }
+  ]
+}

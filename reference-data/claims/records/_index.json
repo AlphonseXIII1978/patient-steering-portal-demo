@@ -1,0 +1,506 @@
+{
+  "generatedAt": "2026-05-26",
+  "count": 100,
+  "items": [
+    {
+      "id": "CLM-2026-004521",
+      "file": "CLM-2026-004521.json",
+      "title": "Optical — Approved"
+    },
+    {
+      "id": "CLM-2026-005892",
+      "file": "CLM-2026-005892.json",
+      "title": "Mental Health — In Review"
+    },
+    {
+      "id": "CLM-2026-001234",
+      "file": "CLM-2026-001234.json",
+      "title": "Dental — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000004",
+      "file": "CLM-2026-000004.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000005",
+      "file": "CLM-2026-000005.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000006",
+      "file": "CLM-2026-000006.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000007",
+      "file": "CLM-2026-000007.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000008",
+      "file": "CLM-2026-000008.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000009",
+      "file": "CLM-2026-000009.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000010",
+      "file": "CLM-2026-000010.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000011",
+      "file": "CLM-2026-000011.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000012",
+      "file": "CLM-2026-000012.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000013",
+      "file": "CLM-2026-000013.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000014",
+      "file": "CLM-2026-000014.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000015",
+      "file": "CLM-2026-000015.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000016",
+      "file": "CLM-2026-000016.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000017",
+      "file": "CLM-2026-000017.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000018",
+      "file": "CLM-2026-000018.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000019",
+      "file": "CLM-2026-000019.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000020",
+      "file": "CLM-2026-000020.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000021",
+      "file": "CLM-2026-000021.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000022",
+      "file": "CLM-2026-000022.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000023",
+      "file": "CLM-2026-000023.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000024",
+      "file": "CLM-2026-000024.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000025",
+      "file": "CLM-2026-000025.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000026",
+      "file": "CLM-2026-000026.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000027",
+      "file": "CLM-2026-000027.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000028",
+      "file": "CLM-2026-000028.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000029",
+      "file": "CLM-2026-000029.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000030",
+      "file": "CLM-2026-000030.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000031",
+      "file": "CLM-2026-000031.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000032",
+      "file": "CLM-2026-000032.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000033",
+      "file": "CLM-2026-000033.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000034",
+      "file": "CLM-2026-000034.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000035",
+      "file": "CLM-2026-000035.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000036",
+      "file": "CLM-2026-000036.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000037",
+      "file": "CLM-2026-000037.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000038",
+      "file": "CLM-2026-000038.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000039",
+      "file": "CLM-2026-000039.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000040",
+      "file": "CLM-2026-000040.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000041",
+      "file": "CLM-2026-000041.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000042",
+      "file": "CLM-2026-000042.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000043",
+      "file": "CLM-2026-000043.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000044",
+      "file": "CLM-2026-000044.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000045",
+      "file": "CLM-2026-000045.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000046",
+      "file": "CLM-2026-000046.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000047",
+      "file": "CLM-2026-000047.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000048",
+      "file": "CLM-2026-000048.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000049",
+      "file": "CLM-2026-000049.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000050",
+      "file": "CLM-2026-000050.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000051",
+      "file": "CLM-2026-000051.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000052",
+      "file": "CLM-2026-000052.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000053",
+      "file": "CLM-2026-000053.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000054",
+      "file": "CLM-2026-000054.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000055",
+      "file": "CLM-2026-000055.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000056",
+      "file": "CLM-2026-000056.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000057",
+      "file": "CLM-2026-000057.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000058",
+      "file": "CLM-2026-000058.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000059",
+      "file": "CLM-2026-000059.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000060",
+      "file": "CLM-2026-000060.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000061",
+      "file": "CLM-2026-000061.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000062",
+      "file": "CLM-2026-000062.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000063",
+      "file": "CLM-2026-000063.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000064",
+      "file": "CLM-2026-000064.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000065",
+      "file": "CLM-2026-000065.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000066",
+      "file": "CLM-2026-000066.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000067",
+      "file": "CLM-2026-000067.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000068",
+      "file": "CLM-2026-000068.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000069",
+      "file": "CLM-2026-000069.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000070",
+      "file": "CLM-2026-000070.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000071",
+      "file": "CLM-2026-000071.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000072",
+      "file": "CLM-2026-000072.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000073",
+      "file": "CLM-2026-000073.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000074",
+      "file": "CLM-2026-000074.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000075",
+      "file": "CLM-2026-000075.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000076",
+      "file": "CLM-2026-000076.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000077",
+      "file": "CLM-2026-000077.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000078",
+      "file": "CLM-2026-000078.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000079",
+      "file": "CLM-2026-000079.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000080",
+      "file": "CLM-2026-000080.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000081",
+      "file": "CLM-2026-000081.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000082",
+      "file": "CLM-2026-000082.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000083",
+      "file": "CLM-2026-000083.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000084",
+      "file": "CLM-2026-000084.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000085",
+      "file": "CLM-2026-000085.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000086",
+      "file": "CLM-2026-000086.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000087",
+      "file": "CLM-2026-000087.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000088",
+      "file": "CLM-2026-000088.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000089",
+      "file": "CLM-2026-000089.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000090",
+      "file": "CLM-2026-000090.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000091",
+      "file": "CLM-2026-000091.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000092",
+      "file": "CLM-2026-000092.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000093",
+      "file": "CLM-2026-000093.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000094",
+      "file": "CLM-2026-000094.json",
+      "title": "Pharmacy — Paid"
+    },
+    {
+      "id": "CLM-2026-000095",
+      "file": "CLM-2026-000095.json",
+      "title": "General — Rejected"
+    },
+    {
+      "id": "CLM-2026-000096",
+      "file": "CLM-2026-000096.json",
+      "title": "Optical — Submitted"
+    },
+    {
+      "id": "CLM-2026-000097",
+      "file": "CLM-2026-000097.json",
+      "title": "Dental — In Review"
+    },
+    {
+      "id": "CLM-2026-000098",
+      "file": "CLM-2026-000098.json",
+      "title": "Mental Health — Pending Documents"
+    },
+    {
+      "id": "CLM-2026-000099",
+      "file": "CLM-2026-000099.json",
+      "title": "Hospitalization — Approved"
+    },
+    {
+      "id": "CLM-2026-000100",
+      "file": "CLM-2026-000100.json",
+      "title": "Pharmacy — Paid"
+    }
+  ]
+}

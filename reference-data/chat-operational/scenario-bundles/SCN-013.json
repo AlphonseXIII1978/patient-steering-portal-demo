@@ -1,0 +1,28 @@
+{
+  "scenarioId": "SCN-013",
+  "label": "My plan",
+  "question": "Show me my current plan and benefits",
+  "widgetType": "plan_summary",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": null,
+  "dataPaths": {
+    "faq": "faq/items/SCN-013.json",
+    "benefits": [
+      "coverage/benefits/BEN-003.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

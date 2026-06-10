@@ -1,0 +1,26 @@
+{
+  "id": "NAV-013",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I contact my advisor or book a consultation?",
+  "answer": "Open **Contact** from the menu or Home **Your advisor** / **Book a consultation** tiles. You'll see your EB Solutions advisor (email, phone), Opéra branch with **Open in Maps**, a **Send request** form, and **Consultation booking** (life planning or insurance advisory slots). Ask the assistant CTA is also in the page header.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-013.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-013"
+  ],
+  "keywords": [
+    "contact",
+    "page"
+  ],
+  "lastUpdated": "2026-05-26"
+}

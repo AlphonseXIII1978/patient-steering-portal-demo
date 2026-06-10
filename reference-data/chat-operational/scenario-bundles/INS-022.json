@@ -1,0 +1,30 @@
+{
+  "scenarioId": "INS-022",
+  "label": "Active top-ups",
+  "question": "What voluntary benefits am I already enrolled in?",
+  "widgetType": "topup_teaser",
+  "category": "Voluntary",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-022",
+  "dataPaths": {
+    "faq": "faq/items/INS-022.json",
+    "benefits": [
+      "coverage/benefits/BEN-002.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [
+      "voluntary/scenarios/VOL-0001.json"
+    ],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

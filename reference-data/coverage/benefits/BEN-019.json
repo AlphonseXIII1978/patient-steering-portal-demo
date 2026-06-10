@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-019",
+  "productId": "FR-EHP-001",
+  "productName": "Essentiel Santé",
+  "category": "Wellness",
+  "benefitName": "Wellness benefit tier 5",
+  "coverage": "€525",
+  "annualLimit": null,
+  "frequency": null,
+  "waitingPeriodDays": 0,
+  "networkRequired": false,
+  "tiersPayantEligible": true,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for wellness.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

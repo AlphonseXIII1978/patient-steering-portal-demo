@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00044",
+  "name": "Hospital Network Partner Nice 44",
+  "type": "Hospital",
+  "city": "Nice",
+  "country": "FR",
+  "address": "44 Avenue de la République, 75044 Nice",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 84 44 44 44",
+  "lastVerified": "2026-01-10"
+}

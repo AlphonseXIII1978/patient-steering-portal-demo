@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00026",
+  "name": "Optician Network Partner Strasbourg 26",
+  "type": "Optician",
+  "city": "Strasbourg",
+  "country": "FR",
+  "address": "26 Avenue de la République, 75026 Strasbourg",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 66 26 26 26",
+  "lastVerified": "2026-01-10"
+}

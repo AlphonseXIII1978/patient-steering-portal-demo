@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "description": "EB member profiles for patient steering portal (France)",
+  "defaultMemberId": "EMP-2024-10482",
+  "members": [
+    {
+      "memberId": "EMP-2024-10482",
+      "firstName": "Tom",
+      "lastName": "Cruise",
+      "dateOfBirth": "1985-07-03",
+      "email": "tom.cruise@acmecorp.fr",
+      "phone": "+33 6 98 76 54 32",
+      "city": "Paris",
+      "postalCode": "75002",
+      "country": "FR",
+      "preferredLanguage": "en",
+      "planId": "global-health-plus",
+      "planLabel": "Global Health Plus",
+      "contractId": "CNT-FR-2026-001",
+      "dependents": [
+        {
+          "dependentId": "DEP-001",
+          "firstName": "Lucas",
+          "lastName": "Cruise",
+          "relationship": "child",
+          "dateOfBirth": "2015-08-22"
+        },
+        {
+          "dependentId": "DEP-002",
+          "firstName": "Emma",
+          "lastName": "Cruise",
+          "relationship": "child",
+          "dateOfBirth": "2018-11-03"
+        }
+      ],
+      "steeringPreferences": {
+        "preferredChannels": ["video", "f2f"],
+        "homeGeo": { "lat": 48.8698, "lng": 2.3312 },
+        "maxTravelKm": 30
+      }
+    }
+  ]
+}

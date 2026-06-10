@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000100",
+  "employeeId": "EMP-2024-10000",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Pharmacy",
+  "typeId": "PHARMACY",
+  "status": "Paid",
+  "submittedDate": "2026-05-17",
+  "processedDate": "2026-05-19",
+  "provider": "Pharmacy Provider Paris — 20 Rue de la Santé, 75100 Paris",
+  "description": "Pharmacy service — reference CLM-2026-000100",
+  "amountClaimed": 910,
+  "amountCpamReimbursed": 136.5,
+  "amountMutuelleReimbursed": 657.48,
+  "memberOutOfPocket": 116.02,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000100.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000100.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-05-17",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-05-18",
+      "event": "Paid",
+      "note": "Claim paid"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000100.json"
+}

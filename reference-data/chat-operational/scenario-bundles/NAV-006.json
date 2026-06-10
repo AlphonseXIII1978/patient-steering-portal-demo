@@ -1,0 +1,28 @@
+{
+  "scenarioId": "NAV-006",
+  "label": "Services page",
+  "question": "How do I find and access wellness services?",
+  "widgetType": "service_access",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-006",
+  "dataPaths": {
+    "faq": "faq/items/NAV-006.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

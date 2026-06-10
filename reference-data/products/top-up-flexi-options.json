@@ -1,0 +1,207 @@
+{
+  "programId": "TOPUP-FLEXI-FR",
+  "programName": "Top-Up Flexi",
+  "programType": "Voluntary Benefits",
+  "market": "France",
+  "currency": "EUR",
+  "billingCycle": "monthly",
+  "lastUpdated": "2026-01-15",
+  "description": "Flexible voluntary top-up coverage on top of your employer-sponsored mutuelle. Choose only the benefits you need — dental, optical, life, income protection, family care, and wellness add-ons — and enroll anytime during the plan year.",
+  "effectiveDateNote": "New selections take effect on the 1st of the month following enrollment confirmation. Changes are subject to underwriting where noted.",
+  "categories": [
+    "All",
+    "Health & Hospital",
+    "Dental & Optical",
+    "Life & Income",
+    "Family",
+    "Wellness"
+  ],
+  "options": [
+    {
+      "optionId": "TU-OPT-001",
+      "name": "Dental Top-Up Plus",
+      "category": "Dental & Optical",
+      "description": "Boost dental reimbursements beyond your base mutuelle — ideal for implants, crowns, and adult orthodontics not fully covered by Sécurité sociale.",
+      "coverageHighlight": "Up to 400% BRSS on implants & prosthetics",
+      "monthlyPremiumEmployee": 18.9,
+      "employerSubsidyPercent": 0,
+      "eligibleAudience": ["Employee", "Dependent"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 90,
+      "popular": true,
+      "features": [
+        "Implants — up to €1,800/year per person",
+        "Crowns & bridges — 350% BRSS",
+        "Adult orthodontics — €800 lifetime cap",
+        "No network restriction — any registered dentist in France"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-002",
+      "name": "Optical Boost",
+      "category": "Dental & Optical",
+      "description": "Extra frame and lens allowance for employees and dependents who wear glasses or contact lenses.",
+      "coverageHighlight": "+€150 frame allowance & premium lens upgrade",
+      "monthlyPremiumEmployee": 9.5,
+      "employerSubsidyPercent": 25,
+      "eligibleAudience": ["Employee", "Dependent"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 0,
+      "features": [
+        "Additional €150 frame allowance every 2 years",
+        "Progressive & anti-blue-light lens upgrade",
+        "Contact lens allowance — €120/year",
+        "Covers all enrolled dependents"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-003",
+      "name": "Private Room Comfort",
+      "category": "Health & Hospital",
+      "description": "Upgrade hospital stays with guaranteed private room coverage and companion bed where available.",
+      "coverageHighlight": "Private room up to €500/day",
+      "monthlyPremiumEmployee": 24.5,
+      "employerSubsidyPercent": 0,
+      "eligibleAudience": ["Employee"],
+      "compatibleBasePlans": ["FR-EHP-001"],
+      "waitingPeriodDays": 30,
+      "recommendedForPlans": ["FR-EHP-001"],
+      "features": [
+        "Private room — up to €500/day",
+        "Companion bed — €80/night (3 nights max)",
+        "Pre-admission concierge call",
+        "Applicable in France & EU cross-border care"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-004",
+      "name": "Critical Illness Top-Up",
+      "category": "Life & Income",
+      "description": "Lump-sum payment on diagnosis of covered serious illnesses to help with recovery costs and income gaps.",
+      "coverageHighlight": "€30,000 lump sum on covered diagnosis",
+      "monthlyPremiumEmployee": 32.0,
+      "employerSubsidyPercent": 0,
+      "eligibleAudience": ["Employee"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 180,
+      "underwritingRequired": true,
+      "popular": true,
+      "features": [
+        "Covers 12 critical illnesses incl. cancer, stroke, heart attack",
+        "€30,000 one-time benefit",
+        "Survival period — 30 days",
+        "Portable if you leave the company (subject to terms)"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-005",
+      "name": "Income Protection Flex",
+      "category": "Life & Income",
+      "description": "Short-term income replacement if you are unable to work due to illness or accident, complementing French statutory sick pay.",
+      "coverageHighlight": "70% salary replacement up to 90 days",
+      "monthlyPremiumEmployee": 28.75,
+      "employerSubsidyPercent": 50,
+      "eligibleAudience": ["Employee"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 60,
+      "underwritingRequired": true,
+      "features": [
+        "70% of gross monthly salary",
+        "Maximum benefit — €4,500/month",
+        "Deferred period — 30 days",
+        "Maximum duration — 90 days per claim"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-006",
+      "name": "Dependent Care Enhancer",
+      "category": "Family",
+      "description": "Extended pediatric and dependent care benefits including specialist access and enhanced pharmacy coverage for children.",
+      "coverageHighlight": "Enhanced pediatric & pharmacy for dependents",
+      "monthlyPremiumEmployee": 14.25,
+      "employerSubsidyPercent": 25,
+      "eligibleAudience": ["Dependent"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 0,
+      "recommendedForPlans": ["FR-EHP-002"],
+      "features": [
+        "Pediatric specialist — no referral required",
+        "Children's pharmacy — 100% on formulary items",
+        "Speech & occupational therapy — 20 sessions/year",
+        "Applies to all enrolled dependents under 18"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-007",
+      "name": "International Travel Medical+",
+      "category": "Health & Hospital",
+      "description": "Extended emergency medical coverage for business and leisure travel outside France, beyond standard mutuelle travel limits.",
+      "coverageHighlight": "Up to €100,000 emergency medical abroad",
+      "monthlyPremiumEmployee": 12.0,
+      "employerSubsidyPercent": 0,
+      "eligibleAudience": ["Employee", "Dependent"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 0,
+      "features": [
+        "Emergency medical — up to €100,000/trip",
+        "Medical evacuation & repatriation",
+        "Trip duration — up to 90 days",
+        "24/7 international assistance hotline"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-008",
+      "name": "Mental Health Extended",
+      "category": "Wellness",
+      "description": "Additional psychologist and psychiatry sessions beyond your base plan mental health allowance.",
+      "coverageHighlight": "+8 sessions/year with network providers",
+      "monthlyPremiumEmployee": 15.5,
+      "employerSubsidyPercent": 0,
+      "eligibleAudience": ["Employee"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 0,
+      "features": [
+        "8 additional psychologist sessions/year",
+        "2 psychiatry consultations/year",
+        "Digital CBT program access",
+        "Fully confidential — not shared with employer"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-009",
+      "name": "Maternity & Fertility Support",
+      "category": "Family",
+      "description": "Enhanced maternity care and fertility treatment support for employees planning to expand their family.",
+      "coverageHighlight": "Fertility treatment up to €2,500/cycle",
+      "monthlyPremiumEmployee": 21.0,
+      "employerSubsidyPercent": 0,
+      "eligibleAudience": ["Employee"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 365,
+      "features": [
+        "Private midwife — 4 prenatal visits",
+        "Fertility diagnostics — 100% BRSS top-up",
+        "IVF/IUI support — €2,500 per cycle (2 cycles lifetime)",
+        "Postpartum mental health — 6 sessions"
+      ]
+    },
+    {
+      "optionId": "TU-OPT-010",
+      "name": "Wellness & Prevention Pack",
+      "category": "Wellness",
+      "description": "Voluntary preventive care bundle including advanced screenings, flu vaccination, and health coaching.",
+      "coverageHighlight": "Advanced screenings + health coaching",
+      "monthlyPremiumEmployee": 11.25,
+      "employerSubsidyPercent": 50,
+      "eligibleAudience": ["Employee"],
+      "compatibleBasePlans": ["FR-EHP-001", "FR-EHP-002"],
+      "waitingPeriodDays": 0,
+      "features": [
+        "Advanced blood panel — annual",
+        "Seasonal flu vaccination",
+        "4 health coaching sessions/year",
+        "Skin cancer screening — biennial"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Mock symptom triage rules — not clinical advice; demo steering only",
+  "disclaimer": "This tool does not provide a medical diagnosis. It suggests a care pathway and specialty for booking within your EB network.",
+  "symptomCategories": [
+    { "id": "fever", "icon": "🌡️", "labels": { "en": "Fever or flu-like symptoms", "fr": "Fièvre ou symptômes grippaux", "ja": "発熱・インフルエン様症状" } },
+    { "id": "headache", "icon": "🧠", "labels": { "en": "Headache or migraine", "fr": "Maux de tête ou migraine", "ja": "頭痛・片頭痛" } },
+    { "id": "skin", "icon": "🩹", "labels": { "en": "Skin rash or irritation", "fr": "Éruption ou irritation cutanée", "ja": "発疹・皮膚のかゆみ" } },
+    { "id": "digestive", "icon": "🫃", "labels": { "en": "Stomach or digestive issues", "fr": "Troubles digestifs", "ja": "胃・消化器の不調" } },
+    { "id": "respiratory", "icon": "🫁", "labels": { "en": "Cough, breathlessness, chest tightness", "fr": "Toux, essoufflement, oppression", "ja": "咳・息切れ・胸の違和感" } },
+    { "id": "mental", "icon": "💬", "labels": { "en": "Stress, anxiety, low mood", "fr": "Stress, anxiété, moral bas", "ja": "ストレス・不安・気分の落ち込み" } },
+    { "id": "musculoskeletal", "icon": "🦴", "labels": { "en": "Back, joint, or muscle pain", "fr": "Dos, articulations ou muscles", "ja": "腰・関節・筋肉の痛み" } },
+    { "id": "other", "icon": "❓", "labels": { "en": "Other / not sure", "fr": "Autre / je ne sais pas", "ja": "その他・わからない" } }
+  ],
+  "outcomes": {
+    "gp_routine_video": {
+      "urgency": "routine",
+      "urgencyLabel": { "en": "Routine — book within a few days", "fr": "Routine — rendez-vous sous quelques jours", "ja": "通常 — 数日以内の予約" },
+      "specialtyId": "general-practice",
+      "recommendedChannels": ["video", "f2f"],
+      "summary": {
+        "en": "Your answers suggest a **routine GP consultation**. Teleconsultation is often available the same day.",
+        "fr": "Vos réponses orientent vers une **consultation de médecine générale en routine**. La téléconsultation est souvent disponible le jour même.",
+        "ja": "回答内容から **通常の一般診療** が適切と考えられます。当日のオンライン診療が利用できる場合があります。"
+      }
+    },
+    "dermatology_routine": {
+      "urgency": "routine",
+      "urgencyLabel": { "en": "Routine — dermatology", "fr": "Routine — dermatologie", "ja": "通常 — 皮膚科" },
+      "specialtyId": "dermatology",
+      "recommendedChannels": ["f2f"],
+      "summary": {
+        "en": "Skin symptoms are often reviewed **in person** by a dermatologist. We will steer you to preferred centres.",
+        "fr": "Les symptômes cutanés sont souvent vus **en présentiel** par un dermatologue. Nous orientons vers les centres préférés.",
+        "ja": "皮膚の症状は **対面** の皮膚科受診が一般的です。優先医療機関をご案内します。"
+      }
+    },
+    "ent_routine": {
+      "urgency": "routine",
+      "urgencyLabel": { "en": "Routine — ENT if persistent", "fr": "Routine — ORL si persistant", "ja": "通常 — 持続する場合は耳鼻咽喉科" },
+      "specialtyId": "ent",
+      "recommendedChannels": ["f2f", "video"],
+      "summary": {
+        "en": "Persistent ear/nose/throat symptoms may need **ENT**. Start with GP if unsure.",
+        "fr": "Symptômes ORL persistants : orientation **ORL**. Consultez un généraliste si vous hésitez.",
+        "ja": "持続する耳鼻咽喉の症状には **ENT** の受診が考えられます。不明な場合は一般診療からでも構いません。"
+      }
+    },
+    "mental_support": {
+      "urgency": "routine",
+      "urgencyLabel": { "en": "Routine — mental health support", "fr": "Routine — soutien santé mentale", "ja": "通常 — メンタルヘルスサポート" },
+      "specialtyId": "mental-health",
+      "recommendedChannels": ["video", "phone"],
+      "summary": {
+        "en": "EB Digital offers **confidential video or phone** sessions with mental health professionals.",
+        "fr": "EB Digital propose des entretiens **vidéo ou téléphone** confidentiels avec des professionnels.",
+        "ja": "EB Digital で **ビデオまたは電話** のメンタルヘルス相談が利用できます。"
+      }
+    },
+    "urgent_same_day": {
+      "urgency": "urgent",
+      "urgencyLabel": { "en": "Same-day — speak to a clinician", "fr": "Le jour même — parler à un clinicien", "ja": "当日 — 臨床家に相談" },
+      "specialtyId": "urgent-care",
+      "recommendedChannels": ["phone", "video"],
+      "summary": {
+        "en": "Some of your answers suggest **same-day contact**. Use 24h orientation or call **15** in an emergency.",
+        "fr": "Certaines réponses suggèrent un **contact le jour même**. Orientation 24h ou **15** en urgence vitale.",
+        "ja": "回答から **当日の相談** が適切な可能性があります。緊急時は **15** に電話してください。"
+      }
+    },
+    "cardiology_prompt": {
+      "urgency": "prompt",
+      "urgencyLabel": { "en": "Prompt — chest symptoms need quick review", "fr": "Prioritaire — symptômes thoraciques", "ja": "優先 — 胸部症状は早めの受診" },
+      "specialtyId": "cardiology",
+      "recommendedChannels": ["f2f", "phone"],
+      "summary": {
+        "en": "Chest tightness with breathlessness warrants **prompt clinical review**. Call **15** if severe or sudden.",
+        "fr": "Oppression thoracique et essoufflement : **avis médical rapide**. Appelez le **15** si grave ou brutal.",
+        "ja": "息切れを伴う胸の症状は **早めの受診** が必要です。重篤な場合は **15** に電話してください。"
+      }
+    }
+  },
+  "rules": [
+    { "categoryId": "fever", "severity": "severe", "duration": "any", "redFlags": false, "outcomeId": "urgent_same_day" },
+    { "categoryId": "fever", "severity": "mild", "duration": "any", "redFlags": false, "outcomeId": "gp_routine_video" },
+    { "categoryId": "fever", "severity": "moderate", "duration": "lt48h", "redFlags": false, "outcomeId": "gp_routine_video" },
+    { "categoryId": "fever", "severity": "moderate", "duration": "gt3d", "redFlags": false, "outcomeId": "urgent_same_day" },
+    { "categoryId": "headache", "severity": "severe", "duration": "any", "redFlags": true, "outcomeId": "urgent_same_day" },
+    { "categoryId": "headache", "severity": "any", "duration": "any", "redFlags": false, "outcomeId": "gp_routine_video" },
+    { "categoryId": "skin", "severity": "any", "duration": "any", "redFlags": false, "outcomeId": "dermatology_routine" },
+    { "categoryId": "digestive", "severity": "severe", "duration": "any", "redFlags": false, "outcomeId": "urgent_same_day" },
+    { "categoryId": "digestive", "severity": "any", "duration": "any", "redFlags": false, "outcomeId": "gp_routine_video" },
+    { "categoryId": "respiratory", "severity": "moderate", "duration": "any", "redFlags": false, "outcomeId": "cardiology_prompt" },
+    { "categoryId": "respiratory", "severity": "severe", "duration": "any", "redFlags": false, "outcomeId": "urgent_same_day" },
+    { "categoryId": "respiratory", "severity": "mild", "duration": "any", "redFlags": false, "outcomeId": "gp_routine_video" },
+    { "categoryId": "mental", "severity": "any", "duration": "any", "redFlags": false, "outcomeId": "mental_support" },
+    { "categoryId": "musculoskeletal", "severity": "any", "duration": "any", "redFlags": false, "outcomeId": "gp_routine_video" },
+    { "categoryId": "other", "severity": "any", "duration": "any", "redFlags": false, "outcomeId": "gp_routine_video" }
+  ],
+  "redFlagMessage": {
+    "en": "You indicated warning signs. Please call **15** (SAMU) or **112** if this is an emergency, or use our 24h orientation line.",
+    "fr": "Vous avez signalé des signes d'alerte. Appelez le **15** ou le **112** en urgence vitale, ou la ligne d'orientation 24h.",
+    "ja": "警戒症状が選択されました。緊急の場合は **15** または **112** に電話するか、24時間オリエンテーションをご利用ください。"
+  }
+}

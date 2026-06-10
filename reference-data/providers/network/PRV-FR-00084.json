@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00084",
+  "name": "Hospital Network Partner Nice 84",
+  "type": "Hospital",
+  "city": "Nice",
+  "country": "FR",
+  "address": "84 Avenue de la République, 75084 Nice",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": false,
+  "phone": "+33 1 74 84 84 84",
+  "lastVerified": "2026-01-10"
+}

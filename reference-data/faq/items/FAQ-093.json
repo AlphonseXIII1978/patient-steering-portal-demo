@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-093",
+  "intent": "dependent_enrollment",
+  "category": "Claims",
+  "question": "How do I add a dependent — extended guidance 93?",
+  "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For claims inquiries (ref FAQ-093), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-093.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-001"
+  ],
+  "relatedBenefitCodes": [
+    "CLAI-043"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "add",
+    "dependent",
+    "claims"
+  ],
+  "lastUpdated": "2026-01-15"
+}

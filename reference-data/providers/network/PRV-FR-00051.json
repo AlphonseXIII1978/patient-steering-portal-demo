@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00051",
+  "name": "Psychologist Network Partner Lyon 51",
+  "type": "Psychologist",
+  "city": "Lyon",
+  "country": "FR",
+  "address": "51 Avenue de la République, 75051 Lyon",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 41 51 51 51",
+  "lastVerified": "2026-01-10"
+}

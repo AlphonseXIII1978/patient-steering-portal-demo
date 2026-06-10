@@ -1,0 +1,23 @@
+{
+  "documentId": "DOC-0078",
+  "documentType": "Travel claim form",
+  "claimTypes": [
+    "Optical",
+    "Dental",
+    "Mental Health",
+    "Hospitalization"
+  ],
+  "required": true,
+  "source": "Healthcare provider",
+  "format": "PDF",
+  "retentionYears": 10,
+  "validationRules": [
+    "Legible",
+    "Date within 12 months",
+    "Member name matches certificate"
+  ],
+  "portalUploadPath": "Portal > Claims > Upload documents",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-004"
+}

@@ -1,0 +1,22 @@
+{
+  "enrollmentId": "ENR-0006",
+  "eventType": "Divorce",
+  "qualifyingEvent": true,
+  "deadlineDays": 30,
+  "portalPath": "Portal > My Coverage > Add Dependent",
+  "requiredDocuments": [
+    "Event justification document",
+    "Identity document"
+  ],
+  "premiumImpact": "Employee payroll deduction adjusted next cycle",
+  "effectiveDateRule": "1st of month following approval",
+  "eligibleRelationships": [
+    "Spouse",
+    "PACS partner",
+    "Child",
+    "Dependent child under 25"
+  ],
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-003"
+}

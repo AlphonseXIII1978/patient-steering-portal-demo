@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000069",
+  "employeeId": "EMP-2024-10019",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Hospitalization",
+  "typeId": "HOSPITALIZATION",
+  "status": "Approved",
+  "submittedDate": "2026-10-14",
+  "processedDate": "2026-10-16",
+  "provider": "Hospitalization Provider Rennes — 79 Rue de la Santé, 75069 Rennes",
+  "description": "Hospitalization service — reference CLM-2026-000069",
+  "amountClaimed": 373.7,
+  "amountCpamReimbursed": 56.06,
+  "amountMutuelleReimbursed": 269.99,
+  "memberOutOfPocket": 47.65,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000069.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000069.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-10-14",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-10-15",
+      "event": "Approved",
+      "note": "Claim approved"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000069.json"
+}

@@ -1,0 +1,30 @@
+{
+  "scenarioId": "MKT-012",
+  "label": "Wellness trends",
+  "question": "What wellness benefits are trending in French EB programs?",
+  "widgetType": "benefit_tiles",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "faqId": "MKT-012",
+  "dataPaths": {
+    "faq": "faq/items/MKT-012.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [
+      "chat-operational/health-market/france-eb-market-practices-en.json"
+    ],
+    "guardrails": [
+      "chat-operational/guardrails/fwa-blocklist-en.json"
+    ]
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

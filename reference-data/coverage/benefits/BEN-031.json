@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-031",
+  "productId": "FR-EHP-001",
+  "productName": "Essentiel Santé",
+  "category": "Dental",
+  "benefitName": "Dental benefit tier 2",
+  "coverage": "€325",
+  "annualLimit": null,
+  "frequency": null,
+  "waitingPeriodDays": 0,
+  "networkRequired": false,
+  "tiersPayantEligible": true,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for dental.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

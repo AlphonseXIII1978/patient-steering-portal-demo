@@ -1,0 +1,30 @@
+{
+  "scenarioId": "FAQ-010",
+  "label": "Wellness perks",
+  "question": "What wellness benefits are included?",
+  "widgetType": "benefit_tiles",
+  "category": "Wellness",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-010",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-010.json",
+    "benefits": [
+      "coverage/benefits/BEN-010.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [
+      "wellness/programs/WEL-001.json"
+    ],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

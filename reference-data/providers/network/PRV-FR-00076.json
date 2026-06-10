@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00076",
+  "name": "Hospital Network Partner Strasbourg 76",
+  "type": "Hospital",
+  "city": "Strasbourg",
+  "country": "FR",
+  "address": "76 Avenue de la République, 75076 Strasbourg",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 66 76 76 76",
+  "lastVerified": "2026-01-10"
+}

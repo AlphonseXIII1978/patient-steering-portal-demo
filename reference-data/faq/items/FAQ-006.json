@@ -1,0 +1,25 @@
+{
+  "id": "FAQ-006",
+  "intent": "mental_health",
+  "category": "Mental Health",
+  "question": "How many psychologist sessions am I entitled to?",
+  "answer": "Global Health Plus covers 12 psychologist sessions per calendar year at €0 copay with a network provider. Non-network sessions are reimbursed at 50% up to €60 per session, maximum 6 sessions. Book via Portal > Find Care > Mental Health.",
+  "source": "global-health-plus-policy-wording.md §6.1",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-006.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-007"
+  ],
+  "chatScenarioIds": [
+    "FAQ-006"
+  ],
+  "keywords": [
+    "psychologist"
+  ],
+  "lastUpdated": "2026-01-15"
+}

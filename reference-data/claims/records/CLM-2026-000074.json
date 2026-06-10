@@ -1,0 +1,46 @@
+{
+  "claimId": "CLM-2026-000074",
+  "employeeId": "EMP-2024-10024",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Mental Health",
+  "typeId": "MENTAL_HEALTH",
+  "status": "Pending Documents",
+  "submittedDate": "2026-03-19",
+  "processedDate": null,
+  "provider": "Mental Health Provider Nice — 84 Rue de la Santé, 75074 Nice",
+  "description": "Mental Health service — reference CLM-2026-000074",
+  "amountClaimed": 460.2,
+  "amountCpamReimbursed": 69.03,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000074.pdf",
+      "status": "Missing"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000074.pdf",
+      "status": "Missing"
+    }
+  ],
+  "pendingDocuments": [
+    "CPAM décompte from ameli.fr",
+    "Provider invoice (facture)"
+  ],
+  "timeline": [
+    {
+      "date": "2026-03-19",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-03-20",
+      "event": "Pending Documents",
+      "note": "Claim pending documents"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000074.json"
+}

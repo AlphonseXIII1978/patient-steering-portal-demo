@@ -1,0 +1,23 @@
+{
+  "id": "MKT-003",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What are ANI minimum employer coverage requirements?",
+  "answer": "ANI requires employers to fund at least 50% of base complementary premium and cover minimum baskets (hospitalization, dental, optical, prevention). Many employers fund 75%+ on cadre plans.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-003.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-003"
+  ],
+  "keywords": [
+    "ani",
+    "minimums"
+  ],
+  "lastUpdated": "2026-05-26"
+}

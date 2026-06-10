@@ -1,0 +1,14 @@
+{
+  "programId": "WEL-028",
+  "name": "Sleep program — offering 5",
+  "category": "Wellness",
+  "productId": "FR-EHP-002",
+  "description": "Voluntary or included wellness program for French employees. Sleep program supports preventive health under mutuelle framework.",
+  "accessMethod": "Portal > Services > Wellness",
+  "copay": "€0",
+  "limit": "Unlimited",
+  "eligibility": "Active employees enrolled in eligible plan",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-010"
+}

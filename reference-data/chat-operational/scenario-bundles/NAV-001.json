@@ -1,0 +1,28 @@
+{
+  "scenarioId": "NAV-001",
+  "label": "Portal overview",
+  "question": "How do I use the EB Solutions employee portal?",
+  "widgetType": "process_steps",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-001",
+  "dataPaths": {
+    "faq": "faq/items/NAV-001.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

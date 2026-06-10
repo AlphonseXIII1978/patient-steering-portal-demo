@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00092",
+  "name": "Hospital Network Partner Marseille 92",
+  "type": "Hospital",
+  "city": "Marseille",
+  "country": "FR",
+  "address": "92 Avenue de la République, 75092 Marseille",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 82 92 92 92",
+  "lastVerified": "2026-01-10"
+}

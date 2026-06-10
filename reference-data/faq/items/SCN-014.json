@@ -1,0 +1,25 @@
+{
+  "id": "SCN-014",
+  "intent": "coverage_check",
+  "category": "Services",
+  "primaryPillar": "Insurance & Claims",
+  "question": "What services do you recommend for me?",
+  "answer": "Synthesize from employee contract + linked operational files.",
+  "source": "scenario bundle",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/SCN-014.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "SCN-014"
+  ],
+  "keywords": [
+    "recommendations"
+  ],
+  "lastUpdated": "2026-05-26"
+}

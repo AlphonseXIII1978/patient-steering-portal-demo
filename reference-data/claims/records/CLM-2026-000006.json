@@ -1,0 +1,38 @@
+{
+  "claimId": "CLM-2026-000006",
+  "employeeId": "EMP-2024-10006",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Optical",
+  "typeId": "OPTICAL",
+  "status": "Submitted",
+  "submittedDate": "2026-07-07",
+  "processedDate": null,
+  "provider": "Optical Provider Strasbourg — 16 Rue de la Santé, 75006 Strasbourg",
+  "description": "Optical service — reference CLM-2026-000006",
+  "amountClaimed": 183.8,
+  "amountCpamReimbursed": 27.57,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000006.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000006.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-07-07",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000006.json"
+}

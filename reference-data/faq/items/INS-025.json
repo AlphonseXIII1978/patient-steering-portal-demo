@@ -1,0 +1,28 @@
+{
+  "id": "INS-025",
+  "intent": "coverage_check",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "question": "What are my dental and optical annual limits?",
+  "answer": "Global Health Plus: optical €350/24mo frames; dental prosthetics €1,200/year; orthodontics for dependents under 18 at 300% BRSS. Essentiel Santé limits are lower — see your schedule.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-025.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-025"
+  ],
+  "keywords": [
+    "dental",
+    "&",
+    "optical",
+    "limits"
+  ],
+  "lastUpdated": "2026-05-26"
+}

@@ -1,0 +1,38 @@
+{
+  "claimId": "CLM-2026-000048",
+  "employeeId": "EMP-2024-10048",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Optical",
+  "typeId": "OPTICAL",
+  "status": "Submitted",
+  "submittedDate": "2026-01-21",
+  "processedDate": null,
+  "provider": "Optical Provider Lille — 58 Rue de la Santé, 75048 Lille",
+  "description": "Optical service — reference CLM-2026-000048",
+  "amountClaimed": 910.4,
+  "amountCpamReimbursed": 136.56,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000048.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000048.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-01-21",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000048.json"
+}

@@ -1,0 +1,54 @@
+{
+  "claimId": "CLM-2026-004521",
+  "employeeId": "EMP-2024-10482",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Optical",
+  "typeId": "OPTICAL",
+  "status": "Approved",
+  "submittedDate": "2026-02-10",
+  "processedDate": "2026-02-18",
+  "provider": "Optique Vision Paris — 14 Rue de Rivoli, 75004 Paris",
+  "description": "Progressive lenses and frames",
+  "amountClaimed": 385,
+  "amountCpamReimbursed": 45,
+  "amountMutuelleReimbursed": 320,
+  "memberOutOfPocket": 20,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_optique_feb2026.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "ordonnance_ophtalmo.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_feb2026.pdf",
+      "status": "Verified"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-02-10",
+      "event": "Submitted",
+      "note": "Documents uploaded via Portal"
+    },
+    {
+      "date": "2026-02-12",
+      "event": "In Review",
+      "note": "Claims team assigned"
+    },
+    {
+      "date": "2026-02-18",
+      "event": "Approved",
+      "note": "€320 mutuelle reimbursement approved"
+    },
+    {
+      "date": "2026-02-20",
+      "event": "Paid",
+      "note": "Transfer to IBAN ending 4521"
+    }
+  ],
+  "operationalFile": "claims/records/CLM-2026-004521.json"
+}

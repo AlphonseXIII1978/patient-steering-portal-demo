@@ -1,0 +1,26 @@
+{
+  "id": "NAV-011",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "Where do I upload missing claim documents?",
+  "answer": "Open **Claims** → select the claim with **Pending Documents** status → review the required documents list → use the upload zone (prototype) or follow AI guidance for CPAM décompte from ameli.fr.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-011.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-011"
+  ],
+  "keywords": [
+    "upload",
+    "documents"
+  ],
+  "lastUpdated": "2026-05-26"
+}

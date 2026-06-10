@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-004",
+  "productId": "FR-EHP-002",
+  "productName": "Global Health Plus",
+  "category": "Maternity",
+  "benefitName": "Maternity benefit tier 5",
+  "coverage": "€150",
+  "annualLimit": "€540 per member per year",
+  "frequency": null,
+  "waitingPeriodDays": 0,
+  "networkRequired": false,
+  "tiersPayantEligible": true,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for maternity.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

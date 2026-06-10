@@ -1,0 +1,23 @@
+{
+  "id": "MKT-008",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What preventive care is commonly covered in French EB?",
+  "answer": "Common inclusions: annual wellness screening, vaccination top-ups, smoking cessation, maternity bundles, and telemedicine. Wellness Pack adds gym subsidy and nutrition coaching.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-008.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-008"
+  ],
+  "keywords": [
+    "prevention",
+    "standards"
+  ],
+  "lastUpdated": "2026-05-26"
+}

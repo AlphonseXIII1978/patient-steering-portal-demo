@@ -1,0 +1,34 @@
+{
+  "scenarioId": "INS-024",
+  "label": "Maternity cover",
+  "question": "Am I covered for maternity and prenatal care?",
+  "widgetType": "coverage_highlight",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-024",
+  "dataPaths": {
+    "faq": "faq/items/INS-024.json",
+    "benefits": [
+      "coverage/benefits/BEN-004.json"
+    ],
+    "claims": [],
+    "providers": [
+      "providers/network/PRV-FR-00024.json"
+    ],
+    "enrollment": [],
+    "preauth": [],
+    "international": [
+      "international/countries/INT-001.json"
+    ],
+    "wellness": [],
+    "voluntary": [
+      "voluntary/scenarios/VOL-0001.json"
+    ],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

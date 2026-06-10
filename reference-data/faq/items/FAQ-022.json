@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-022",
+  "intent": "optical",
+  "category": "Dental",
+  "question": "When can I claim new glasses — extended guidance 22?",
+  "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For dental inquiries (ref FAQ-022), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-022.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "DENT-022"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "glasses",
+    "optical",
+    "dental"
+  ],
+  "lastUpdated": "2026-01-15"
+}

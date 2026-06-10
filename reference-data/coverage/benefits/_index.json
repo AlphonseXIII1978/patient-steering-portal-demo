@@ -1,0 +1,606 @@
+{
+  "generatedAt": "2026-05-26",
+  "count": 100,
+  "items": [
+    {
+      "id": "BEN-001",
+      "file": "BEN-001.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-002",
+      "file": "BEN-002.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-003",
+      "file": "BEN-003.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-004",
+      "file": "BEN-004.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-005",
+      "file": "BEN-005.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-006",
+      "file": "BEN-006.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-007",
+      "file": "BEN-007.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-008",
+      "file": "BEN-008.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-009",
+      "file": "BEN-009.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-010",
+      "file": "BEN-010.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-011",
+      "file": "BEN-011.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-012",
+      "file": "BEN-012.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-013",
+      "file": "BEN-013.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-014",
+      "file": "BEN-014.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-015",
+      "file": "BEN-015.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-016",
+      "file": "BEN-016.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-017",
+      "file": "BEN-017.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-018",
+      "file": "BEN-018.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-019",
+      "file": "BEN-019.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-020",
+      "file": "BEN-020.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-021",
+      "file": "BEN-021.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-022",
+      "file": "BEN-022.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-023",
+      "file": "BEN-023.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-024",
+      "file": "BEN-024.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-025",
+      "file": "BEN-025.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-026",
+      "file": "BEN-026.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-027",
+      "file": "BEN-027.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-028",
+      "file": "BEN-028.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-029",
+      "file": "BEN-029.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-030",
+      "file": "BEN-030.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-031",
+      "file": "BEN-031.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-032",
+      "file": "BEN-032.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-033",
+      "file": "BEN-033.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-034",
+      "file": "BEN-034.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-035",
+      "file": "BEN-035.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-036",
+      "file": "BEN-036.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-037",
+      "file": "BEN-037.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-038",
+      "file": "BEN-038.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-039",
+      "file": "BEN-039.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-040",
+      "file": "BEN-040.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-041",
+      "file": "BEN-041.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-042",
+      "file": "BEN-042.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-043",
+      "file": "BEN-043.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-044",
+      "file": "BEN-044.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-045",
+      "file": "BEN-045.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-046",
+      "file": "BEN-046.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-047",
+      "file": "BEN-047.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-048",
+      "file": "BEN-048.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-049",
+      "file": "BEN-049.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-050",
+      "file": "BEN-050.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-051",
+      "file": "BEN-051.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-052",
+      "file": "BEN-052.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-053",
+      "file": "BEN-053.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-054",
+      "file": "BEN-054.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-055",
+      "file": "BEN-055.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-056",
+      "file": "BEN-056.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-057",
+      "file": "BEN-057.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-058",
+      "file": "BEN-058.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-059",
+      "file": "BEN-059.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-060",
+      "file": "BEN-060.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-061",
+      "file": "BEN-061.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-062",
+      "file": "BEN-062.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-063",
+      "file": "BEN-063.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-064",
+      "file": "BEN-064.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-065",
+      "file": "BEN-065.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-066",
+      "file": "BEN-066.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-067",
+      "file": "BEN-067.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-068",
+      "file": "BEN-068.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-069",
+      "file": "BEN-069.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-070",
+      "file": "BEN-070.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-071",
+      "file": "BEN-071.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-072",
+      "file": "BEN-072.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-073",
+      "file": "BEN-073.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-074",
+      "file": "BEN-074.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-075",
+      "file": "BEN-075.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-076",
+      "file": "BEN-076.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-077",
+      "file": "BEN-077.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-078",
+      "file": "BEN-078.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-079",
+      "file": "BEN-079.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-080",
+      "file": "BEN-080.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-081",
+      "file": "BEN-081.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-082",
+      "file": "BEN-082.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-083",
+      "file": "BEN-083.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-084",
+      "file": "BEN-084.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-085",
+      "file": "BEN-085.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-086",
+      "file": "BEN-086.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-087",
+      "file": "BEN-087.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-088",
+      "file": "BEN-088.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-089",
+      "file": "BEN-089.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-090",
+      "file": "BEN-090.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    },
+    {
+      "id": "BEN-091",
+      "file": "BEN-091.json",
+      "title": "Dental benefit tier 2",
+      "category": "Dental"
+    },
+    {
+      "id": "BEN-092",
+      "file": "BEN-092.json",
+      "title": "Optical benefit tier 3",
+      "category": "Optical"
+    },
+    {
+      "id": "BEN-093",
+      "file": "BEN-093.json",
+      "title": "Mental Health benefit tier 4",
+      "category": "Mental Health"
+    },
+    {
+      "id": "BEN-094",
+      "file": "BEN-094.json",
+      "title": "Maternity benefit tier 5",
+      "category": "Maternity"
+    },
+    {
+      "id": "BEN-095",
+      "file": "BEN-095.json",
+      "title": "Pharmacy benefit tier 1",
+      "category": "Pharmacy"
+    },
+    {
+      "id": "BEN-096",
+      "file": "BEN-096.json",
+      "title": "Telemedicine benefit tier 2",
+      "category": "Telemedicine"
+    },
+    {
+      "id": "BEN-097",
+      "file": "BEN-097.json",
+      "title": "Preventive benefit tier 3",
+      "category": "Preventive"
+    },
+    {
+      "id": "BEN-098",
+      "file": "BEN-098.json",
+      "title": "International benefit tier 4",
+      "category": "International"
+    },
+    {
+      "id": "BEN-099",
+      "file": "BEN-099.json",
+      "title": "Wellness benefit tier 5",
+      "category": "Wellness"
+    },
+    {
+      "id": "BEN-100",
+      "file": "BEN-100.json",
+      "title": "Hospitalization benefit tier 1",
+      "category": "Hospitalization"
+    }
+  ]
+}

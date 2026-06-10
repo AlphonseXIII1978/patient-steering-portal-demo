@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00053",
+  "name": "Pharmacy Network Partner Toulouse 53",
+  "type": "Pharmacy",
+  "city": "Toulouse",
+  "country": "FR",
+  "address": "53 Avenue de la République, 75053 Toulouse",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 43 53 53 53",
+  "lastVerified": "2026-01-10"
+}

@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-032",
+  "productId": "FR-EHP-002",
+  "productName": "Global Health Plus",
+  "category": "Optical",
+  "benefitName": "Optical benefit tier 3",
+  "coverage": "€350",
+  "annualLimit": "€820 per member per year",
+  "frequency": "Every 24 months",
+  "waitingPeriodDays": 0,
+  "networkRequired": true,
+  "tiersPayantEligible": true,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for optical.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

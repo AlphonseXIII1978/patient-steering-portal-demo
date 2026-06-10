@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000091",
+  "employeeId": "EMP-2024-10041",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Dental",
+  "typeId": "DENTAL",
+  "status": "In Review",
+  "submittedDate": "2026-08-08",
+  "processedDate": null,
+  "provider": "Dental Provider Lyon — 11 Rue de la Santé, 75091 Lyon",
+  "description": "Dental service — reference CLM-2026-000091",
+  "amountClaimed": 754.3,
+  "amountCpamReimbursed": 113.15,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000091.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000091.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-08-08",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-08-09",
+      "event": "In Review",
+      "note": "Claim in review"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000091.json"
+}

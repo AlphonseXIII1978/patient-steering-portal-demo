@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00087",
+  "name": "Telemedicine Network Partner Bordeaux 87",
+  "type": "Telemedicine",
+  "city": "Bordeaux",
+  "country": "FR",
+  "address": "87 Avenue de la République, 75087 Bordeaux",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 77 87 87 87",
+  "lastVerified": "2026-01-10"
+}

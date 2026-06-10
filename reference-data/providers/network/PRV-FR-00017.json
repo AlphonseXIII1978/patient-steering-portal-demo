@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00017",
+  "name": "Dentist Network Partner Bordeaux 17",
+  "type": "Dentist",
+  "city": "Bordeaux",
+  "country": "FR",
+  "address": "17 Avenue de la République, 75017 Bordeaux",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 57 17 17 17",
+  "lastVerified": "2026-01-10"
+}

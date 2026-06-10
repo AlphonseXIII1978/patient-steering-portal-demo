@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000015",
+  "employeeId": "EMP-2024-10015",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Hospitalization",
+  "typeId": "HOSPITALIZATION",
+  "status": "Approved",
+  "submittedDate": "2026-04-16",
+  "processedDate": "2026-04-18",
+  "provider": "Hospitalization Provider Nantes — 25 Rue de la Santé, 75015 Nantes",
+  "description": "Hospitalization service — reference CLM-2026-000015",
+  "amountClaimed": 339.5,
+  "amountCpamReimbursed": 50.93,
+  "amountMutuelleReimbursed": 245.28,
+  "memberOutOfPocket": 43.29,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000015.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000015.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-04-16",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-04-17",
+      "event": "Approved",
+      "note": "Claim approved"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000015.json"
+}

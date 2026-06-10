@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-068",
+  "productId": "FR-EHP-002",
+  "productName": "Global Health Plus",
+  "category": "International",
+  "benefitName": "International benefit tier 4",
+  "coverage": "€250",
+  "annualLimit": "€1180 per member per year",
+  "frequency": null,
+  "waitingPeriodDays": 0,
+  "networkRequired": false,
+  "tiersPayantEligible": true,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for international.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

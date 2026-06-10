@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00021",
+  "name": "Pharmacy Network Partner Lyon 21",
+  "type": "Pharmacy",
+  "city": "Lyon",
+  "country": "FR",
+  "address": "21 Avenue de la République, 75021 Lyon",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 61 21 21 21",
+  "lastVerified": "2026-01-10"
+}

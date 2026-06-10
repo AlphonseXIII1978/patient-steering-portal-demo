@@ -1,0 +1,25 @@
+{
+  "id": "FAQ-049",
+  "intent": "claim_submission",
+  "category": "Mental Health",
+  "question": "How do I submit a reimbursement claim — extended guidance 49?",
+  "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For mental health inquiries (ref FAQ-049), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-049.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "MENT-049"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "submit",
+    "claim",
+    "mental",
+    "health"
+  ],
+  "lastUpdated": "2026-01-15"
+}

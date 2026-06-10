@@ -1,0 +1,26 @@
+{
+  "id": "NAV-015",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "Where can I see details of my Global Health Plus or Wellness Pack plan?",
+  "answer": "From **My Coverage**, click **Manage this plan** on each plan card, or from Home click the plan chips in the hero. Routes: `/plans/global-health-plus` (primary — contract, schedule, utilization, recent claims) and `/plans/wellness-pack` (add-on — wellness features and linked services).",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-015.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-015"
+  ],
+  "keywords": [
+    "plan",
+    "detail"
+  ],
+  "lastUpdated": "2026-05-26"
+}

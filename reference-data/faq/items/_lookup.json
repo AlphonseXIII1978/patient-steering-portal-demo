@@ -1,0 +1,802 @@
+{
+  "FAQ-001": {
+    "question": "Am I covered for a private hospital room?",
+    "answer": "Under Global Health Plus, private room costs are reimbursed up to €450 per day after Assurance Maladie deduction, subject to medical necessity. Under Essentiel Santé, only semi-private (double) rooms are covered at 100% BRSS; private room upgrades are at your own expense.",
+    "source": "global-health-plus-policy-wording.md §3.1",
+    "category": "Hospitalization",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-001.json"
+  },
+  "FAQ-002": {
+    "question": "Am I covered for medical treatment when traveling abroad?",
+    "answer": "Global Health Plus includes international emergency coverage up to €50,000 per trip for trips up to 90 days. Covered services include emergency hospitalization, emergency surgery, and limited emergency dental. Planned treatment abroad and medical tourism are excluded. Submit claims within 60 days of return.",
+    "source": "global-health-plus-policy-wording.md §7",
+    "category": "International",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-002.json"
+  },
+  "FAQ-003": {
+    "question": "How do I add a dependent to my coverage?",
+    "answer": "You can add a spouse, PACS partner, or eligible child within 30 days of a qualifying event (marriage, birth, adoption) or during annual open enrollment. Go to Portal > My Coverage > Add Dependent and upload proof of relationship (marriage certificate, birth certificate). Premium adjustment will appear on next payroll.",
+    "source": "HR enrollment policy",
+    "category": "Enrollment",
+    "intent": "dependent_enrollment",
+    "operationalFile": "faq/items/FAQ-003.json"
+  },
+  "FAQ-004": {
+    "question": "How do I submit a reimbursement claim?",
+    "answer": "After receiving care, obtain your CPAM décompte from ameli.fr, gather your provider invoice (facture) and any prescriptions, then go to Portal > Claims > New Claim. Select the claim type for a document checklist. Most claims are processed within 10–12 business days.",
+    "source": "claims-guide.json",
+    "category": "Claims",
+    "intent": "claim_submission",
+    "operationalFile": "faq/items/FAQ-004.json"
+  },
+  "FAQ-005": {
+    "question": "How can I check my claim status?",
+    "answer": "Go to Portal > Claims > My Claims to view real-time status. Statuses include Submitted, In Review, Pending Documents, Approved, and Paid. If documents are requested, upload them promptly to avoid delays.",
+    "source": "claims-guide.json",
+    "category": "Claims",
+    "intent": "claim_status",
+    "operationalFile": "faq/items/FAQ-005.json"
+  },
+  "FAQ-006": {
+    "question": "How many psychologist sessions am I entitled to?",
+    "answer": "Global Health Plus covers 12 psychologist sessions per calendar year at €0 copay with a network provider. Non-network sessions are reimbursed at 50% up to €60 per session, maximum 6 sessions. Book via Portal > Find Care > Mental Health.",
+    "source": "global-health-plus-policy-wording.md §6.1",
+    "category": "Mental Health",
+    "intent": "mental_health",
+    "operationalFile": "faq/items/FAQ-006.json"
+  },
+  "FAQ-007": {
+    "question": "When can I claim new glasses?",
+    "answer": "Frame allowance renews every 24 months. Lens replacement is allowed when your prescription changes by more than 0.25 diopters or every 24 months, whichever comes first. Global Health Plus provides €350 for frames; Essentiel Santé provides €200.",
+    "source": "coverage-schedules.json",
+    "category": "Optical",
+    "intent": "optical",
+    "operationalFile": "faq/items/FAQ-007.json"
+  },
+  "FAQ-008": {
+    "question": "How do I access telemedicine?",
+    "answer": "Both Essentiel Santé and Global Health Plus include 24/7 GP teleconsultation. Access via Portal > Services > Telemedicine or the mobile app. Consultations are free at point of use. Telemedicine is not for emergencies — call 15 (SAMU) or 112 in an emergency.",
+    "source": "essentiel-sante-policy-wording.md §7",
+    "category": "Telemedicine",
+    "intent": "telemedicine",
+    "operationalFile": "faq/items/FAQ-008.json"
+  },
+  "FAQ-009": {
+    "question": "Is orthodontic treatment covered for my child?",
+    "answer": "Orthodontics is covered under Global Health Plus for dependents under 18 at 300% BRSS, up to €2,500 per year per dependent. A treatment plan and medical justification are required. Essentiel Santé does not cover orthodontics.",
+    "source": "global-health-plus-policy-wording.md §4.3",
+    "category": "Dental",
+    "intent": "dental",
+    "operationalFile": "faq/items/FAQ-009.json"
+  },
+  "FAQ-010": {
+    "question": "What wellness benefits are included?",
+    "answer": "If enrolled in Wellness Pack: gym subsidy up to €40/month, 4 nutrition coaching sessions per year, premium mindfulness app, and ergonomic assessment. Global Health Plus also includes annual wellness screening and EAP 24/7 helpline regardless of Wellness Pack.",
+    "source": "product-catalog.json",
+    "category": "Wellness",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-010.json"
+  },
+  "FAQ-011": {
+    "question": "What is tiers payant and how does it work?",
+    "answer": "Tiers payant (third-party payment) means the mutuelle pays the provider directly. Present your mutuelle card at network providers; you only pay the non-covered portion at checkout. For non-network providers, pay upfront and submit a reimbursement claim with CPAM décompte.",
+    "source": "coverage-schedules.json glossary",
+    "category": "General",
+    "intent": "copay",
+    "operationalFile": "faq/items/FAQ-011.json"
+  },
+  "FAQ-012": {
+    "question": "Do I need pre-authorization for hospitalization?",
+    "answer": "Elective hospitalizations exceeding 2 nights require pre-authorization at least 5 business days before admission. Emergency admissions do not require pre-authorization. Request via Portal or call +33 1 800 555 0199. Without pre-authorization, elective stay reimbursement may be reduced by 20%.",
+    "source": "global-health-plus-policy-wording.md §3.3",
+    "category": "Hospitalization",
+    "intent": "pre_authorization",
+    "operationalFile": "faq/items/FAQ-012.json"
+  },
+  "FAQ-013": {
+    "question": "What maternity benefits are covered — extended guidance 13?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For life & disability inquiries (ref FAQ-013), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-013.json",
+    "category": "Life & Disability",
+    "intent": "maternity",
+    "operationalFile": "faq/items/FAQ-013.json"
+  },
+  "FAQ-014": {
+    "question": "How are pharmacy costs reimbursed — extended guidance 14?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For voluntary inquiries (ref FAQ-014), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-014.json",
+    "category": "Voluntary",
+    "intent": "pharmacy",
+    "operationalFile": "faq/items/FAQ-014.json"
+  },
+  "FAQ-015": {
+    "question": "Is preventive screening covered — extended guidance 15?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For hospitalization inquiries (ref FAQ-015), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-015.json",
+    "category": "Hospitalization",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-015.json"
+  },
+  "FAQ-016": {
+    "question": "Am I covered for a private hospital room — extended guidance 16?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For international inquiries (ref FAQ-016), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-016.json",
+    "category": "International",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-016.json"
+  },
+  "FAQ-017": {
+    "question": "Am I covered when traveling abroad — extended guidance 17?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For enrollment inquiries (ref FAQ-017), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-017.json",
+    "category": "Enrollment",
+    "intent": "international",
+    "operationalFile": "faq/items/FAQ-017.json"
+  },
+  "FAQ-018": {
+    "question": "How do I add a dependent — extended guidance 18?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For claims inquiries (ref FAQ-018), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-018.json",
+    "category": "Claims",
+    "intent": "dependent_enrollment",
+    "operationalFile": "faq/items/FAQ-018.json"
+  },
+  "FAQ-019": {
+    "question": "How do I submit a reimbursement claim — extended guidance 19?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For mental health inquiries (ref FAQ-019), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-019.json",
+    "category": "Mental Health",
+    "intent": "claim_submission",
+    "operationalFile": "faq/items/FAQ-019.json"
+  },
+  "FAQ-020": {
+    "question": "How can I check my claim status — extended guidance 20?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For optical inquiries (ref FAQ-020), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-020.json",
+    "category": "Optical",
+    "intent": "claim_status",
+    "operationalFile": "faq/items/FAQ-020.json"
+  },
+  "FAQ-021": {
+    "question": "How many psychologist sessions am I entitled to — extended guidance 21?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For telemedicine inquiries (ref FAQ-021), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-021.json",
+    "category": "Telemedicine",
+    "intent": "mental_health",
+    "operationalFile": "faq/items/FAQ-021.json"
+  },
+  "FAQ-022": {
+    "question": "When can I claim new glasses — extended guidance 22?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For dental inquiries (ref FAQ-022), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-022.json",
+    "category": "Dental",
+    "intent": "optical",
+    "operationalFile": "faq/items/FAQ-022.json"
+  },
+  "FAQ-023": {
+    "question": "How do I access telemedicine — extended guidance 23?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For wellness inquiries (ref FAQ-023), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-023.json",
+    "category": "Wellness",
+    "intent": "telemedicine",
+    "operationalFile": "faq/items/FAQ-023.json"
+  },
+  "FAQ-024": {
+    "question": "Is orthodontic treatment covered for my child — extended guidance 24?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For general inquiries (ref FAQ-024), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-024.json",
+    "category": "General",
+    "intent": "dental",
+    "operationalFile": "faq/items/FAQ-024.json"
+  },
+  "FAQ-025": {
+    "question": "What wellness benefits are included — extended guidance 25?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For maternity inquiries (ref FAQ-025), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-025.json",
+    "category": "Maternity",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-025.json"
+  },
+  "FAQ-026": {
+    "question": "What is tiers payant — extended guidance 26?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For pharmacy inquiries (ref FAQ-026), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-026.json",
+    "category": "Pharmacy",
+    "intent": "copay",
+    "operationalFile": "faq/items/FAQ-026.json"
+  },
+  "FAQ-027": {
+    "question": "Do I need pre-authorization for hospitalization — extended guidance 27?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For preventive inquiries (ref FAQ-027), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-027.json",
+    "category": "Preventive",
+    "intent": "pre_authorization",
+    "operationalFile": "faq/items/FAQ-027.json"
+  },
+  "FAQ-028": {
+    "question": "What maternity benefits are covered — extended guidance 28?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For life & disability inquiries (ref FAQ-028), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-028.json",
+    "category": "Life & Disability",
+    "intent": "maternity",
+    "operationalFile": "faq/items/FAQ-028.json"
+  },
+  "FAQ-029": {
+    "question": "How are pharmacy costs reimbursed — extended guidance 29?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For voluntary inquiries (ref FAQ-029), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-029.json",
+    "category": "Voluntary",
+    "intent": "pharmacy",
+    "operationalFile": "faq/items/FAQ-029.json"
+  },
+  "FAQ-030": {
+    "question": "Is preventive screening covered — extended guidance 30?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For hospitalization inquiries (ref FAQ-030), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-030.json",
+    "category": "Hospitalization",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-030.json"
+  },
+  "FAQ-031": {
+    "question": "Am I covered for a private hospital room — extended guidance 31?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For international inquiries (ref FAQ-031), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-031.json",
+    "category": "International",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-031.json"
+  },
+  "FAQ-032": {
+    "question": "Am I covered when traveling abroad — extended guidance 32?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For enrollment inquiries (ref FAQ-032), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-032.json",
+    "category": "Enrollment",
+    "intent": "international",
+    "operationalFile": "faq/items/FAQ-032.json"
+  },
+  "FAQ-033": {
+    "question": "How do I add a dependent — extended guidance 33?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For claims inquiries (ref FAQ-033), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-033.json",
+    "category": "Claims",
+    "intent": "dependent_enrollment",
+    "operationalFile": "faq/items/FAQ-033.json"
+  },
+  "FAQ-034": {
+    "question": "How do I submit a reimbursement claim — extended guidance 34?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For mental health inquiries (ref FAQ-034), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-034.json",
+    "category": "Mental Health",
+    "intent": "claim_submission",
+    "operationalFile": "faq/items/FAQ-034.json"
+  },
+  "FAQ-035": {
+    "question": "How can I check my claim status — extended guidance 35?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For optical inquiries (ref FAQ-035), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-035.json",
+    "category": "Optical",
+    "intent": "claim_status",
+    "operationalFile": "faq/items/FAQ-035.json"
+  },
+  "FAQ-036": {
+    "question": "How many psychologist sessions am I entitled to — extended guidance 36?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For telemedicine inquiries (ref FAQ-036), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-036.json",
+    "category": "Telemedicine",
+    "intent": "mental_health",
+    "operationalFile": "faq/items/FAQ-036.json"
+  },
+  "FAQ-037": {
+    "question": "When can I claim new glasses — extended guidance 37?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For dental inquiries (ref FAQ-037), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-037.json",
+    "category": "Dental",
+    "intent": "optical",
+    "operationalFile": "faq/items/FAQ-037.json"
+  },
+  "FAQ-038": {
+    "question": "How do I access telemedicine — extended guidance 38?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For wellness inquiries (ref FAQ-038), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-038.json",
+    "category": "Wellness",
+    "intent": "telemedicine",
+    "operationalFile": "faq/items/FAQ-038.json"
+  },
+  "FAQ-039": {
+    "question": "Is orthodontic treatment covered for my child — extended guidance 39?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For general inquiries (ref FAQ-039), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-039.json",
+    "category": "General",
+    "intent": "dental",
+    "operationalFile": "faq/items/FAQ-039.json"
+  },
+  "FAQ-040": {
+    "question": "What wellness benefits are included — extended guidance 40?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For maternity inquiries (ref FAQ-040), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-040.json",
+    "category": "Maternity",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-040.json"
+  },
+  "FAQ-041": {
+    "question": "What is tiers payant — extended guidance 41?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For pharmacy inquiries (ref FAQ-041), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-041.json",
+    "category": "Pharmacy",
+    "intent": "copay",
+    "operationalFile": "faq/items/FAQ-041.json"
+  },
+  "FAQ-042": {
+    "question": "Do I need pre-authorization for hospitalization — extended guidance 42?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For preventive inquiries (ref FAQ-042), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-042.json",
+    "category": "Preventive",
+    "intent": "pre_authorization",
+    "operationalFile": "faq/items/FAQ-042.json"
+  },
+  "FAQ-043": {
+    "question": "What maternity benefits are covered — extended guidance 43?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For life & disability inquiries (ref FAQ-043), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-043.json",
+    "category": "Life & Disability",
+    "intent": "maternity",
+    "operationalFile": "faq/items/FAQ-043.json"
+  },
+  "FAQ-044": {
+    "question": "How are pharmacy costs reimbursed — extended guidance 44?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For voluntary inquiries (ref FAQ-044), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-044.json",
+    "category": "Voluntary",
+    "intent": "pharmacy",
+    "operationalFile": "faq/items/FAQ-044.json"
+  },
+  "FAQ-045": {
+    "question": "Is preventive screening covered — extended guidance 45?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For hospitalization inquiries (ref FAQ-045), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-045.json",
+    "category": "Hospitalization",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-045.json"
+  },
+  "FAQ-046": {
+    "question": "Am I covered for a private hospital room — extended guidance 46?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For international inquiries (ref FAQ-046), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-046.json",
+    "category": "International",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-046.json"
+  },
+  "FAQ-047": {
+    "question": "Am I covered when traveling abroad — extended guidance 47?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For enrollment inquiries (ref FAQ-047), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-047.json",
+    "category": "Enrollment",
+    "intent": "international",
+    "operationalFile": "faq/items/FAQ-047.json"
+  },
+  "FAQ-048": {
+    "question": "How do I add a dependent — extended guidance 48?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For claims inquiries (ref FAQ-048), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-048.json",
+    "category": "Claims",
+    "intent": "dependent_enrollment",
+    "operationalFile": "faq/items/FAQ-048.json"
+  },
+  "FAQ-049": {
+    "question": "How do I submit a reimbursement claim — extended guidance 49?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For mental health inquiries (ref FAQ-049), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-049.json",
+    "category": "Mental Health",
+    "intent": "claim_submission",
+    "operationalFile": "faq/items/FAQ-049.json"
+  },
+  "FAQ-050": {
+    "question": "How can I check my claim status — extended guidance 50?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For optical inquiries (ref FAQ-050), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-050.json",
+    "category": "Optical",
+    "intent": "claim_status",
+    "operationalFile": "faq/items/FAQ-050.json"
+  },
+  "FAQ-051": {
+    "question": "How many psychologist sessions am I entitled to — extended guidance 51?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For telemedicine inquiries (ref FAQ-051), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-051.json",
+    "category": "Telemedicine",
+    "intent": "mental_health",
+    "operationalFile": "faq/items/FAQ-051.json"
+  },
+  "FAQ-052": {
+    "question": "When can I claim new glasses — extended guidance 52?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For dental inquiries (ref FAQ-052), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-052.json",
+    "category": "Dental",
+    "intent": "optical",
+    "operationalFile": "faq/items/FAQ-052.json"
+  },
+  "FAQ-053": {
+    "question": "How do I access telemedicine — extended guidance 53?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For wellness inquiries (ref FAQ-053), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-053.json",
+    "category": "Wellness",
+    "intent": "telemedicine",
+    "operationalFile": "faq/items/FAQ-053.json"
+  },
+  "FAQ-054": {
+    "question": "Is orthodontic treatment covered for my child — extended guidance 54?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For general inquiries (ref FAQ-054), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-054.json",
+    "category": "General",
+    "intent": "dental",
+    "operationalFile": "faq/items/FAQ-054.json"
+  },
+  "FAQ-055": {
+    "question": "What wellness benefits are included — extended guidance 55?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For maternity inquiries (ref FAQ-055), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-055.json",
+    "category": "Maternity",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-055.json"
+  },
+  "FAQ-056": {
+    "question": "What is tiers payant — extended guidance 56?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For pharmacy inquiries (ref FAQ-056), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-056.json",
+    "category": "Pharmacy",
+    "intent": "copay",
+    "operationalFile": "faq/items/FAQ-056.json"
+  },
+  "FAQ-057": {
+    "question": "Do I need pre-authorization for hospitalization — extended guidance 57?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For preventive inquiries (ref FAQ-057), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-057.json",
+    "category": "Preventive",
+    "intent": "pre_authorization",
+    "operationalFile": "faq/items/FAQ-057.json"
+  },
+  "FAQ-058": {
+    "question": "What maternity benefits are covered — extended guidance 58?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For life & disability inquiries (ref FAQ-058), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-058.json",
+    "category": "Life & Disability",
+    "intent": "maternity",
+    "operationalFile": "faq/items/FAQ-058.json"
+  },
+  "FAQ-059": {
+    "question": "How are pharmacy costs reimbursed — extended guidance 59?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For voluntary inquiries (ref FAQ-059), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-059.json",
+    "category": "Voluntary",
+    "intent": "pharmacy",
+    "operationalFile": "faq/items/FAQ-059.json"
+  },
+  "FAQ-060": {
+    "question": "Is preventive screening covered — extended guidance 60?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For hospitalization inquiries (ref FAQ-060), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-060.json",
+    "category": "Hospitalization",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-060.json"
+  },
+  "FAQ-061": {
+    "question": "Am I covered for a private hospital room — extended guidance 61?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For international inquiries (ref FAQ-061), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-061.json",
+    "category": "International",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-061.json"
+  },
+  "FAQ-062": {
+    "question": "Am I covered when traveling abroad — extended guidance 62?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For enrollment inquiries (ref FAQ-062), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-062.json",
+    "category": "Enrollment",
+    "intent": "international",
+    "operationalFile": "faq/items/FAQ-062.json"
+  },
+  "FAQ-063": {
+    "question": "How do I add a dependent — extended guidance 63?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For claims inquiries (ref FAQ-063), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-063.json",
+    "category": "Claims",
+    "intent": "dependent_enrollment",
+    "operationalFile": "faq/items/FAQ-063.json"
+  },
+  "FAQ-064": {
+    "question": "How do I submit a reimbursement claim — extended guidance 64?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For mental health inquiries (ref FAQ-064), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-064.json",
+    "category": "Mental Health",
+    "intent": "claim_submission",
+    "operationalFile": "faq/items/FAQ-064.json"
+  },
+  "FAQ-065": {
+    "question": "How can I check my claim status — extended guidance 65?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For optical inquiries (ref FAQ-065), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-065.json",
+    "category": "Optical",
+    "intent": "claim_status",
+    "operationalFile": "faq/items/FAQ-065.json"
+  },
+  "FAQ-066": {
+    "question": "How many psychologist sessions am I entitled to — extended guidance 66?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For telemedicine inquiries (ref FAQ-066), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-066.json",
+    "category": "Telemedicine",
+    "intent": "mental_health",
+    "operationalFile": "faq/items/FAQ-066.json"
+  },
+  "FAQ-067": {
+    "question": "When can I claim new glasses — extended guidance 67?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For dental inquiries (ref FAQ-067), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-067.json",
+    "category": "Dental",
+    "intent": "optical",
+    "operationalFile": "faq/items/FAQ-067.json"
+  },
+  "FAQ-068": {
+    "question": "How do I access telemedicine — extended guidance 68?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For wellness inquiries (ref FAQ-068), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-068.json",
+    "category": "Wellness",
+    "intent": "telemedicine",
+    "operationalFile": "faq/items/FAQ-068.json"
+  },
+  "FAQ-069": {
+    "question": "Is orthodontic treatment covered for my child — extended guidance 69?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For general inquiries (ref FAQ-069), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-069.json",
+    "category": "General",
+    "intent": "dental",
+    "operationalFile": "faq/items/FAQ-069.json"
+  },
+  "FAQ-070": {
+    "question": "What wellness benefits are included — extended guidance 70?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For maternity inquiries (ref FAQ-070), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-070.json",
+    "category": "Maternity",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-070.json"
+  },
+  "FAQ-071": {
+    "question": "What is tiers payant — extended guidance 71?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For pharmacy inquiries (ref FAQ-071), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-071.json",
+    "category": "Pharmacy",
+    "intent": "copay",
+    "operationalFile": "faq/items/FAQ-071.json"
+  },
+  "FAQ-072": {
+    "question": "Do I need pre-authorization for hospitalization — extended guidance 72?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For preventive inquiries (ref FAQ-072), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-072.json",
+    "category": "Preventive",
+    "intent": "pre_authorization",
+    "operationalFile": "faq/items/FAQ-072.json"
+  },
+  "FAQ-073": {
+    "question": "What maternity benefits are covered — extended guidance 73?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For life & disability inquiries (ref FAQ-073), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-073.json",
+    "category": "Life & Disability",
+    "intent": "maternity",
+    "operationalFile": "faq/items/FAQ-073.json"
+  },
+  "FAQ-074": {
+    "question": "How are pharmacy costs reimbursed — extended guidance 74?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For voluntary inquiries (ref FAQ-074), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-074.json",
+    "category": "Voluntary",
+    "intent": "pharmacy",
+    "operationalFile": "faq/items/FAQ-074.json"
+  },
+  "FAQ-075": {
+    "question": "Is preventive screening covered — extended guidance 75?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For hospitalization inquiries (ref FAQ-075), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-075.json",
+    "category": "Hospitalization",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-075.json"
+  },
+  "FAQ-076": {
+    "question": "Am I covered for a private hospital room — extended guidance 76?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For international inquiries (ref FAQ-076), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-076.json",
+    "category": "International",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-076.json"
+  },
+  "FAQ-077": {
+    "question": "Am I covered when traveling abroad — extended guidance 77?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For enrollment inquiries (ref FAQ-077), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-077.json",
+    "category": "Enrollment",
+    "intent": "international",
+    "operationalFile": "faq/items/FAQ-077.json"
+  },
+  "FAQ-078": {
+    "question": "How do I add a dependent — extended guidance 78?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For claims inquiries (ref FAQ-078), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-078.json",
+    "category": "Claims",
+    "intent": "dependent_enrollment",
+    "operationalFile": "faq/items/FAQ-078.json"
+  },
+  "FAQ-079": {
+    "question": "How do I submit a reimbursement claim — extended guidance 79?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For mental health inquiries (ref FAQ-079), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-079.json",
+    "category": "Mental Health",
+    "intent": "claim_submission",
+    "operationalFile": "faq/items/FAQ-079.json"
+  },
+  "FAQ-080": {
+    "question": "How can I check my claim status — extended guidance 80?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For optical inquiries (ref FAQ-080), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-080.json",
+    "category": "Optical",
+    "intent": "claim_status",
+    "operationalFile": "faq/items/FAQ-080.json"
+  },
+  "FAQ-081": {
+    "question": "How many psychologist sessions am I entitled to — extended guidance 81?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For telemedicine inquiries (ref FAQ-081), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-081.json",
+    "category": "Telemedicine",
+    "intent": "mental_health",
+    "operationalFile": "faq/items/FAQ-081.json"
+  },
+  "FAQ-082": {
+    "question": "When can I claim new glasses — extended guidance 82?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For dental inquiries (ref FAQ-082), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-082.json",
+    "category": "Dental",
+    "intent": "optical",
+    "operationalFile": "faq/items/FAQ-082.json"
+  },
+  "FAQ-083": {
+    "question": "How do I access telemedicine — extended guidance 83?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For wellness inquiries (ref FAQ-083), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-083.json",
+    "category": "Wellness",
+    "intent": "telemedicine",
+    "operationalFile": "faq/items/FAQ-083.json"
+  },
+  "FAQ-084": {
+    "question": "Is orthodontic treatment covered for my child — extended guidance 84?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For general inquiries (ref FAQ-084), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-084.json",
+    "category": "General",
+    "intent": "dental",
+    "operationalFile": "faq/items/FAQ-084.json"
+  },
+  "FAQ-085": {
+    "question": "What wellness benefits are included — extended guidance 85?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For maternity inquiries (ref FAQ-085), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-085.json",
+    "category": "Maternity",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-085.json"
+  },
+  "FAQ-086": {
+    "question": "What is tiers payant — extended guidance 86?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For pharmacy inquiries (ref FAQ-086), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-086.json",
+    "category": "Pharmacy",
+    "intent": "copay",
+    "operationalFile": "faq/items/FAQ-086.json"
+  },
+  "FAQ-087": {
+    "question": "Do I need pre-authorization for hospitalization — extended guidance 87?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For preventive inquiries (ref FAQ-087), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-087.json",
+    "category": "Preventive",
+    "intent": "pre_authorization",
+    "operationalFile": "faq/items/FAQ-087.json"
+  },
+  "FAQ-088": {
+    "question": "What maternity benefits are covered — extended guidance 88?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For life & disability inquiries (ref FAQ-088), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-088.json",
+    "category": "Life & Disability",
+    "intent": "maternity",
+    "operationalFile": "faq/items/FAQ-088.json"
+  },
+  "FAQ-089": {
+    "question": "How are pharmacy costs reimbursed — extended guidance 89?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For voluntary inquiries (ref FAQ-089), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-089.json",
+    "category": "Voluntary",
+    "intent": "pharmacy",
+    "operationalFile": "faq/items/FAQ-089.json"
+  },
+  "FAQ-090": {
+    "question": "Is preventive screening covered — extended guidance 90?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For hospitalization inquiries (ref FAQ-090), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-090.json",
+    "category": "Hospitalization",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-090.json"
+  },
+  "FAQ-091": {
+    "question": "Am I covered for a private hospital room — extended guidance 91?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For international inquiries (ref FAQ-091), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-091.json",
+    "category": "International",
+    "intent": "coverage_check",
+    "operationalFile": "faq/items/FAQ-091.json"
+  },
+  "FAQ-092": {
+    "question": "Am I covered when traveling abroad — extended guidance 92?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For enrollment inquiries (ref FAQ-092), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-092.json",
+    "category": "Enrollment",
+    "intent": "international",
+    "operationalFile": "faq/items/FAQ-092.json"
+  },
+  "FAQ-093": {
+    "question": "How do I add a dependent — extended guidance 93?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For claims inquiries (ref FAQ-093), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-093.json",
+    "category": "Claims",
+    "intent": "dependent_enrollment",
+    "operationalFile": "faq/items/FAQ-093.json"
+  },
+  "FAQ-094": {
+    "question": "How do I submit a reimbursement claim — extended guidance 94?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For mental health inquiries (ref FAQ-094), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-094.json",
+    "category": "Mental Health",
+    "intent": "claim_submission",
+    "operationalFile": "faq/items/FAQ-094.json"
+  },
+  "FAQ-095": {
+    "question": "How can I check my claim status — extended guidance 95?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For optical inquiries (ref FAQ-095), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-095.json",
+    "category": "Optical",
+    "intent": "claim_status",
+    "operationalFile": "faq/items/FAQ-095.json"
+  },
+  "FAQ-096": {
+    "question": "How many psychologist sessions am I entitled to — extended guidance 96?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For telemedicine inquiries (ref FAQ-096), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-096.json",
+    "category": "Telemedicine",
+    "intent": "mental_health",
+    "operationalFile": "faq/items/FAQ-096.json"
+  },
+  "FAQ-097": {
+    "question": "When can I claim new glasses — extended guidance 97?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For dental inquiries (ref FAQ-097), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-097.json",
+    "category": "Dental",
+    "intent": "optical",
+    "operationalFile": "faq/items/FAQ-097.json"
+  },
+  "FAQ-098": {
+    "question": "How do I access telemedicine — extended guidance 98?",
+    "answer": "Under Wellness Pack, this benefit is governed by French ANI mutuelle rules and your certificate terms. For wellness inquiries (ref FAQ-098), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-098.json",
+    "category": "Wellness",
+    "intent": "telemedicine",
+    "operationalFile": "faq/items/FAQ-098.json"
+  },
+  "FAQ-099": {
+    "question": "Is orthodontic treatment covered for my child — extended guidance 99?",
+    "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For general inquiries (ref FAQ-099), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-099.json",
+    "category": "General",
+    "intent": "dental",
+    "operationalFile": "faq/items/FAQ-099.json"
+  },
+  "FAQ-100": {
+    "question": "What wellness benefits are included — extended guidance 100?",
+    "answer": "Under Global Health Plus, this benefit is governed by French ANI mutuelle rules and your certificate terms. For maternity inquiries (ref FAQ-100), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+    "source": "operational-faq/FAQ-100.json",
+    "category": "Maternity",
+    "intent": "wellness",
+    "operationalFile": "faq/items/FAQ-100.json"
+  }
+}

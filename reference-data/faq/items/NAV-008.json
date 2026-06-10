@@ -1,0 +1,26 @@
+{
+  "id": "NAV-008",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How does the mobile bottom navigation work?",
+  "answer": "The bottom dock has six equal tabs: Home, Coverage, Top-Up, Claims, Services, and Ask AI (highlighted). It stays visible while scrolling. On desktop, use the header menu instead.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-008.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-008"
+  ],
+  "keywords": [
+    "bottom",
+    "navigation"
+  ],
+  "lastUpdated": "2026-05-26"
+}

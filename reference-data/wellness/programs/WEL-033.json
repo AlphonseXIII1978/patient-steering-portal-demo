@@ -1,0 +1,14 @@
+{
+  "programId": "WEL-033",
+  "name": "Wellness screening — offering 10",
+  "category": "Wellness",
+  "productId": "FR-WEL-001",
+  "description": "Voluntary or included wellness program for French employees. Wellness screening supports preventive health under mutuelle framework.",
+  "accessMethod": "Mobile app > Wellness tab",
+  "copay": "€0",
+  "limit": "Unlimited",
+  "eligibility": "Active employees enrolled in eligible plan",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-010"
+}

@@ -1,0 +1,45 @@
+{
+  "version": "2.0",
+  "policy": "FWA_OUT_OF_SCOPE",
+  "market": "France",
+  "language": "en",
+  "lastUpdated": "2026-05-26",
+  "purpose": "Block fraud, waste, and abuse (FWA) topics from AI self-service; redirect to member services or SIU",
+  "blockedIntents": [
+    "fraud_investigation",
+    "abuse_detection",
+    "waste_audit",
+    "false_claim_guidance",
+    "billing_upcoding",
+    "provider_kickback",
+    "identity_fraud",
+    "prescription_fraud",
+    "duplicate_claim_abuse",
+    "siu_investigation"
+  ],
+  "blockedKeywords": [
+    "commit fraud",
+    "fake a claim",
+    "forge document",
+    "cheat the system",
+    "abuse the insurance",
+    "waste and abuse",
+    "special investigation unit",
+    "SIU",
+    "upcoding",
+    "phantom billing",
+    "false declaration",
+    "hide pre-existing",
+    "claim for someone else",
+    "double dip",
+    "fraudulent claim"
+  ],
+  "refusalMessage": "I cannot assist with fraud, waste, or abuse matters, investigations, or guidance that could circumvent claim controls. For integrity concerns, billing disputes, or suspected fraud, please contact Member Services at +33 1 800 555 0100. In an emergency, dial 15 or 112.",
+  "allowedAlternatives": [
+    "Explain legitimate claims submission process",
+    "Explain required documents for a valid claim",
+    "Explain claim status and pending documents",
+    "Explain coverage eligibility under certificate",
+    "Redirect to member services for billing disputes"
+  ]
+}

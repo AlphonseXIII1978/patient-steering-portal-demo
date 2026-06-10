@@ -1,0 +1,26 @@
+{
+  "id": "NAV-006",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I find and access wellness services?",
+  "answer": "Open **Services** for eligible programs by category. Use the recommendation banner for personalized picks. Click **Access service** for how-to paths, or **Ask AI** for eligibility details.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-006.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-006"
+  ],
+  "keywords": [
+    "services",
+    "page"
+  ],
+  "lastUpdated": "2026-05-26"
+}

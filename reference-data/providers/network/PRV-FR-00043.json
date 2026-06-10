@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00043",
+  "name": "Psychologist Network Partner Toulouse 43",
+  "type": "Psychologist",
+  "city": "Toulouse",
+  "country": "FR",
+  "address": "43 Avenue de la République, 75043 Toulouse",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 83 43 43 43",
+  "lastVerified": "2026-01-10"
+}

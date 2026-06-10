@@ -1,0 +1,26 @@
+{
+  "id": "INS-021",
+  "intent": "coverage_check",
+  "category": "Voluntary",
+  "primaryPillar": "Insurance & Claims",
+  "question": "Can I subscribe to Top-Up Flexi benefits mid-year?",
+  "answer": "Yes — Top-Up Flexi allows mid-year enrollment for most options. Coverage starts the 1st of the month following validation. Underwriting-required options may need additional review.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-021.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-021"
+  ],
+  "keywords": [
+    "mid-year",
+    "top-up"
+  ],
+  "lastUpdated": "2026-05-26"
+}

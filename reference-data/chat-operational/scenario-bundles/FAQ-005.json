@@ -1,0 +1,32 @@
+{
+  "scenarioId": "FAQ-005",
+  "label": "Claim status",
+  "question": "How can I check my claim status?",
+  "widgetType": "claims_board",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-005",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-005.json",
+    "benefits": [
+      "coverage/benefits/BEN-005.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500005.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

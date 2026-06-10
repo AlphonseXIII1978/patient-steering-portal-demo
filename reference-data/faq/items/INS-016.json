@@ -1,0 +1,26 @@
+{
+  "id": "INS-016",
+  "intent": "coverage_check",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "question": "How do I use my mutuelle card for tiers payant?",
+  "answer": "Present your mutuelle card (Carte Tiers Payant) at network pharmacies, optical, and dental providers. The provider bills CPAM and your mutuelle directly; you pay only non-covered amounts. Card number is on My Coverage.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-016.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-016"
+  ],
+  "keywords": [
+    "mutuelle",
+    "card"
+  ],
+  "lastUpdated": "2026-05-26"
+}

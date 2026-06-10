@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000011",
+  "employeeId": "EMP-2024-10011",
+  "contractId": "CNT-FR-2026-001",
+  "type": "General",
+  "typeId": "GENERAL",
+  "status": "Rejected",
+  "submittedDate": "2026-12-12",
+  "processedDate": "2026-12-14",
+  "provider": "General Provider Lyon — 21 Rue de la Santé, 75011 Lyon",
+  "description": "General service — reference CLM-2026-000011",
+  "amountClaimed": 270.3,
+  "amountCpamReimbursed": 40.55,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000011.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000011.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-12-13",
+      "event": "Rejected",
+      "note": "Claim rejected"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000011.json"
+}

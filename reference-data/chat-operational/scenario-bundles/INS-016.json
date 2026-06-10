@@ -1,0 +1,32 @@
+{
+  "scenarioId": "INS-016",
+  "label": "Mutuelle card",
+  "question": "How do I use my mutuelle card for tiers payant?",
+  "widgetType": "comparison_split",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-016",
+  "dataPaths": {
+    "faq": "faq/items/INS-016.json",
+    "benefits": [
+      "coverage/benefits/BEN-006.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500016.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

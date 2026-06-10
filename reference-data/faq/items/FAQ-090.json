@@ -1,0 +1,24 @@
+{
+  "id": "FAQ-090",
+  "intent": "wellness",
+  "category": "Hospitalization",
+  "question": "Is preventive screening covered — extended guidance 90?",
+  "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For hospitalization inquiries (ref FAQ-090), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-090.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-001"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-040"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "screening",
+    "preventive",
+    "hospitalization"
+  ],
+  "lastUpdated": "2026-01-15"
+}

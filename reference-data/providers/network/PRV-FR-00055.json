@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00055",
+  "name": "Telemedicine Network Partner Nantes 55",
+  "type": "Telemedicine",
+  "city": "Nantes",
+  "country": "FR",
+  "address": "55 Avenue de la République, 75055 Nantes",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 45 55 55 55",
+  "lastVerified": "2026-01-10"
+}

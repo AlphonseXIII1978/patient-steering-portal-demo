@@ -1,0 +1,33 @@
+{
+  "scenarioId": "NAV-017",
+  "label": "Action required",
+  "question": "What are the Action required notifications on Home?",
+  "widgetType": "action_notifications",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-017",
+  "dataPaths": {
+    "faq": "faq/items/NAV-017.json",
+    "benefits": [],
+    "claims": [
+      "claims/claims-status-mock.json",
+      "claims/records/CLM-2026-500017.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

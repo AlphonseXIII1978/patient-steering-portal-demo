@@ -1,0 +1,30 @@
+{
+  "scenarioId": "NAV-014",
+  "label": "Profile page",
+  "question": "How do I update my profile or manage family members?",
+  "widgetType": "profile_summary",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-014",
+  "dataPaths": {
+    "faq": "faq/items/NAV-014.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [
+      "enrollment/scenarios/ENR-0001.json"
+    ],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

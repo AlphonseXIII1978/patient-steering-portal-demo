@@ -1,0 +1,32 @@
+{
+  "scenarioId": "INS-017",
+  "label": "Premium split",
+  "question": "How is my premium split between employer and me?",
+  "widgetType": "plan_summary",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-017",
+  "dataPaths": {
+    "faq": "faq/items/INS-017.json",
+    "benefits": [
+      "coverage/benefits/BEN-007.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500017.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

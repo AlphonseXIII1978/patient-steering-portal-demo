@@ -1,0 +1,19 @@
+{
+  "scenarioId": "TU-0027",
+  "optionName": "Maternity Support",
+  "programId": "TOPUP-FLEXI-FR",
+  "monthlyPremiumEmployee": 38.7,
+  "employerSubsidyPercent": 50,
+  "waitingPeriodDays": 30,
+  "underwritingRequired": false,
+  "compatibleBasePlans": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "enrollmentPath": "Portal > Top-Up Flexi",
+  "effectiveDateRule": "1st of month following enrollment",
+  "payrollDeduction": true,
+  "country": "FR",
+  "language": "en",
+  "chatScenarioRef": "SCN-015"
+}

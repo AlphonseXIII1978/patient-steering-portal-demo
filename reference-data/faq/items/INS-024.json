@@ -1,0 +1,26 @@
+{
+  "id": "INS-024",
+  "intent": "coverage_check",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "question": "Am I covered for maternity and prenatal care?",
+  "answer": "Global Health Plus includes enhanced prenatal visits, private room maternity option, and neonatal care top-up per certificate. See benefit schedule → Maternity on My Coverage.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-024.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-024"
+  ],
+  "keywords": [
+    "maternity",
+    "cover"
+  ],
+  "lastUpdated": "2026-05-26"
+}

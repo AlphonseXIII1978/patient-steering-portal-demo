@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00010",
+  "name": "Optician Network Partner Paris 10",
+  "type": "Optician",
+  "city": "Paris",
+  "country": "FR",
+  "address": "10 Avenue de la République, 75010 Paris",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 50 10 10 10",
+  "lastVerified": "2026-01-10"
+}

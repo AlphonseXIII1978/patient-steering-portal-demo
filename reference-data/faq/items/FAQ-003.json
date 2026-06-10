@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-003",
+  "intent": "dependent_enrollment",
+  "category": "Enrollment",
+  "question": "How do I add a dependent to my coverage?",
+  "answer": "You can add a spouse, PACS partner, or eligible child within 30 days of a qualifying event (marriage, birth, adoption) or during annual open enrollment. Go to Portal > My Coverage > Add Dependent and upload proof of relationship (marriage certificate, birth certificate). Premium adjustment will appear on next payroll.",
+  "source": "HR enrollment policy",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-003.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-004"
+  ],
+  "chatScenarioIds": [
+    "FAQ-003"
+  ],
+  "keywords": [
+    "add",
+    "dependent"
+  ],
+  "lastUpdated": "2026-01-15"
+}

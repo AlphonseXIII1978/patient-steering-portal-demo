@@ -1,0 +1,26 @@
+{
+  "id": "INS-017",
+  "intent": "coverage_check",
+  "category": "Coverage",
+  "primaryPillar": "Insurance & Claims",
+  "question": "How is my premium split between employer and me?",
+  "answer": "Under Global Health Plus, employer pays 75% and you pay 25% of the base premium (see My Coverage). Voluntary Top-Up Flexi premiums are billed separately via payroll for the employee share.",
+  "source": "employees/sample-employees.json; coverage/coverage-schedules.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/INS-017.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "INS-017"
+  ],
+  "keywords": [
+    "premium",
+    "split"
+  ],
+  "lastUpdated": "2026-05-26"
+}

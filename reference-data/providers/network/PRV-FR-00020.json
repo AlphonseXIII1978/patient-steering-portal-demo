@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00020",
+  "name": "Hospital Network Partner Paris 20",
+  "type": "Hospital",
+  "city": "Paris",
+  "country": "FR",
+  "address": "20 Avenue de la République, 75020 Paris",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 60 20 20 20",
+  "lastVerified": "2026-01-10"
+}

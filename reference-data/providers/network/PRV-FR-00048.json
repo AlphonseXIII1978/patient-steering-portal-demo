@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00048",
+  "name": "GP Network Partner Lille 48",
+  "type": "GP",
+  "city": "Lille",
+  "country": "FR",
+  "address": "48 Avenue de la République, 75048 Lille",
+  "tiersPayant": false,
+  "networkTier": "Non-network",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": false,
+  "phone": "+33 1 88 48 48 48",
+  "lastVerified": "2026-01-10"
+}

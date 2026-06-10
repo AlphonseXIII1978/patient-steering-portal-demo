@@ -1,0 +1,28 @@
+{
+  "scenarioId": "FAQ-011",
+  "label": "Tiers payant",
+  "question": "What is tiers payant and how does it work?",
+  "widgetType": "comparison_split",
+  "category": "General",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-011",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-011.json",
+    "benefits": [
+      "coverage/benefits/BEN-001.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

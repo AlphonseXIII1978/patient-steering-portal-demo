@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Launch Portal",
+      "url": "http://localhost:5175",
+      "webRoot": "${workspaceFolder}/patient-steering-portal",
+      "preLaunchTask": "Start Portal"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "employeeId": "EMP-2024-10482",
+  "claimIds": [
+    "CLM-2026-004521",
+    "CLM-2026-005892",
+    "CLM-2026-001234"
+  ],
+  "claims": [
+    {
+      "claimId": "CLM-2026-004521",
+      "employeeId": "EMP-2024-10482",
+      "contractId": "CNT-FR-2026-001",
+      "type": "Optical",
+      "typeId": "OPTICAL",
+      "status": "Approved",
+      "submittedDate": "2026-02-10",
+      "processedDate": "2026-02-18",
+      "provider": "Optique Vision Paris — 14 Rue de Rivoli, 75004 Paris",
+      "description": "Progressive lenses and frames",
+      "amountClaimed": 385,
+      "amountCpamReimbursed": 45,
+      "amountMutuelleReimbursed": 320,
+      "memberOutOfPocket": 20,
+      "currency": "EUR",
+      "documents": [
+        {
+          "name": "facture_optique_feb2026.pdf",
+          "status": "Verified"
+        },
+        {
+          "name": "ordonnance_ophtalmo.pdf",
+          "status": "Verified"
+        },
+        {
+          "name": "decompte_cpam_feb2026.pdf",
+          "status": "Verified"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-02-10",
+          "event": "Submitted",
+          "note": "Documents uploaded via Portal"
+        },
+        {
+          "date": "2026-02-12",
+          "event": "In Review",
+          "note": "Claims team assigned"
+        },
+        {
+          "date": "2026-02-18",
+          "event": "Approved",
+          "note": "€320 mutuelle reimbursement approved"
+        },
+        {
+          "date": "2026-02-20",
+          "event": "Paid",
+          "note": "Transfer to IBAN ending 4521"
+        }
+      ]
+    },
+    {
+      "claimId": "CLM-2026-005892",
+      "employeeId": "EMP-2024-10482",
+      "contractId": "CNT-FR-2026-001",
+      "type": "Mental Health",
+      "typeId": "MENTAL_HEALTH",
+      "status": "In Review",
+      "submittedDate": "2026-03-01",
+      "provider": "Dr. Claire Bernard — Network Psychologist",
+      "description": "Psychology session 3 of 12",
+      "amountClaimed": 70,
+      "amountMutuelleReimbursed": null,
+      "currency": "EUR",
+      "documents": [
+        {
+          "name": "session_invoice_march2026.pdf",
+          "status": "Verified"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-03-01",
+          "event": "Submitted",
+          "note": "Network provider session"
+        },
+        {
+          "date": "2026-03-03",
+          "event": "In Review",
+          "note": "Verifying session count against annual limit"
+        }
+      ]
+    },
+    {
+      "claimId": "CLM-2026-001234",
+      "employeeId": "EMP-2024-10482",
+      "contractId": "CNT-FR-2026-001",
+      "type": "Dental",
+      "typeId": "DENTAL",
+      "status": "Pending Documents",
+      "submittedDate": "2026-02-25",
+      "provider": "Cabinet Dentaire Sourire — Lyon",
+      "description": "Ceramic crown — tooth 26",
+      "amountClaimed": 650,
+      "amountMutuelleReimbursed": null,
+      "currency": "EUR",
+      "pendingDocuments": [
+        "CPAM décompte not yet received — upload when available from ameli.fr",
+        "Pre-treatment devis (quote) — required for prosthetics over €500"
+      ],
+      "timeline": [
+        {
+          "date": "2026-02-25",
+          "event": "Submitted",
+          "note": "Partial documentation"
+        },
+        {
+          "date": "2026-02-27",
+          "event": "Pending Documents",
+          "note": "Request sent via Portal message"
+        }
+      ]
+    }
+  ]
+}

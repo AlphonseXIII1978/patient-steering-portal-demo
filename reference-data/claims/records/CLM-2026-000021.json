@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000021",
+  "employeeId": "EMP-2024-10021",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Hospitalization",
+  "typeId": "HOSPITALIZATION",
+  "status": "Approved",
+  "submittedDate": "2026-10-22",
+  "processedDate": "2026-10-24",
+  "provider": "Hospitalization Provider Lyon — 31 Rue de la Santé, 75021 Lyon",
+  "description": "Hospitalization service — reference CLM-2026-000021",
+  "amountClaimed": 443.3,
+  "amountCpamReimbursed": 66.5,
+  "amountMutuelleReimbursed": 320.28,
+  "memberOutOfPocket": 56.52,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000021.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000021.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-10-22",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-10-23",
+      "event": "Approved",
+      "note": "Claim approved"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000021.json"
+}

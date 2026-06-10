@@ -1,0 +1,31 @@
+{
+  "claimId": "CLM-2026-001234",
+  "employeeId": "EMP-2024-10482",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Dental",
+  "typeId": "DENTAL",
+  "status": "Pending Documents",
+  "submittedDate": "2026-02-25",
+  "provider": "Cabinet Dentaire Sourire — Lyon",
+  "description": "Ceramic crown — tooth 26",
+  "amountClaimed": 650,
+  "amountMutuelleReimbursed": null,
+  "currency": "EUR",
+  "pendingDocuments": [
+    "CPAM décompte not yet received — upload when available from ameli.fr",
+    "Pre-treatment devis (quote) — required for prosthetics over €500"
+  ],
+  "timeline": [
+    {
+      "date": "2026-02-25",
+      "event": "Submitted",
+      "note": "Partial documentation"
+    },
+    {
+      "date": "2026-02-27",
+      "event": "Pending Documents",
+      "note": "Request sent via Portal message"
+    }
+  ],
+  "operationalFile": "claims/records/CLM-2026-001234.json"
+}

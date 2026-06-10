@@ -1,0 +1,23 @@
+{
+  "id": "MKT-004",
+  "intent": "market_education",
+  "category": "Market",
+  "primaryPillar": "Health Market",
+  "question": "What are typical optical allowances in the French market?",
+  "answer": "Market typical: €200 frame allowance every 24 months on standard plans; €350–€450 on executive plans with progressive lens coverage. 100% Santé reforms capped some lens prices.",
+  "source": "chat-operational/health-market/france-eb-market-practices-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/MKT-004.json",
+  "productIds": [],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "MKT-004"
+  ],
+  "keywords": [
+    "optical",
+    "benchmarks"
+  ],
+  "lastUpdated": "2026-05-26"
+}

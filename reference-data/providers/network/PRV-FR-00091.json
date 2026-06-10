@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00091",
+  "name": "Psychologist Network Partner Lyon 91",
+  "type": "Psychologist",
+  "city": "Lyon",
+  "country": "FR",
+  "address": "91 Avenue de la République, 75091 Lyon",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 81 91 91 91",
+  "lastVerified": "2026-01-10"
+}

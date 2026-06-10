@@ -1,0 +1,25 @@
+{
+  "id": "FAQ-009",
+  "intent": "dental",
+  "category": "Dental",
+  "question": "Is orthodontic treatment covered for my child?",
+  "answer": "Orthodontics is covered under Global Health Plus for dependents under 18 at 300% BRSS, up to €2,500 per year per dependent. A treatment plan and medical justification are required. Essentiel Santé does not cover orthodontics.",
+  "source": "global-health-plus-policy-wording.md §4.3",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-009.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-010"
+  ],
+  "chatScenarioIds": [
+    "FAQ-009"
+  ],
+  "keywords": [
+    "orthodontics"
+  ],
+  "lastUpdated": "2026-01-15"
+}

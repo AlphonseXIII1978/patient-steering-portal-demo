@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00081",
+  "name": "Dentist Network Partner Lyon 81",
+  "type": "Dentist",
+  "city": "Lyon",
+  "country": "FR",
+  "address": "81 Avenue de la République, 75081 Lyon",
+  "tiersPayant": true,
+  "networkTier": "Preferred",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 71 81 81 81",
+  "lastVerified": "2026-01-10"
+}

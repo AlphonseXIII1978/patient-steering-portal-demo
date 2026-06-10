@@ -1,0 +1,28 @@
+{
+  "scenarioId": "NAV-004",
+  "label": "My Coverage page",
+  "question": "Where do I find my coverage details and benefit schedule?",
+  "widgetType": "process_steps",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-004",
+  "dataPaths": {
+    "faq": "faq/items/NAV-004.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

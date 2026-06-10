@@ -1,0 +1,46 @@
+{
+  "claimId": "CLM-2026-000092",
+  "employeeId": "EMP-2024-10042",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Mental Health",
+  "typeId": "MENTAL_HEALTH",
+  "status": "Pending Documents",
+  "submittedDate": "2026-09-09",
+  "processedDate": null,
+  "provider": "Mental Health Provider Marseille — 12 Rue de la Santé, 75092 Marseille",
+  "description": "Mental Health service — reference CLM-2026-000092",
+  "amountClaimed": 771.6,
+  "amountCpamReimbursed": 115.74,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000092.pdf",
+      "status": "Missing"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000092.pdf",
+      "status": "Missing"
+    }
+  ],
+  "pendingDocuments": [
+    "CPAM décompte from ameli.fr",
+    "Provider invoice (facture)"
+  ],
+  "timeline": [
+    {
+      "date": "2026-09-09",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-09-10",
+      "event": "Pending Documents",
+      "note": "Claim pending documents"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000092.json"
+}

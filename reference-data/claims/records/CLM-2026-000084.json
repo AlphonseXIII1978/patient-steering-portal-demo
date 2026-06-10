@@ -1,0 +1,38 @@
+{
+  "claimId": "CLM-2026-000084",
+  "employeeId": "EMP-2024-10034",
+  "contractId": "CNT-FR-2026-WEL",
+  "type": "Optical",
+  "typeId": "OPTICAL",
+  "status": "Submitted",
+  "submittedDate": "2026-01-01",
+  "processedDate": null,
+  "provider": "Optical Provider Nice — 94 Rue de la Santé, 75084 Nice",
+  "description": "Optical service — reference CLM-2026-000084",
+  "amountClaimed": 633.2,
+  "amountCpamReimbursed": 94.98,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000084.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000084.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-01-01",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000084.json"
+}

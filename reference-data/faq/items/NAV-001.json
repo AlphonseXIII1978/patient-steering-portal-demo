@@ -1,0 +1,26 @@
+{
+  "id": "NAV-001",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I use the EB Solutions employee portal?",
+  "answer": "The EB Solutions portal has six main areas: **Home** (dashboard), **My Coverage** (certificate & benefit schedule), **Top-Up Flexi** (voluntary options), **Claims** (submit & track), **Services** (wellness programs), and **Ask AI** (Benefits Assistant). Use the header menu on desktop or the bottom dock on mobile.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-001.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-001"
+  ],
+  "keywords": [
+    "portal",
+    "overview"
+  ],
+  "lastUpdated": "2026-05-26"
+}

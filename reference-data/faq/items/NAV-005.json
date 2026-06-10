@@ -1,0 +1,26 @@
+{
+  "id": "NAV-005",
+  "intent": "portal_navigation",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "question": "How do I submit and track a claim in the portal?",
+  "answer": "Open **Claims** → **Submit new claim** for the 3-step wizard (type → documents → review). Track existing claims in the left panel; filter by status. Pending document claims show an action banner on Home.",
+  "source": "chat-operational/portal-navigation/portal-manual-en.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/NAV-005.json",
+  "productIds": [
+    "FR-EHP-002",
+    "FR-WEL-001"
+  ],
+  "relatedBenefitCodes": [],
+  "chatScenarioIds": [
+    "NAV-005"
+  ],
+  "keywords": [
+    "claims",
+    "page"
+  ],
+  "lastUpdated": "2026-05-26"
+}

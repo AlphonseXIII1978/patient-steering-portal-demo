@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000049",
+  "employeeId": "EMP-2024-10049",
+  "contractId": "CNT-FR-2026-001",
+  "type": "Dental",
+  "typeId": "DENTAL",
+  "status": "In Review",
+  "submittedDate": "2026-02-22",
+  "processedDate": null,
+  "provider": "Dental Provider Rennes — 59 Rue de la Santé, 75049 Rennes",
+  "description": "Dental service — reference CLM-2026-000049",
+  "amountClaimed": 927.7,
+  "amountCpamReimbursed": 139.16,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000049.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000049.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-02-22",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-02-23",
+      "event": "In Review",
+      "note": "Claim in review"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000049.json"
+}

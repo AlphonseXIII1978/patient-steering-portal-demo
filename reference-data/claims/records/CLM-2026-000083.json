@@ -1,0 +1,43 @@
+{
+  "claimId": "CLM-2026-000083",
+  "employeeId": "EMP-2024-10033",
+  "contractId": "CNT-FR-2026-001",
+  "type": "General",
+  "typeId": "GENERAL",
+  "status": "Rejected",
+  "submittedDate": "2026-12-28",
+  "processedDate": "2026-12-30",
+  "provider": "General Provider Toulouse — 93 Rue de la Santé, 75083 Toulouse",
+  "description": "General service — reference CLM-2026-000083",
+  "amountClaimed": 615.9,
+  "amountCpamReimbursed": 92.39,
+  "amountMutuelleReimbursed": null,
+  "memberOutOfPocket": null,
+  "currency": "EUR",
+  "documents": [
+    {
+      "name": "facture_clm-2026-000083.pdf",
+      "status": "Verified"
+    },
+    {
+      "name": "decompte_cpam_clm-2026-000083.pdf",
+      "status": "Verified"
+    }
+  ],
+  "pendingDocuments": [],
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "event": "Submitted",
+      "note": "Uploaded via Portal"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Rejected",
+      "note": "Claim rejected"
+    }
+  ],
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "claims/records/CLM-2026-000083.json"
+}

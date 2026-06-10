@@ -1,0 +1,21 @@
+{
+  "providerId": "PRV-FR-00023",
+  "name": "Telemedicine Network Partner Toulouse 23",
+  "type": "Telemedicine",
+  "city": "Toulouse",
+  "country": "FR",
+  "address": "23 Avenue de la République, 75023 Toulouse",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "telemedicineEnabled": true,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 63 23 23 23",
+  "lastVerified": "2026-01-10"
+}

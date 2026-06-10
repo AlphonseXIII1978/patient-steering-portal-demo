@@ -1,0 +1,19 @@
+{
+  "scenarioId": "TU-0090",
+  "optionName": "Dental Top-Up Plus",
+  "programId": "TOPUP-FLEXI-FR",
+  "monthlyPremiumEmployee": 9,
+  "employerSubsidyPercent": 25,
+  "waitingPeriodDays": 0,
+  "underwritingRequired": false,
+  "compatibleBasePlans": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "enrollmentPath": "Portal > Top-Up Flexi",
+  "effectiveDateRule": "1st of month following enrollment",
+  "payrollDeduction": true,
+  "country": "FR",
+  "language": "en",
+  "chatScenarioRef": "SCN-015"
+}

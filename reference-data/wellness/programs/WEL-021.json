@@ -1,0 +1,14 @@
+{
+  "programId": "WEL-021",
+  "name": "Nutrition coaching — offering 10",
+  "category": "Wellness",
+  "productId": "FR-WEL-001",
+  "description": "Voluntary or included wellness program for French employees. Nutrition coaching supports preventive health under mutuelle framework.",
+  "accessMethod": "Mobile app > Wellness tab",
+  "copay": "€0",
+  "limit": "4 sessions/year",
+  "eligibility": "Active employees enrolled in eligible plan",
+  "country": "FR",
+  "language": "en",
+  "faqRef": "FAQ-010"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Pre-authorization rules per specialty for the patient steering demo (mock — inspired by reference-data/preauthorization/rules)",
+  "rules": [
+    {
+      "specialtyId": "cardiology",
+      "required": true,
+      "leadTimeBusinessDays": 5,
+      "penaltyIfMissing": { "en": "Reimbursement reduced by 20% without prior approval", "fr": "Remboursement réduit de 20 % sans accord préalable", "ja": "事前承認がない場合、還元額が20%減額されます" }
+    },
+    {
+      "specialtyId": "internal-medicine",
+      "required": true,
+      "leadTimeBusinessDays": 3,
+      "penaltyIfMissing": { "en": "Specialist acts may require manual claim review", "fr": "Les actes spécialisés peuvent nécessiter une revue manuelle", "ja": "専門医療行為は手動審査が必要になる場合があります" }
+    },
+    {
+      "specialtyId": "mental-health",
+      "required": true,
+      "leadTimeBusinessDays": 2,
+      "penaltyIfMissing": { "en": "Sessions beyond plan allowance need prior approval", "fr": "Les séances au-delà du plafond nécessitent un accord préalable", "ja": "プラン上限を超えるセッションは事前承認が必要です" }
+    }
+  ]
+}

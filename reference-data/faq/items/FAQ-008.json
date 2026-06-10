@@ -1,0 +1,25 @@
+{
+  "id": "FAQ-008",
+  "intent": "telemedicine",
+  "category": "Telemedicine",
+  "question": "How do I access telemedicine?",
+  "answer": "Both Essentiel Santé and Global Health Plus include 24/7 GP teleconsultation. Access via Portal > Services > Telemedicine or the mobile app. Consultations are free at point of use. Telemedicine is not for emergencies — call 15 (SAMU) or 112 in an emergency.",
+  "source": "essentiel-sante-policy-wording.md §7",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-008.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-009"
+  ],
+  "chatScenarioIds": [
+    "FAQ-008"
+  ],
+  "keywords": [
+    "telemedicine"
+  ],
+  "lastUpdated": "2026-01-15"
+}

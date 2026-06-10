@@ -1,0 +1,34 @@
+{
+  "scenarioId": "INS-020",
+  "label": "Pending documents",
+  "question": "My claim says Pending Documents — what should I do?",
+  "widgetType": "claims_board",
+  "category": "Claims",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "INS-020",
+  "dataPaths": {
+    "faq": "faq/items/INS-020.json",
+    "benefits": [
+      "coverage/benefits/BEN-010.json"
+    ],
+    "claims": [
+      "claims/records/CLM-2026-500020.json"
+    ],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [
+      "voluntary/scenarios/VOL-0001.json"
+    ],
+    "documents": [
+      "documents/templates/DOC-001.json"
+    ],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

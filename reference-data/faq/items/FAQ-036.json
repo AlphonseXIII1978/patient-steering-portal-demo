@@ -1,0 +1,23 @@
+{
+  "id": "FAQ-036",
+  "intent": "mental_health",
+  "category": "Telemedicine",
+  "question": "How many psychologist sessions am I entitled to — extended guidance 36?",
+  "answer": "Under Essentiel Santé, this benefit is governed by French ANI mutuelle rules and your certificate terms. For telemedicine inquiries (ref FAQ-036), coverage typically applies after CPAM primary reimbursement. Specific limits, waiting periods, and network requirements apply. Contact member services for edge cases.",
+  "source": "operational-faq/FAQ-036.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "productIds": [
+    "FR-EHP-001"
+  ],
+  "relatedBenefitCodes": [
+    "TELE-036"
+  ],
+  "chatScenarioIds": [],
+  "keywords": [
+    "psychologist",
+    "telemedicine"
+  ],
+  "lastUpdated": "2026-01-15"
+}

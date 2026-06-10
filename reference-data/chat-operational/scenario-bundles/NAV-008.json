@@ -1,0 +1,28 @@
+{
+  "scenarioId": "NAV-008",
+  "label": "Bottom navigation",
+  "question": "How does the mobile bottom navigation work?",
+  "widgetType": "process_steps",
+  "category": "Portal",
+  "primaryPillar": "App Navigation",
+  "faqId": "NAV-008",
+  "dataPaths": {
+    "faq": "faq/items/NAV-008.json",
+    "benefits": [],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [
+      "chat-operational/portal-navigation/portal-manual-en.json"
+    ],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

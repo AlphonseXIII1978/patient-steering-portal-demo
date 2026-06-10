@@ -1,0 +1,22 @@
+{
+  "providerId": "PRV-FR-00070",
+  "name": "Specialist Network Partner Paris 70",
+  "type": "Specialist",
+  "city": "Paris",
+  "country": "FR",
+  "address": "70 Avenue de la République, 75070 Paris",
+  "tiersPayant": true,
+  "networkTier": "Standard",
+  "eligibleProducts": [
+    "FR-EHP-001",
+    "FR-EHP-002"
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "telemedicineEnabled": false,
+  "acceptingNewPatients": true,
+  "phone": "+33 1 60 70 70 70",
+  "lastVerified": "2026-01-10"
+}

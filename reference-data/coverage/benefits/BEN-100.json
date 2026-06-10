@@ -1,0 +1,17 @@
+{
+  "benefitCode": "BEN-100",
+  "productId": "FR-EHP-002",
+  "productName": "Global Health Plus",
+  "category": "Hospitalization",
+  "benefitName": "Hospitalization benefit tier 1",
+  "coverage": "€50",
+  "annualLimit": "€1500 per member per year",
+  "frequency": null,
+  "waitingPeriodDays": 30,
+  "networkRequired": false,
+  "tiersPayantEligible": true,
+  "notes": "French mutuelle supplement on Assurance Maladie base. Subject to medical necessity for hospitalization.",
+  "country": "FR",
+  "effectiveYear": 2026,
+  "language": "en"
+}

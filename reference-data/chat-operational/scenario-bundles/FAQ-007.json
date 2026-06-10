@@ -1,0 +1,28 @@
+{
+  "scenarioId": "FAQ-007",
+  "label": "New glasses",
+  "question": "When can I claim new glasses?",
+  "widgetType": "allowance_tracker",
+  "category": "Optical",
+  "primaryPillar": "Insurance & Claims",
+  "faqId": "FAQ-007",
+  "dataPaths": {
+    "faq": "faq/items/FAQ-007.json",
+    "benefits": [
+      "coverage/benefits/BEN-007.json"
+    ],
+    "claims": [],
+    "providers": [],
+    "enrollment": [],
+    "preauth": [],
+    "international": [],
+    "wellness": [],
+    "voluntary": [],
+    "documents": [],
+    "navigation": [],
+    "market": [],
+    "guardrails": []
+  },
+  "employeeContext": "EMP-2024-10482",
+  "productContext": "FR-EHP-002"
+}

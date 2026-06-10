@@ -1,0 +1,103 @@
+{
+  "version": "2.0",
+  "market": "France",
+  "language": "en",
+  "lastUpdated": "2026-05-26",
+  "purpose": "Health market education RAG for French Employee Benefits — benchmarks and practice, NOT individual contract terms",
+  "disclaimer": "Market benchmarks are indicative for French complementary health (mutuelle) in employer-sponsored plans. Your certificate of coverage governs actual benefits. This content does not address fraud, waste, or abuse (FWA) investigations.",
+  "outOfScopeTopics": [
+    "fraud investigation",
+    "waste and abuse detection",
+    "provider billing fraud",
+    "claim falsification",
+    "SIU special investigation",
+    "whistleblower fraud reporting",
+    "recovery and subrogation against members"
+  ],
+  "topics": [
+    {
+      "topicId": "MKT-MUTUELLE",
+      "title": "Mutuelle / complementary health in France",
+      "summary": "Employer-sponsored mutuelle tops up Sécurité sociale (Assurance Maladie) reimbursements. Collective agreements (ANI) set minimum baskets; employers often exceed minimums for cadres and international assignees.",
+      "benchmarks": ["~95% of French employees have employer complementary cover", "Average employee contribution 25–35% of premium on enhanced plans"],
+      "sources": ["ANI 2016 minimum basket", "DREES complementary health statistics"]
+    },
+    {
+      "topicId": "MKT-BRSS",
+      "title": "BRSS and coordination with CPAM",
+      "summary": "Base de Remboursement de la Sécurité Sociale (BRSS) is the reference tariff for social security and mutuelle calculations. Typical flow: provider → CPAM décompte → mutuelle top-up.",
+      "benchmarks": ["Hospitalization often expressed as % BRSS (100%, 150%, 300%)", "Optical frequently uses fixed allowances (€200–€450 frames every 24 months)"],
+      "sources": ["coverage/glossary.json", "claims/claims-guide.json"]
+    },
+    {
+      "topicId": "MKT-ANI",
+      "title": "ANI minimum employer coverage",
+      "summary": "Accord National Interprofessionnel requires employers to finance at least 50% of base complementary premium and cover a defined minimum benefit basket (hospitalization, dental, optical, prevention).",
+      "benchmarks": ["Employer share commonly 75% on executive plans", "Dependent coverage often 50% employer-funded"],
+      "sources": ["policies/essentiel-sante-policy-wording.md", "products/product-catalog.json"]
+    },
+    {
+      "topicId": "MKT-OPTICAL",
+      "title": "Optical market allowances",
+      "summary": "Post-2021 100% Santé reforms capped certain optical prices; mutuelle still provides frame/lens allowances on renewal cycles.",
+      "benchmarks": ["Standard plans: €200 frame allowance / 24 months", "Enhanced cadre plans: €350–€450 + progressive lens coverage"],
+      "sources": ["coverage/coverage-schedules.json", "FAQ-007"]
+    },
+    {
+      "topicId": "MKT-MENTAL",
+      "title": "Mental health entitlements",
+      "summary": "Mon Psy pathway covers limited sessions via Sécurité sociale; mutuelle adds network psychologist sessions with €0–€40 copays.",
+      "benchmarks": ["Enhanced plans: 8–12 sessions/year at €0 network copay", "EAP often bundled separately"],
+      "sources": ["services/wellness-services.json", "FAQ-006"]
+    },
+    {
+      "topicId": "MKT-TIERS-PAYANT",
+      "title": "Tiers payant practice",
+      "summary": "Third-party payment: network providers bill mutuelle directly; member pays only non-covered portion. Non-network requires CPAM décompte + claim submission.",
+      "benchmarks": ["~70% of routine care accessed via tiers payant card in urban France", "Reimbursement delays 5–15 business days after complete file"],
+      "sources": ["FAQ-011", "providers/network/"]
+    },
+    {
+      "topicId": "MKT-SURCOMPL",
+      "title": "Complementary vs surcomplémentaire",
+      "summary": "Base mutuelle (complémentaire) meets ANI; surcomplémentaire (Top-Up Flexi) adds voluntary modules (dental enhancement, travel, private room upgrade) with separate payroll billing.",
+      "benchmarks": ["Voluntary uptake 15–25% on executive populations", "Employer subsidy on voluntary 0–50% depending on program"],
+      "sources": ["products/top-up-flexi-options.json", "voluntary/scenarios/"]
+    },
+    {
+      "topicId": "MKT-PREVENTION",
+      "title": "Preventive care standards",
+      "summary": "Annual wellness screening, vaccination top-ups, and smoking cessation increasingly included in employer programs.",
+      "benchmarks": ["1 free prevention visit/year common on wellness packs", "Maternity enhanced prenatal bundles on enhanced tiers"],
+      "sources": ["wellness/programs/", "FAQ-010"]
+    },
+    {
+      "topicId": "MKT-CPAM-FLOW",
+      "title": "CPAM décompte workflow (market norm)",
+      "summary": "After care, CPAM issues décompte (statement of reimbursement). Mutuelle requires décompte + invoice for most reimbursement claims except tiers payant settlements.",
+      "benchmarks": ["CPAM processing 5–10 days", "Mutuelle add-on 8–15 business days after complete submission"],
+      "sources": ["claims/claims-guide.json", "documents/templates/"]
+    },
+    {
+      "topicId": "MKT-CADRE",
+      "title": "Executive / cadre plan benchmarks",
+      "summary": "Cadre and international assignee plans typically add private room, international emergency €50k+, enhanced dental/orthodontics, concierge navigation.",
+      "benchmarks": ["Private room €350–€500/day caps", "International emergency €30k–€100k per trip"],
+      "sources": ["products/product-catalog.json FR-EHP-002", "international/countries/"]
+    },
+    {
+      "topicId": "MKT-TELEMED",
+      "title": "Telemedicine in French EB",
+      "summary": "Post-COVID telemedicine permanently integrated; employer plans bundle 24/7 GP apps with €0 copay.",
+      "benchmarks": ["60%+ large employers offer telemedicine", "Average utilization 8–12% of eligible employees/year"],
+      "sources": ["services/wellness-services.json SVC-TEL-001", "FAQ-008"]
+    },
+    {
+      "topicId": "MKT-WELLNESS-TRENDS",
+      "title": "Wellness & prevention trends",
+      "summary": "Gym subsidies (€30–€50/mo), mindfulness apps, nutrition coaching, ergonomic assessments common in wellness add-ons.",
+      "benchmarks": ["Gym subsidy utilization 20–35% where offered", "Screening uptake higher when fully covered + booked via portal"],
+      "sources": ["wellness/programs/", "employees utilization profiles"]
+    }
+  ]
+}

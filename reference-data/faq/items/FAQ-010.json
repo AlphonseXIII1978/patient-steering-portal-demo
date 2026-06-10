@@ -1,0 +1,26 @@
+{
+  "id": "FAQ-010",
+  "intent": "wellness",
+  "category": "Wellness",
+  "question": "What wellness benefits are included?",
+  "answer": "If enrolled in Wellness Pack: gym subsidy up to €40/month, 4 nutrition coaching sessions per year, premium mindfulness app, and ergonomic assessment. Global Health Plus also includes annual wellness screening and EAP 24/7 helpline regardless of Wellness Pack.",
+  "source": "product-catalog.json",
+  "audience": "Employee",
+  "country": "FR",
+  "language": "en",
+  "operationalFile": "faq/items/FAQ-010.json",
+  "productIds": [
+    "FR-EHP-002"
+  ],
+  "relatedBenefitCodes": [
+    "HOSP-011"
+  ],
+  "chatScenarioIds": [
+    "FAQ-010"
+  ],
+  "keywords": [
+    "wellness",
+    "gym"
+  ],
+  "lastUpdated": "2026-01-15"
+}
